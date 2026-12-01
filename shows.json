@@ -1,33 +1,6 @@
 {
- "updated": "2026-11-30T23:49:52Z",
+ "updated": "2026-12-01T11:33:18Z",
  "shows": [
-  {
-   "title": "MONDAY NIGHT COMEDY!",
-   "venue": "The Secret Group",
-   "start": "2026-11-30T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/monday-night-comedy-tickets-2004208961957",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1084977123%2F3558237521%2F1%2Foriginal.20250730-234417?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.005&fp-y=0.005&s=78dcb3dc8d37991932ef9b60f388ad4e",
-   "extra": true
-  },
-  {
-   "title": "The Passing Lane with Andrew Youngblood, Will Loden & Blake Jones",
-   "venue": "The Secret Group",
-   "start": "2026-11-30T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-passing-lane-with-andrew-youngblood-will-loden-blake-jones-tickets-2004208995056",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175278655%2F3558237521%2F1%2Foriginal.20260119-212007?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.72&s=023d5bb3c7d562512814fde470c962ca",
-   "extra": true
-  },
-  {
-   "title": "NIGHT COURT: Monday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-11-30T23:30:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/night-court-monday-open-mic-comedy-tickets-2004209029158",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176335183%2F3558237521%2F1%2Foriginal.20260131-175517?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=1b25cb5025ea96f52a36bfb08f6a3ba4",
-   "extra": true
-  },
   {
    "title": "Kanes and Komedy",
    "venue": "Houston Improv",
@@ -520,6 +493,15 @@
    "img": "https://s1.ticketm.net/dam/a/c8c/7cf61385-b197-4f93-b39c-f1acfacf5c8c_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "The Best of TSG Headliner Series - Ruben Medina",
+   "venue": "The Secret Group",
+   "start": "2026-12-10T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-best-of-tsg-headliner-series-ruben-medina-tickets-2005668005997",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=2c4bf2a47a0ea1986ca14a261ac7a02d",
+   "extra": true
+  },
+  {
    "title": "Karaoke every THURSDAY!",
    "venue": "The Secret Group",
    "start": "2026-12-10T21:00:00",
@@ -831,6 +813,15 @@
    "price": null,
    "url": "https://www.ticketmaster.com/gabby-bryan-houston-texas-12-17-2026/event/3A006494CC92F16D",
    "img": "https://s1.ticketm.net/dam/a/291/73be4736-73ad-4dd9-ab3f-c9f2c803e291_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "The Best of TSG Headliner Series - Lotto Marie",
+   "venue": "The Secret Group",
+   "start": "2026-12-17T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-best-of-tsg-headliner-series-lotto-marie-tickets-2005660463437",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=2c4bf2a47a0ea1986ca14a261ac7a02d",
+   "extra": true
   },
   {
    "title": "Karaoke every THURSDAY!",
@@ -1442,6 +1433,15 @@
    "img": "https://s1.ticketm.net/dam/a/a60/1672e171-572d-470a-bd18-3efe2454fa60_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "New Years Eve Comedy Showcase - 7PM",
+   "venue": "The Secret Group",
+   "start": "2026-12-31T19:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/new-years-eve-comedy-showcase-7pm-tickets-2005668240699",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "extra": true
+  },
+  {
    "title": "Steve Hofstetter",
    "venue": "The Secret Group",
    "start": "2026-12-31T20:00:00",
@@ -1468,6 +1468,24 @@
    "extra": true
   },
   {
+   "title": "New Years Eve Comedy Showcase - 9PM",
+   "venue": "The Secret Group",
+   "start": "2026-12-31T21:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/new-years-eve-comedy-showcase-9pm-tickets-2005668244711",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "extra": true
+  },
+  {
+   "title": "THE END OF THE WORLD: New Year's Eve Bash at The Secret Group!",
+   "venue": "The Secret Group",
+   "start": "2026-12-31T21:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-end-of-the-world-new-years-eve-bash-at-the-secret-group-tickets-2005668265774",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "extra": true
+  },
+  {
    "title": "BACK OF THE BUS: Thursday Open Mic Comedy",
    "venue": "The Secret Group",
    "start": "2026-12-31T21:30:00",
@@ -1483,6 +1501,15 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/ismo-live-houston-improv-tickets/14297964?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/a60/1672e171-572d-470a-bd18-3efe2454fa60_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "2027 COMEDY COUNTDOWN: New Years Eve Comedy Showcase",
+   "venue": "The Secret Group",
+   "start": "2026-12-31T23:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/2027-comedy-countdown-new-years-eve-comedy-showcase-tickets-2005668259756",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "extra": true
   },
   {
    "title": "Tony Roberts",
@@ -1636,6 +1663,15 @@
    "price": null,
    "url": "https://www.ticketmaster.com/joselito-dapuppet-houston-texas-01-06-2027/event/3A00655205EEB700",
    "img": "https://s1.ticketm.net/dam/a/262/a4c97774-ecbb-4faf-bd5c-1be9e1b6d262_1498151_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "The Best of TSG Headliner Series - Ben Jackson",
+   "venue": "The Secret Group",
+   "start": "2027-01-07T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-best-of-tsg-headliner-series-ben-jackson-tickets-2005660468452",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=2c4bf2a47a0ea1986ca14a261ac7a02d",
+   "extra": true
   },
   {
    "title": "Luke Severeid",
