@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-01T11:33:18Z",
+ "updated": "2026-12-02T08:22:52Z",
  "shows": [
-  {
-   "title": "Kanes and Komedy",
-   "venue": "Houston Improv",
-   "start": "2026-12-01T20:00:00",
-   "price": null,
-   "url": "https://www.ticketweb.com/event/kanes-and-komedy-houston-improv-tickets/14391324?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
-  },
   {
    "title": "FOR THE CULTURE: A Tuesday Comedy Show for The Culture",
    "venue": "The Secret Group",
@@ -35,14 +27,6 @@
    "url": "https://www.eventbrite.com/e/pass-the-mic-tuesday-open-mic-comedy-tickets-2004209328052",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197058088%2F68532713233%2F1%2Foriginal.20240806-170802?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C816%2C408&s=7079a35fbcd0adc813fdf2f74777789a",
    "extra": true
-  },
-  {
-   "title": "Boyacoman (En Espa\u00a2\u00b1Ol)",
-   "venue": "Houston Improv",
-   "start": "2026-12-02T19:30:00",
-   "price": null,
-   "url": "https://www.ticketweb.com/event/boyacoman-en-espaol-houston-improv-tickets/15044913?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Comedy Allstars",
@@ -302,6 +286,14 @@
    "img": "https://s1.ticketm.net/dam/e/414/8610a96c-e99c-4308-aed8-dac02db96414_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Bruce Bruce *New Material*",
+   "venue": "Houston Improv",
+   "start": "2026-12-06T17:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/bruce-bruce-new-material-houston-improv-tickets/14179604?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Calimar White: The Separation Tour",
    "venue": "Punch Line Houston",
    "start": "2026-12-06T19:00:00",
@@ -328,11 +320,11 @@
    "extra": true
   },
   {
-   "title": "Bruce Bruce *New Material*",
+   "title": "Bruce Bruce",
    "venue": "Houston Improv",
    "start": "2026-12-06T19:30:00",
    "price": null,
-   "url": "https://www.ticketweb.com/event/bruce-bruce-new-material-houston-improv-tickets/14179604?REFERRAL_ID=tmfeed",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-8Cd",
    "img": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
@@ -1438,7 +1430,7 @@
    "start": "2026-12-31T19:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/new-years-eve-comedy-showcase-7pm-tickets-2005668240699",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199007159%2F3558237521%2F1%2Foriginal.20261201-184702?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=1c9aa41dc3745bd3891b6c5b6fb10a20",
    "extra": true
   },
   {
@@ -1473,7 +1465,7 @@
    "start": "2026-12-31T21:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/new-years-eve-comedy-showcase-9pm-tickets-2005668244711",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199007159%2F3558237521%2F1%2Foriginal.20261201-184702?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=1c9aa41dc3745bd3891b6c5b6fb10a20",
    "extra": true
   },
   {
@@ -1482,7 +1474,7 @@
    "start": "2026-12-31T21:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/the-end-of-the-world-new-years-eve-bash-at-the-secret-group-tickets-2005668265774",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199007159%2F3558237521%2F1%2Foriginal.20261201-184702?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=1c9aa41dc3745bd3891b6c5b6fb10a20",
    "extra": true
   },
   {
@@ -1508,7 +1500,7 @@
    "start": "2026-12-31T23:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/2027-comedy-countdown-new-years-eve-comedy-showcase-tickets-2005668259756",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198957370%2F3558237521%2F1%2Foriginal.20261201-011642?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=6b84eaf455222015e71d6f874f26a8a1",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199007159%2F3558237521%2F1%2Foriginal.20261201-184702?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=1c9aa41dc3745bd3891b6c5b6fb10a20",
    "extra": true
   },
   {
