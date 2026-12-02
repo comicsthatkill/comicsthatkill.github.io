@@ -2,9 +2,6 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-FOR THE CULTURE: A Tuesday Comedy Show for The Culture
-C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult
-PASS THE MIC: Tuesday Open Mic Comedy
 Comedy Allstars
 Keropi Sánchez: Remastered (En Español)
 $2 BILL Two Dollar Comedy Show every Wednesday!
@@ -39,6 +36,9 @@ MONDAY NIGHT COMEDY!
 The Passing Lane with Andrew Youngblood, Will Loden & Blake Jones
 NIGHT COURT: Monday Open Mic Comedy
 Jokes & Justice
+FOR THE CULTURE: A Tuesday Comedy Show for The Culture
+C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult
+PASS THE MIC: Tuesday Open Mic Comedy
 Ola Dada
 Liz Faublas-Wallace
 Kinky Wednesdays
@@ -97,6 +97,7 @@ Gaby Mendoza & Jose Luis Zagar
 Sammy Obeid
 Salty Mom Comedy Tour
 Carlos Mencia
+Graeson Mcgaha
 Emily Catalano
 Anthony Jeselnik: Wrath of Man
 Isiah Kelly
@@ -120,10 +121,12 @@ David Cross - Fake Joy
 Brad Williams: The Big & Small Tour
 Iliza Shlesinger: Free Nights & Weekends
 Vir Das: I say we RUN!
+Cupid's Comedy Allstars
 Joe List (Comedy Central, Last Comic Standing, Netflix) - THU. 8PM SHOW
 Joe List (Comedy Central, Last Comic Standing, Netflix) - FRI. 8PM SHOW
 Joe List (Comedy Central, Last Comic Standing, Netflix) - SAT. 7PM SHOW
 Joe List (Comedy Central, Last Comic Standing, Netflix) - SAT. 9PM SHOW
+Elijah Nevels
 John Achkar New Show: Feena Nehke? (In Arabic)
 Andi Marie Tillman is Somethin' Else
 Denny Love

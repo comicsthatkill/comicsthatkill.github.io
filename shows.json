@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-02T08:22:52Z",
+ "updated": "2026-12-02T18:02:15Z",
  "shows": [
-  {
-   "title": "FOR THE CULTURE: A Tuesday Comedy Show for The Culture",
-   "venue": "The Secret Group",
-   "start": "2026-12-01T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/for-the-culture-a-tuesday-comedy-show-for-the-culture-tickets-2004209061254",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171686511%2F3558237521%2F1%2Foriginal.20251124-232548?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5ae98563d39c45c2bfa7b295f0858f44",
-   "extra": true
-  },
-  {
-   "title": "C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult",
-   "venue": "The Secret Group",
-   "start": "2026-12-01T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/c-u-next-tuesday-weekly-comedy-hosted-by-corlis-delauren-and-tess-vergult-tickets-2004209078305",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197058036%2F68532713233%2F1%2Foriginal.20240802-211725?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=c0792029a9fe0702628455c730ffcc27",
-   "extra": true
-  },
-  {
-   "title": "PASS THE MIC: Tuesday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-01T23:30:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/pass-the-mic-tuesday-open-mic-comedy-tickets-2004209328052",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197058088%2F68532713233%2F1%2Foriginal.20240806-170802?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C816%2C408&s=7079a35fbcd0adc813fdf2f74777789a",
-   "extra": true
-  },
   {
    "title": "Comedy Allstars",
    "venue": "Punch Line Houston",
@@ -164,6 +137,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/michael-yo-houston-texas-12-04-2026/event/3A00650AB86D94E9",
    "img": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Comedy Allstars",
+   "venue": "Punch Line Houston",
+   "start": "2026-12-04T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-12-04-2026/event/3A0065828AD7321E",
+   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Bruce Bruce *New Material*",
@@ -1989,6 +1970,14 @@
    "img": "https://s1.ticketm.net/dam/a/71e/ae08fa89-c239-4b74-bb4d-4de73688871e_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Graeson Mcgaha",
+   "venue": "Punch Line Houston",
+   "start": "2027-01-28T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/graeson-mcgaha-houston-texas-01-28-2027/event/3A006581C62369F3",
+   "img": "https://s1.ticketm.net/dam/a/b72/fd1a09fd-39d6-4fdc-84aa-da58b5f50b72_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Emily Catalano",
    "venue": "Punch Line Houston",
    "start": "2027-01-29T19:00:00",
@@ -2279,6 +2268,14 @@
    "img": "https://s1.ticketm.net/dam/a/9f4/b94c81b4-351b-42f8-8944-53e4507b59f4_1426411_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Cupid's Comedy Allstars",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-14T15:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/cupids-comedy-allstars-houston-texas-02-14-2027/event/3A00657D037CA502",
+   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Joe List (Comedy Central, Last Comic Standing, Netflix) - THU. 8PM SHOW",
    "venue": "The Secret Group",
    "start": "2027-02-18T20:00:00",
@@ -2313,6 +2310,14 @@
    "url": "https://www.eventbrite.com/e/joe-list-comedy-central-last-comic-standing-netflix-sat-9pm-show-tickets-1989618874613",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F842908899%2F68532713233%2F1%2Foriginal.20240905-194312?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.67803030303&fp-y=0.366171003717&s=e38b745cf4109d1c4c9e1f745f2faba6",
    "extra": true
+  },
+  {
+   "title": "Elijah Nevels",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-21T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/elijah-nevels-houston-texas-02-21-2027/event/3A00657D0183A319",
+   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "John Achkar New Show: Feena Nehke? (In Arabic)",
