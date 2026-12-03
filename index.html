@@ -73,6 +73,12 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 .modal h2{margin:0 0 14px;font-size:22px;padding-right:30px}
 .x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:28px;color:var(--mute);cursor:pointer}
 .show{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px}
+.ent.mine{background:linear-gradient(135deg,#F0B000,#C08000);border-radius:12px;padding:6px}
+.ent.mine .nm{font-weight:800;color:#0f1b4c}
+.ent.mine .tm,.ent.mine .vn{color:#0f1b4c;font-weight:700}
+.minebadge{display:inline-block;background:#0f1b4c;color:#F0B000;font:700 10px Inter,sans-serif;letter-spacing:.08em;padding:2px 7px;border-radius:999px;margin-bottom:4px}
+.show.mine{border:2px solid #C08000;box-shadow:0 4px 18px rgba(192,128,0,.35)}
+.show .minebadge{font-size:11px;padding:3px 9px}
 .show img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg)}
 .show .b{padding:14px 16px 16px}
 .when{color:var(--red);font-weight:600;font-size:14px}
@@ -188,7 +194,7 @@ function render() {
   if (!picks.length && !shows.some(s => s.extra)) { const d = document.createElement("div"); d.className = "empty"; d.textContent = "Our picks are coming soon. Check back shortly."; cal.append(d); return; }
   const byDay = {};
   list.forEach(s => (byDay[s.start.slice(0, 10)] = byDay[s.start.slice(0, 10)] || []).push(s));
-  const groupBy = items => { const g = {}; items.forEach(s => { const k = s.title.toLowerCase(); g[k] = g[k] || { title: s.title, venue: s.venue, img: s.img, s: s, times: [], items: [] }; g[k].times.push(shortTime(s)); g[k].items.push(s); }); return Object.values(g); };
+  const groupBy = items => { const g = {}; items.forEach(s => { const k = s.title.toLowerCase(); g[k] = g[k] || { title: s.title, venue: s.venue, img: s.img, s: s, times: [], items: [], mine: false }; g[k].mine = g[k].mine || !!(s.extra || s.mine); g[k].times.push(shortTime(s)); g[k].items.push(s); }); return Object.values(g); };
   const entry = (g, key) => {
     const e = document.createElement("div"); e.className = "ent";
     const bt = document.createElement("button"); bt.className = "entbtn"; bt.setAttribute("aria-label", `${g.title}, ${g.times[0]}, ${g.venue}`);
@@ -197,7 +203,9 @@ function render() {
     const nm = document.createElement("div"); nm.className = "nm"; nm.textContent = g.title;
     const tm = document.createElement("div"); tm.className = "tm"; tm.textContent = g.times[0];
     const vn = document.createElement("div"); vn.className = "vn"; vn.textContent = g.venue;
-    bt.append(th, nm, tm, vn); bt.onclick = () => openDay(key, g.items); e.append(bt);
+    bt.append(th, nm, tm, vn); bt.onclick = () => openDay(key, g.items);
+    if (g.mine) { e.className = "ent mine"; const bd = document.createElement("div"); bd.className = "minebadge"; bd.textContent = "\u2605 OUR SHOW"; e.append(bd); }
+    e.append(bt);
     if (g.times.length > 1) { const mb = document.createElement("button"); mb.className = "mtb"; mb.textContent = "More show times"; mb.onclick = () => openDay(key, g.items); e.append(mb); }
     return e;
   };
@@ -237,12 +245,13 @@ function openDay(key, items) {
   $("dayt").textContent = new Date(yy, mm - 1, dd).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
   const box = $("dayl"); box.textContent = "";
   items.forEach(s => {
-    const c = document.createElement("div"); c.className = "show";
+    const c = document.createElement("div"); c.className = "show" + (s.extra || s.mine ? " mine" : "");
     if (s.img) { const im = document.createElement("img"); im.src = s.img; im.alt = s.title; im.loading = "lazy"; c.append(im); }
     const b = document.createElement("div"); b.className = "b";
     const w = document.createElement("div"); w.className = "when"; w.textContent = timeOf(s);
     const h = document.createElement("h3"); h.textContent = s.title;
     const v = document.createElement("div"); v.className = "venue"; v.textContent = s.venue;
+    if (s.extra || s.mine) { const bd = document.createElement("div"); bd.className = "minebadge"; bd.textContent = "\u2605 OUR SHOW"; b.append(bd); }
     b.append(w, h, v);
     if (s.note) { const n = document.createElement("div"); n.className = "why"; n.textContent = "\u2605 " + s.note; b.append(n); }
     const a = document.createElement("a"); a.className = "btn"; a.target = "_blank"; a.rel = "sponsored noopener";
