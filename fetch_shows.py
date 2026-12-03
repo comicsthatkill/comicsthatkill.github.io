@@ -144,14 +144,23 @@ if os.path.exists("simpletix.txt"):
                 continue
             local = start_utc.astimezone(CT) if CT else start_utc
             loc = d.get("location") or {}
+            if isinstance(loc, list):
+                loc = loc[0] if loc else {}
             offers = d.get("offers") or {}
+            if isinstance(offers, list):
+                offers = next((o for o in offers if isinstance(o, dict)), {})
+            img = d.get("image")
+            if isinstance(img, list):
+                img = img[0] if img else None
+            if isinstance(img, dict):
+                img = img.get("url")
             shows.append({
                 "title": fix_text(d.get("name") or "Comics That Kill show"),
                 "venue": fix_text(loc.get("name") or "Houston"),
                 "start": local.strftime("%Y-%m-%dT%H:%M:%S"),
                 "price": offers.get("lowPrice"),
                 "url": d.get("url") or url,
-                "img": d.get("image"),
+                "img": img,
                 "mine": True,
             })
             print(f"SimpleTix {url}: added '{d.get('name')}' at {local}")
