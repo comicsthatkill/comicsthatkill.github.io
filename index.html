@@ -6,12 +6,15 @@
 <title>Curated Houston comedy</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#c8344f;--redd:#b02a43;--navy:#0f1b4c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#C08000;--redd:#9A6A00;--navy:#0f1b4c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
 :root[data-theme="dark"]{--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
-header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
+nav a.navbtn{background:#F0B000;color:var(--navy);font-weight:700;padding:9px 18px;border-radius:999px}
+nav a.navbtn:hover{background:#D99A00;color:var(--navy)}
+.soon{display:inline-block;background:#eef;color:var(--navy);font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:999px;margin-left:6px;vertical-align:2px}
 .logo{background:var(--navy);color:#fff;font-weight:800;padding:8px 14px;border-radius:4px;letter-spacing:.5px}
 nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
 nav a{color:inherit;text-decoration:none}
@@ -20,10 +23,10 @@ nav a{color:inherit;text-decoration:none}
 .ddm{position:absolute;top:100%;left:0;margin-top:8px;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.12);padding:6px;z-index:20}
 .ddm a{display:block;padding:8px 12px;border-radius:6px}.ddm a:hover{background:var(--bg)}nav>a:first-child{color:#2563eb}
 .hero{background:var(--card);text-align:center;padding:44px 20px 36px}
-.hero h1{font-size:clamp(26px,4.4vw,48px);margin:0 0 14px;font-weight:800;letter-spacing:-1px;background:linear-gradient(90deg,#e0407a,#8b4fd8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-size:clamp(26px,4.4vw,48px);margin:0 0 14px;font-weight:800;letter-spacing:-1px;background:linear-gradient(90deg,#F0B000,#C08000);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand{display:block;line-height:0;background:#fff;border-radius:10px;padding:4px 8px}.brand img{height:110px;width:auto;display:block}
 @media (max-width:700px){.brand img{height:68px}}
-.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}.social a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}.social a:hover{border-color:var(--red,#c8344f);color:#c8344f}.social a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}.social a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}.social a:hover{border-color:var(--red,#C08000);color:#C08000}.social a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .herologo{display:block;margin:0 auto 18px;height:auto;width:min(300px,70vw);background:#fff;border-radius:18px;padding:14px 18px}
 .hero p{margin:0 auto;max-width:760px;color:var(--mute);font-size:18px;line-height:1.5}
 main{max-width:1180px;margin:0 auto;padding:28px 14px 60px}
@@ -40,17 +43,17 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 .day{background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:130px;padding:6px;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:5px;position:relative}
 .day.blank{background:transparent;border-color:transparent}
 .num{font-size:13px;font-weight:600;color:var(--mute)}
-.day.today .num{background:var(--red);color:#fff;border-radius:999px;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center}
+.day.today .num{background:#F0B000;color:var(--navy);border-radius:999px;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center}
 .thumb{height:76px;border-radius:6px;background-size:cover;background-position:center;position:relative;overflow:hidden;color:#fff;font-size:10px;font-weight:700;display:flex;align-items:flex-end}
 .thumb span{background:rgba(0,0,0,.65);padding:1px 6px;border-top-right-radius:6px}
 .more{font:600 12px Inter,sans-serif;color:var(--red);background:none;border:0;padding:4px 0;text-align:left;cursor:pointer;text-decoration:underline}
-.cnt{display:none;position:absolute;top:4px;right:4px;background:var(--red);color:#fff;font-size:11px;font-weight:700;border-radius:999px;min-width:20px;height:20px;align-items:center;justify-content:center;padding:0 5px}
+.cnt{display:none;position:absolute;top:4px;right:4px;background:#F0B000;color:var(--navy);font-size:11px;font-weight:700;border-radius:999px;min-width:20px;height:20px;align-items:center;justify-content:center;padding:0 5px}
 .empty{padding:50px 20px;text-align:center;color:var(--mute);font-size:17px}
 .ent{display:block}
 .entbtn{display:block;width:100%;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
 .entbtn:hover .nm{color:var(--red)}
 .mtb{margin-top:8px;border:1.5px solid var(--red);color:var(--red);background:none;border-radius:999px;font:600 12px Inter,sans-serif;padding:5px 12px;cursor:pointer}
-.mtb:hover{background:var(--red);color:#fff}
+.mtb:hover{background:#F0B000;color:var(--navy)}
 .ent+.ent{margin-top:8px}
 .nm{font-size:12px;font-weight:700;line-height:1.25;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .tm{font-size:12px;color:var(--red);font-weight:600;margin-top:2px}
@@ -76,7 +79,7 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 .show h3{margin:6px 0 4px;font-size:19px}
 .venue{color:var(--mute);font-size:15px}
 .why{margin-top:10px;font-size:14px;background:var(--bg);border-left:3px solid var(--red);padding:8px 12px;border-radius:6px}
-.btn{display:inline-block;margin-top:14px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn{display:inline-block;margin-top:14px;background:#F0B000;color:var(--navy);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px;border:0;cursor:pointer;font-family:inherit}
 .btn:hover{background:var(--redd)}
 .aff{display:block;margin-top:8px;font-size:12px;color:var(--mute)}
 .disc{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color:var(--mute);font-size:13px;line-height:1.5}
@@ -91,8 +94,16 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 </head>
 <body>
 <header>
-<a class="brand" href="./" aria-label="Comics That Kill home"><img src="logo.png" alt="Comics That Kill" width="94" height="110"></a>
-<nav><a href="#">Home</a><a href="#">Shows</a><a href="#">Blog</a><details class="dd"><summary>Services</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" target="_blank" rel="noopener">Submissions</a></div></details><a href="#">Contact</a></nav></header>
+<a href="ctk-media.html" style="text-decoration:none"><span class="logo">CTK MEDIA</span></a>
+<nav>
+<a class="navbtn" href="meet-the-founder.html">Advertise</a>
+<a href="index.html">Houston Comedy Calendar</a>
+<a href="ctk-media.html#live">Live Events</a>
+<details class="dd"><summary>Digital Media</summary><div class="ddm"><a href="ctk-media.html#podcasts">Podcasts</a><a href="ctk-media.html#watch">Stand-Up Specials</a><a href="ctk-media.html#watch">Sketches</a><a href="ctk-media.html#watch">Movies</a><a href="ctk-media.html#watch">TV</a></div></details>
+<a href="ctk-media.html#commercials">Commercials</a>
+<a href="ctk-media.html#shop">Shop<span class="soon">Coming Soon</span></a>
+<a href="ctk-media.html#blog">Blog<span class="soon">Coming Soon</span></a>
+</nav></header>
 <section class="hero"><h1 id="headline"></h1><p id="subtext"></p>
 <div class="social"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg><span>YouTube</span></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg><span>Facebook</span></a></div></section>
 <main>
@@ -152,7 +163,7 @@ const pad = n => String(n).padStart(2, "0");
 const keyOf = (yy, mm, dd) => `${yy}-${pad(mm + 1)}-${pad(dd)}`;
 const timeOf = s => { const h = +s.start.slice(11, 13), mi = s.start.slice(14, 16); return `${h % 12 || 12}:${mi} ${h < 12 ? "AM" : "PM"}`; };
 const shortTime = s => timeOf(s).replace(":00", "").replace(" AM", "a").replace(" PM", "p");
-const GRADS = ["linear-gradient(135deg,#e0407a,#8b4fd8)","linear-gradient(135deg,#0f1b4c,#2d5be3)","linear-gradient(135deg,#7a1230,#e0613f)","linear-gradient(135deg,#0f6b5c,#3cb98a)"];
+const GRADS = ["linear-gradient(135deg,#0f1b4c,#2d5be3)","linear-gradient(135deg,#F0B000,#C08000)","linear-gradient(135deg,#0f1b4c,#C08000)","linear-gradient(135deg,#1b2a6b,#F0B000)"];
 const grad = s => GRADS[s.venue.length % GRADS.length];
 
 function visible() {
