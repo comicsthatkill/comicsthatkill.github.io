@@ -10,4 +10,3 @@
 #
 # Example (delete the # to turn it on, then replace with the real details):
 # 2026-10-10 8:00pm | Ranaan Hersberg | VENUE NAME | https://www.eventbrite.com/e/PASTE-THE-REAL-LINK | | Not to be missed
-2026-12-18 8:15pm | Your Whole Date Night, Planned — Comedy Show & Game Night | Zoomies Dog Park | https://www.simpletix.com/e/your-whole-date-night-planned-comedy-show-tickets-301804 | | Stand-up at 8:15, then board games till 10 PM. Free parking.

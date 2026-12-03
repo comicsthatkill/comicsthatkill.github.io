@@ -1,0 +1,6 @@
+# MIT'S OWN SIMPLETIX SHOWS - the calendar fetches these pages automatically, twice a day.
+# One SimpleTix event page per line. When a show is re-dated on SimpleTix, the calendar
+# updates itself - nothing to edit here unless a brand-new event page is created.
+# Lines starting with # are ignored.
+
+https://www.simpletix.com/e/your-whole-date-night-planned-comedy-show-tickets-301804

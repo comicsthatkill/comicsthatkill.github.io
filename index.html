@@ -291,9 +291,11 @@ function parseExtras(txt) {
   return out;
 }
 function applyPicks() {
-  // Mit's rule: on any day he has a show (a hand-added extra), his show trumps — no other show is featured as a pick that day.
-  const myDays = new Set(shows.filter(s => s.extra).map(s => s.start.slice(0, 10)));
-  shows.forEach(s => { if (s.extra) { s.pick = true; s.link = ""; return; } if (myDays.has(s.start.slice(0, 10))) { s.pick = false; s.note = ""; s.link = ""; return; } const t = s.title.toLowerCase(); const p = picks.find(p => t.includes(p.name)); s.pick = !!p; s.note = p ? p.note : ""; s.link = p && p.url ? p.url : ""; });
+  // Mit's rule: on any day he has a show (a hand-added extra, or one of his SimpleTix shows
+  // pulled in automatically and marked "mine"), his show trumps — no other show is featured as a pick that day.
+  const isMine = s => s.extra || s.mine;
+  const myDays = new Set(shows.filter(isMine).map(s => s.start.slice(0, 10)));
+  shows.forEach(s => { if (isMine(s)) { s.pick = true; s.link = ""; return; } if (myDays.has(s.start.slice(0, 10))) { s.pick = false; s.note = ""; s.link = ""; return; } const t = s.title.toLowerCase(); const p = picks.find(p => t.includes(p.name)); s.pick = !!p; s.note = p ? p.note : ""; s.link = p && p.url ? p.url : ""; });
   const vs = [...new Set(shows.filter(s => s.pick).map(s => s.venue))].sort();
   const cur = $("venue").value;
   $("venue").innerHTML = '<option value="">All Venues</option>';

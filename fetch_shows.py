@@ -113,6 +113,51 @@ if EB_TOKEN and os.path.exists("organizers.txt"):
 elif not EB_TOKEN:
     print("Eventbrite: no EVENTBRITE_TOKEN set, skipping")
 
+# ----- SimpleTix: Mit's own shows, from the standing event pages listed in simpletix.txt -----
+# Each SimpleTix page carries JSON-LD with the event's current date, so when a show is
+# re-dated on SimpleTix the calendar updates itself on the next run. No API key needed.
+# These are marked "mine": the calendar always features them, and they trump other picks that day.
+from datetime import datetime, timezone
+try:
+    from zoneinfo import ZoneInfo
+    CT = ZoneInfo("America/Chicago")
+except Exception:
+    CT = None
+
+if os.path.exists("simpletix.txt"):
+    for line in open("simpletix.txt", encoding="utf-8"):
+        url = line.split("#")[0].strip()
+        if not url.startswith("https://"):
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                html = r.read().decode("utf-8", "ignore")
+            m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+            if not m:
+                print(f"SimpleTix {url}: no JSON-LD found, skipping")
+                continue
+            d = json.loads(m.group(1))
+            start_utc = datetime.fromisoformat(d["startDate"].replace("Z", "+00:00"))
+            if start_utc < datetime.now(timezone.utc):
+                print(f"SimpleTix {url}: last date has passed, skipping")
+                continue
+            local = start_utc.astimezone(CT) if CT else start_utc
+            loc = d.get("location") or {}
+            offers = d.get("offers") or {}
+            shows.append({
+                "title": fix_text(d.get("name") or "Comics That Kill show"),
+                "venue": fix_text(loc.get("name") or "Houston"),
+                "start": local.strftime("%Y-%m-%dT%H:%M:%S"),
+                "price": offers.get("lowPrice"),
+                "url": d.get("url") or url,
+                "img": d.get("image"),
+                "mine": True,
+            })
+            print(f"SimpleTix {url}: added '{d.get('name')}' at {local}")
+        except Exception as ex:
+            print(f"SimpleTix {url}: skipped ({ex})")
+
 # Remove duplicates: same venue and start time, with matching or overlapping titles.
 # Keep the most reliable link: real Ticketmaster pages first, then TicketWeb, then the venue's own page.
 # Short ticketmaster.com/event/Z7r... cross-listings go last because some lead to "page not found".
