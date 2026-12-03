@@ -2,12 +2,8 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-Comedy Allstars
-Keropi Sánchez: Remastered (En Español)
-$2 BILL Two Dollar Comedy Show every Wednesday!
-Master Debaters
-WITCHY WEDNESDAYS: Wednesday Open Mic Comedy
 Dale Elliott Jr.
+Comedy Allstars
 The Best of TSG Headliner Series - Raambo2funny
 Karaoke every THURSDAY!
 BACK OF THE BUS: Thursday Open Mic Comedy
@@ -41,7 +37,10 @@ C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult
 PASS THE MIC: Tuesday Open Mic Comedy
 Ola Dada
 Liz Faublas-Wallace
+$2 BILL Two Dollar Comedy Show every Wednesday!
 Kinky Wednesdays
+Master Debaters
+WITCHY WEDNESDAYS: Wednesday Open Mic Comedy
 Nasser Al-Rayess
 Keith Alberstadt
 The Best of TSG Headliner Series - Ruben Medina
@@ -159,6 +158,7 @@ Jeff Allen: My Second'final' Farewell Tour
 Dan Carney
 Shapel Lacey
 Michael Kosta: Big Dad Energy
+Dale Jones
 Kunal Kamra (Language: Hindi)
 Jiaoying Summers
 Casey Rocket

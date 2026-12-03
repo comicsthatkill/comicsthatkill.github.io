@@ -1,49 +1,6 @@
 {
- "updated": "2026-12-02T18:02:15Z",
+ "updated": "2026-12-03T13:01:36Z",
  "shows": [
-  {
-   "title": "Comedy Allstars",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-02T19:30:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-12-02-2026/event/3A006578CF65F873",
-   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "Keropi S\u00e1nchez: Remastered (En Espa\u00f1ol)",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-02T19:30:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/keropi-sanchez-remastered-en-espanol-houston-texas-12-02-2026/event/3A00653B2D923F32",
-   "img": "https://s1.ticketm.net/dam/a/01b/b75866c2-2fa2-4848-a408-5b75385ee01b_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "$2 BILL Two Dollar Comedy Show every Wednesday!",
-   "venue": "The Secret Group",
-   "start": "2026-12-02T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/2-bill-two-dollar-comedy-show-every-wednesday-tickets-2004209357139",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192637134%2F3558237521%2F1%2Foriginal.20260903-234123?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.113&fp-y=0.474&s=8fcbe277bae4eb9f7c7bd8d6e2555488",
-   "extra": true
-  },
-  {
-   "title": "Master Debaters",
-   "venue": "The Secret Group",
-   "start": "2026-12-02T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/master-debaters-tickets-2004209364160",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186105427%2F3558237521%2F1%2Foriginal.20260603-215732?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.459&fp-y=0.062&s=407a0319bd1ae4b2bdaf6f5ca6173ebd",
-   "extra": true
-  },
-  {
-   "title": "WITCHY WEDNESDAYS: Wednesday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-02T23:59:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/witchy-wednesdays-wednesday-open-mic-comedy-tickets-2004209372184",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1116853183%2F3558237521%2F1%2Foriginal.20250907-205756?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.494449513382&fp-y=0.0152963126216&s=433d5d01aafb873c52d5f84bdb2bf590",
-   "extra": true
-  },
   {
    "title": "Dale Elliott Jr.",
    "venue": "Houston Improv",
@@ -129,14 +86,6 @@
    "url": "https://www.eventbrite.com/e/nothing-matters-emo-indie-punk-dance-party-tickets-2004209419325",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F929405653%2F2186820483043%2F1%2Foriginal.20250107-103040?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7dfcaef91c6c31a2f6a7f5f45e1905cf",
    "extra": true
-  },
-  {
-   "title": "Michael Yo",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-04T21:15:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/michael-yo-houston-texas-12-04-2026/event/3A00650AB86D94E9",
-   "img": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Comedy Allstars",
@@ -2270,7 +2219,7 @@
   {
    "title": "Cupid's Comedy Allstars",
    "venue": "Punch Line Houston",
-   "start": "2027-02-14T15:30:00",
+   "start": "2027-02-14T14:30:00",
    "price": null,
    "url": "https://www.ticketmaster.com/cupids-comedy-allstars-houston-texas-02-14-2027/event/3A00657D037CA502",
    "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
@@ -2726,6 +2675,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/michael-kosta-big-dad-energy-houston-texas-04-10-2027/event/3A0064EADB34DA4F",
    "img": "https://s1.ticketm.net/dam/a/8ec/3557067e-8b09-4209-a006-023fefb028ec_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Dale Jones",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-11T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/dale-jones-houston-texas-04-11-2027/event/3A006569BDFE9567",
+   "img": "https://s1.ticketm.net/dam/a/86b/cd4bcf11-b18c-4b3d-8ed2-991a6d5fb86b_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Kunal Kamra (Language: Hindi)",
