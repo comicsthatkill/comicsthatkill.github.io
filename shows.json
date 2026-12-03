@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:59:54Z",
+ "updated": "2026-12-03T22:45:50Z",
  "shows": [
   {
    "title": "Dale Elliott Jr.",
@@ -208,12 +208,12 @@
    "extra": true
   },
   {
-   "title": "Teachers Gone Bad Comedy: Trivia Edition",
+   "title": "Teachers Gone Bad Comedy",
    "venue": "Punch Line Houston",
    "start": "2026-12-06T15:30:00",
    "price": null,
-   "url": "https://www.ticketmaster.com/teachers-gone-bad-comedy-trivia-edition-houston-texas-12-06-2026/event/3A006528AFC791B7",
-   "img": "https://s1.ticketm.net/dam/e/414/8610a96c-e99c-4308-aed8-dac02db96414_TABLET_LANDSCAPE_16_9.jpg"
+   "url": "https://www.ticketmaster.com/teachers-gone-bad-comedy-houston-texas-12-06-2026/event/3A006528AFC791B7",
+   "img": "https://s1.ticketm.net/dam/e/d0d/4af18ce6-8540-42c5-ba99-b6e869fa7d0d_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Bruce Bruce *New Material*",
@@ -2813,12 +2813,44 @@
    "img": "https://s1.ticketm.net/dam/a/be8/e5189d29-b6d4-4703-a7df-f9bbb25e7be8_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-04-27T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfZv",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-04-28T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfZ7",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-04-29T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfva",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Ashley Gavin",
    "venue": "Houston Improv",
    "start": "2027-04-30T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343054?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-04-30T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfv8",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ashley Gavin",
@@ -2829,12 +2861,28 @@
    "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-01T14:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfvK",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Ashley Gavin",
    "venue": "Houston Improv",
    "start": "2027-05-01T19:00:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343064?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-01T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfvf",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ashley Gavin",
@@ -2845,12 +2893,52 @@
    "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-02T14:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZf74",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Ashley Gavin",
    "venue": "Houston Improv",
    "start": "2027-05-02T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343084?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-02T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfaS",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-04T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfA3",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-05T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfA4",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-06T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfAp",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Peter Antoniou: Brain Teaser",
@@ -2877,6 +2965,14 @@
    "img": "https://s1.ticketm.net/dam/a/597/a6675b28-8ab7-4b56-956e-e83dbfd4c597_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-07T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfA9",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Matthew Broussard",
    "venue": "Punch Line Houston",
    "start": "2027-05-07T21:15:00",
@@ -2891,6 +2987,14 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/jason-cheny-houston-improv-tickets/14316384?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/597/a6675b28-8ab7-4b56-956e-e83dbfd4c597_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-08T14:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfA_",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Jason Cheny",
@@ -2909,6 +3013,14 @@
    "img": "https://s1.ticketm.net/dam/a/47c/f4a0ce93-7afa-4083-8c9b-586f0337947c_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-08T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfAO",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Matthew Broussard",
    "venue": "Punch Line Houston",
    "start": "2027-05-08T21:15:00",
@@ -2923,6 +3035,14 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/jason-cheny-houston-improv-tickets/14316374?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/597/a6675b28-8ab7-4b56-956e-e83dbfd4c597_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Oh, Mary! (Touring)",
+   "venue": "Sarofim Hall- Hobby Center",
+   "start": "2027-05-09T14:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfk3",
+   "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ian Bagg",
