@@ -63,6 +63,15 @@ footer a{color:inherit}
 /* Mobile pass (Dec 3, 2026) */
 img{max-width:100%}
 @media (max-width:640px){
+  /* Mobile menu fix (Dec 4, 2026): one row, no stacking */
+  nav{flex-wrap:nowrap;overflow-x:auto;gap:16px;scrollbar-width:none;padding-bottom:2px}
+  nav::-webkit-scrollbar{display:none}
+  nav a,nav summary{white-space:nowrap}
+  .navbtn{padding:8px 15px}
+  .soon{font-size:9px;padding:1px 5px;margin-left:5px}
+  .dd{position:static}
+  .ddm{left:12px;right:12px;top:100%;margin-top:6px;min-width:0}
+
   html,body{overflow-x:clip}
   header{gap:12px}
   nav{gap:12px;font-size:14px}
