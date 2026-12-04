@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:27:29Z",
+ "updated": "2026-12-04T12:22:52Z",
  "shows": [
   {
    "title": "Michael Yo",
@@ -2046,6 +2046,15 @@
    "url": "https://www.eventbrite.com/e/madds-buckley-tickets-2002172995326",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194232088%2F3558237521%2F1%2Foriginal.20260923-210005?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.495&fp-y=0.025&s=adac74c1d16048a5cfe95d8ce54238e0",
    "extra": true
+  },
+  {
+   "title": "Comedy & Candles",
+   "venue": "Zoomies Dog Park",
+   "start": "2027-02-05T19:00:00",
+   "price": 5.72,
+   "url": "https://www.simpletix.com/e/comedy-candles-tickets-304471",
+   "img": "https://cdn.simpletix.com/d40d8117-313a-49ea-ae2f-d671c0a1235d/shows/888/639319812902644318639315217835923283banner-dec18-original-logo.png",
+   "mine": true
   },
   {
    "title": "Ruby Setnik",
