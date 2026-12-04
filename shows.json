@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:22:52Z",
+ "updated": "2026-12-04T19:31:35Z",
  "shows": [
   {
    "title": "Michael Yo",
@@ -2445,6 +2445,14 @@
    "img": "https://s1.ticketm.net/dam/a/e21/b3062972-f063-433d-b65f-ad8dd9a9ae21_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "NOEL MILLER: LIVE",
+   "venue": "Houston Improv",
+   "start": "2027-03-12T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/noel-miller-live-houston-improv-tickets/15063683?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/4a9/ffee1723-a1b5-4c6b-9787-75bd89d914a9_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Ben Palmer",
    "venue": "Punch Line Houston",
    "start": "2027-03-12T21:15:00",
@@ -2453,12 +2461,28 @@
    "img": "https://s1.ticketm.net/dam/a/e21/b3062972-f063-433d-b65f-ad8dd9a9ae21_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "NOEL MILLER: LIVE",
+   "venue": "Houston Improv",
+   "start": "2027-03-12T21:45:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/noel-miller-live-houston-improv-tickets/15063713?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/4a9/ffee1723-a1b5-4c6b-9787-75bd89d914a9_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
    "venue": "713 Music Hall",
    "start": "2027-03-13T17:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-houston-texas-03-13-2027/event/3A00652B2F1B8695",
    "img": "https://s1.ticketm.net/dam/a/a1f/6aec4b02-7063-4485-bcc9-242f0eef6a1f_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "NOEL MILLER: LIVE",
+   "venue": "Houston Improv",
+   "start": "2027-03-13T19:00:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/noel-miller-live-houston-improv-tickets/15063693?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/4a9/ffee1723-a1b5-4c6b-9787-75bd89d914a9_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ben Palmer",
@@ -2483,6 +2507,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/ben-palmer-houston-texas-03-13-2027/event/3A00654B49EC595A",
    "img": "https://s1.ticketm.net/dam/a/e21/b3062972-f063-433d-b65f-ad8dd9a9ae21_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "NOEL MILLER: LIVE",
+   "venue": "Houston Improv",
+   "start": "2027-03-13T21:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/noel-miller-live-houston-improv-tickets/15063703?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/4a9/ffee1723-a1b5-4c6b-9787-75bd89d914a9_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Sean Reilly & Friends",
