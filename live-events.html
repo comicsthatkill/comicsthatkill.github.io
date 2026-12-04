@@ -10,7 +10,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
-header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 140px 8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
 .logo{background:var(--navy);color:#fff;font-weight:800;padding:8px 14px;border-radius:4px;letter-spacing:.5px}
 .brandlogo{height:48px;width:auto;display:block}
 .topsocial{position:absolute;top:8px;right:24px;height:48px;display:flex;gap:14px;align-items:center}.topsocial a{color:inherit;display:inline-flex}.topsocial a:hover{color:#C08000}
@@ -125,6 +125,13 @@ img{max-width:100%}
 
 /* Burger panel fix (Dec 4, 2026): panel links in navy ink, not header white */
 .burgermenu a{color:var(--ink)}
+
+/* Socials move (Dec 4, 2026): out of the header, into the footer and the hamburger panel */
+.footsocial{display:flex;gap:18px;justify-content:center;margin-bottom:10px}
+.footsocial a{color:#fff;display:inline-flex}
+.footsocial a:hover{color:#F0B000}
+.burgersocial{display:flex;gap:18px;justify-content:center;padding:10px 0 4px;margin-top:6px;border-top:1px solid var(--line)}
+.burgersocial a{color:var(--ink);display:inline-flex}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5S9W9W87Y3"></script>
@@ -138,8 +145,8 @@ img{max-width:100%}
 <body>
 <header>
   <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
-  <nav> <details class="burger"><summary aria-label="More menu items">&#9776;</summary><div class="burgermenu"><a href="index.html#shop">Shop<span class="soon">Coming Soon</span></a><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a></div></details> <a class="navbtn" href="advertise.html">Advertise</a> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="live-events.html">Our Shows</a><a href="calendar.html">Houston Comedy Calendar</a><a href="index.html#watch">Digital Media</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz">Get Featured</a><a href="index.html#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="index.html#shop">Shop<span class="soon">Coming Soon</span></a> <details class="dd dd-si"><summary>Stay Informed</summary><div class="ddm"><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a></div></details> </nav>
-<div class="topsocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div>
+  <nav> <details class="burger"><summary aria-label="More menu items">&#9776;</summary><div class="burgermenu"><a href="index.html#shop">Shop<span class="soon">Coming Soon</span></a><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><div class="burgersocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div></div></details> <a class="navbtn" href="advertise.html">Advertise</a> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="live-events.html">Our Shows</a><a href="calendar.html">Houston Comedy Calendar</a><a href="index.html#watch">Digital Media</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz">Get Featured</a><a href="index.html#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="index.html#shop">Shop<span class="soon">Coming Soon</span></a> <details class="dd dd-si"><summary>Stay Informed</summary><div class="ddm"><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a></div></details> </nav>
+
 </header>
 
 <section class="hero">
@@ -186,6 +193,7 @@ img{max-width:100%}
 </main>
 
 <footer>
+  <div class="footsocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div>
   <p>© CTK Media — Comics That Kill · Houston, TX</p>
 </footer>
 </body>
