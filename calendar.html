@@ -101,15 +101,6 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 /* Mobile pass (Dec 3, 2026) */
 img{max-width:100%}
 @media (max-width:640px){
-  /* Mobile menu fix (Dec 4, 2026): one row, no stacking */
-  nav{flex-wrap:nowrap;overflow-x:auto;gap:16px;scrollbar-width:none;padding-bottom:2px}
-  nav::-webkit-scrollbar{display:none}
-  nav a,nav summary{white-space:nowrap}
-  .navbtn{padding:8px 15px}
-  .soon{font-size:9px;padding:1px 5px;margin-left:5px}
-  .dd{position:static}
-  .ddm{left:12px;right:12px;top:100%;margin-top:6px;min-width:0}
-
   html,body{overflow-x:clip}
   header{gap:12px}
   nav{gap:12px;font-size:14px}
@@ -125,6 +116,21 @@ img{max-width:100%}
   .stat{padding:16px 4px}
   .vision,.book{padding:30px 20px}
   footer{padding:22px 16px}
+}
+
+/* Mobile menu fix v2 (Dec 4, 2026): full-width row, no dead block on the right */
+@media (max-width:640px){
+  header{padding-right:24px}
+  nav{flex-wrap:nowrap;width:100%;justify-content:space-between;gap:10px;overflow-x:visible}
+  nav a,nav summary{white-space:nowrap}
+  .navbtn{padding:8px 14px}
+  .soon{display:none}
+  .dd{position:static}
+  .ddm{left:12px;right:12px;top:100%;margin-top:6px;min-width:0}
+}
+@media (max-width:380px){
+  nav{font-size:13px;gap:8px}
+  .navbtn{padding:7px 11px}
 }
 </style>
 <script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7879732-b35f-405a-ace8-2e40744033b21.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
