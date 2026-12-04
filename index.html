@@ -3,102 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Curated Houston comedy</title>
+<title>CTK Media — A National Comedy Media &amp; Live Events Company</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#C08000;--redd:#9A6A00;--navy:#0f1b4c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#C08000;--redd:#9A6A00;--navy:#0f1b4c;--gold:#F0B000;box-sizing:border-box}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
-:root[data-theme="dark"]{--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
 header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
-nav a.navbtn{background:#F0B000;color:var(--navy);font-weight:700;padding:9px 18px;border-radius:999px}
-nav a.navbtn:hover{background:#D99A00;color:var(--navy)}
-.soon{display:inline-block;background:#eef;color:var(--navy);font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.micro{margin:16px auto 0;color:#9aa3c7;font-size:14.5px}
+.ctaband{text-align:center;padding:44px 24px;background:var(--navy)}
+.ctaband p{color:#c7cbdd;margin:0 auto 20px;max-width:640px;font-size:17px;line-height:1.55}
 .logo{background:var(--navy);color:#fff;font-weight:800;padding:8px 14px;border-radius:4px;letter-spacing:.5px}
 .brandlogo{height:48px;width:auto;display:block}
 .topsocial{display:flex;gap:14px;align-items:center;margin-left:auto}.topsocial a{color:inherit;display:inline-flex}.topsocial a:hover{color:#C08000}
-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;align-items:center}
 nav a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--red)}
+nav a.navbtn{background:#F0B000;color:var(--navy);font-weight:700;padding:9px 18px;border-radius:999px}
+nav a.navbtn:hover{background:#D99A00;color:var(--navy)}
 .dd{position:relative}.dd summary{cursor:pointer;list-style:none}.dd summary::-webkit-details-marker{display:none}
 .dd summary::after{content:" \25BE";font-size:12px}
-.ddm{position:absolute;top:100%;left:0;margin-top:8px;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.12);padding:6px;z-index:20}
-.ddm a{display:block;padding:8px 12px;border-radius:6px}.ddm a:hover{background:var(--bg)}nav>a:first-child{color:#2563eb}
-.hero{background:var(--card);text-align:center;padding:44px 20px 36px}
-.hero h1{font-size:clamp(26px,4.4vw,48px);margin:0 0 14px;font-weight:800;letter-spacing:-1px;background:linear-gradient(90deg,#F0B000,#C08000);-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand{display:block;line-height:0;background:#fff;border-radius:10px;padding:4px 8px}.brand img{height:110px;width:auto;display:block}
-@media (max-width:700px){.brand img{height:68px}}
-.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}.social a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}.social a:hover{border-color:var(--red,#C08000);color:#C08000}.social a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
-.herologo{display:block;margin:0 auto 18px;height:auto;width:min(300px,70vw);background:#fff;border-radius:18px;padding:14px 18px}
-.hero p{margin:0 auto;max-width:760px;color:var(--mute);font-size:18px;line-height:1.5}
-main{max-width:1180px;margin:0 auto;padding:28px 14px 60px}
-.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
-.bar h2{margin:0;font-size:24px;min-width:190px;text-align:center}
-.sp{flex:1}
-.pill,.nb{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font:500 15px Inter,sans-serif;cursor:pointer}
-.nb{width:44px;padding:10px 0;font-size:18px}
-.pill:disabled,.nb:disabled{opacity:.35;cursor:default}
-select{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:11px 16px;border-radius:999px;font:500 14px Inter,sans-serif}
-button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
-.wk,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.wk div{text-align:center;color:var(--mute);font-size:13px;font-weight:600;padding:6px 0}
-.day{background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:130px;padding:6px;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:5px;position:relative}
-.day.blank{background:transparent;border-color:transparent}
-.num{font-size:13px;font-weight:600;color:var(--mute)}
-.day.today .num{background:#F0B000;color:var(--navy);border-radius:999px;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center}
-.thumb{height:76px;border-radius:6px;background-size:cover;background-position:center;position:relative;overflow:hidden;color:#fff;font-size:10px;font-weight:700;display:flex;align-items:flex-end}
-.thumb span{background:rgba(0,0,0,.65);padding:1px 6px;border-top-right-radius:6px}
-.more{font:600 12px Inter,sans-serif;color:var(--red);background:none;border:0;padding:4px 0;text-align:left;cursor:pointer;text-decoration:underline}
-.cnt{display:none;position:absolute;top:4px;right:4px;background:#F0B000;color:var(--navy);font-size:11px;font-weight:700;border-radius:999px;min-width:20px;height:20px;align-items:center;justify-content:center;padding:0 5px}
-.empty{padding:50px 20px;text-align:center;color:var(--mute);font-size:17px}
-.ent{display:block}
-.entbtn{display:block;width:100%;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
-.entbtn:hover .nm{color:var(--red)}
-.mtb{margin-top:8px;border:1.5px solid var(--red);color:var(--red);background:none;border-radius:999px;font:600 12px Inter,sans-serif;padding:5px 12px;cursor:pointer}
-.mtb:hover{background:#F0B000;color:var(--navy)}
-.ent+.ent{margin-top:8px}
-.nm{font-size:12px;font-weight:700;line-height:1.25;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tm{font-size:12px;color:var(--red);font-weight:600;margin-top:2px}
-.mt{color:var(--mute);font-weight:500;text-decoration:underline}
-.vn{font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.agenda .dh{font-weight:700;margin:20px 0 8px;font-size:16px}
-.agenda .ag{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px}
-.agenda .entbtn{display:grid;grid-template-columns:96px 1fr;gap:2px 12px;align-items:center}
-.agenda .mtb{font-size:13px;padding:8px 16px;margin-top:10px}
-.agenda .thumb{grid-row:1/4;height:60px;width:96px}
-.agenda .nm{font-size:15px;margin-top:0}
-.agenda .tm,.agenda .vn{font-size:13px}
-@media (max-width:700px){.hero p{font-size:16px}.bar h2{min-width:150px;font-size:20px}}
-.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
-.ov.on{display:flex}
-.modal{background:var(--card);color:var(--ink);border-radius:16px;max-width:520px;width:100%;max-height:88vh;overflow:auto;padding:24px 20px;position:relative}
-.modal h2{margin:0 0 14px;font-size:22px;padding-right:30px}
-.x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:28px;color:var(--mute);cursor:pointer}
-.show{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px}
-.ent.mine{background:linear-gradient(135deg,#F0B000,#C08000);border-radius:12px;padding:6px}
-.ent.mine .nm{font-weight:800;color:#0f1b4c}
-.ent.mine .tm,.ent.mine .vn{color:#0f1b4c;font-weight:700}
-.minebadge{display:inline-block;background:#0f1b4c;color:#F0B000;font:700 10px Inter,sans-serif;letter-spacing:.08em;padding:2px 7px;border-radius:999px;margin-bottom:4px}
-.show.mine{border:2px solid #C08000;box-shadow:0 4px 18px rgba(192,128,0,.35)}
-.show .minebadge{font-size:11px;padding:3px 9px}
-.show img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg)}
-.show .b{padding:14px 16px 16px}
-.when{color:var(--red);font-weight:600;font-size:14px}
-.show h3{margin:6px 0 4px;font-size:19px}
-.venue{color:var(--mute);font-size:15px}
-.why{margin-top:10px;font-size:14px;background:var(--bg);border-left:3px solid var(--red);padding:8px 12px;border-radius:6px}
-.btn{display:inline-block;margin-top:14px;background:#F0B000;color:var(--navy);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px;border:0;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--redd)}
-.aff{display:block;margin-top:8px;font-size:12px;color:var(--mute)}
-.disc{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color:var(--mute);font-size:13px;line-height:1.5}
-.nl{text-align:center;max-width:440px}
-.nl h2{font-size:26px;letter-spacing:-.5px;padding-right:0}
-.nl p{margin:0 0 20px;color:var(--mute);line-height:1.5}
-.nl input[type=email]{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:999px;font:16px Inter,sans-serif;background:var(--bg);color:var(--ink);margin-bottom:12px}
-.nl .btn{display:block;width:100%;margin-top:0}
-.later{margin-top:12px;background:none;border:0;color:var(--mute);cursor:pointer;font:14px Inter,sans-serif;text-decoration:underline}
+.ddm{position:absolute;top:100%;left:0;margin-top:8px;min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.12);padding:6px;z-index:20}
+.ddm a{display:block;padding:8px 12px;border-radius:6px}.ddm a:hover{background:var(--bg)}
+.soon{font-size:10px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.hero{background:var(--navy);color:#fff;text-align:center;padding:64px 20px 54px}
+.hero h1{font-size:clamp(30px,5vw,56px);margin:0 0 16px;font-weight:800;letter-spacing:-1px;line-height:1.08}
+.hero h1 .accent{background:linear-gradient(90deg,#F0B000,#C08000);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0 auto 28px;max-width:780px;color:#c7cbdd;font-size:19px;line-height:1.55}
+.hero .herologo{display:block;margin:0 auto 26px;width:min(240px,58vw);height:auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none}
+.btn-red{background:#F0B000;color:var(--navy)}.btn-red:hover{background:#D99A00}
+.btn-ghost{border:1px solid #4a5480;color:#fff}.btn-ghost:hover{border-color:#fff}
+main{max-width:1180px;margin:0 auto;padding:44px 16px 70px}
+section{margin-bottom:56px}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.5px;margin:0 0 8px}
+.sub{color:var(--mute);font-size:17px;line-height:1.55;max-width:820px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:15px;line-height:1.55}
+.tag{display:inline-block;margin-top:14px;font-size:11px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.tag-live{background:#e7f6ec;color:#177245}
+.tag-soon{background:#fdf3e0;color:#96690a}
+.cities{display:flex;gap:10px;flex-wrap:wrap}
+.city{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px}
+.city.live{border-color:var(--red);color:var(--red)}
+.reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.stat b{display:block;font-size:26px;font-weight:800}
+.stat span{color:var(--mute);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.why{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+.why p{font-size:18px;line-height:1.65;margin:0 0 14px}
+.why p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);background:var(--card);padding:26px 20px;text-align:center;color:var(--mute);font-size:14px}
+footer a{color:inherit}
 </style>
-<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7879732-b35f-405a-ace8-2e40744033b21.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5S9W9W87Y3"></script>
 <script>
@@ -110,253 +71,124 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 </head>
 <body>
 <header>
-<a href="ctk-media.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
-<nav>
-<a class="navbtn" href="advertise.html">Advertise</a>
-<a href="live-events.html">Live Events</a>
-<a href="index.html">Houston Comedy Calendar</a>
-<details class="dd"><summary>Digital Media</summary><div class="ddm"><a href="ctk-media.html#podcasts">Podcasts</a><a href="ctk-media.html#watch">Stand-Up Specials</a><a href="ctk-media.html#watch">Sketches</a><a href="ctk-media.html#watch">Movies</a><a href="ctk-media.html#watch">TV</a></div></details>
-<a href="ctk-media.html#shop">Merch<span class="soon">Coming Soon</span></a>
-<a href="ctk-media.html#blog">Blog<span class="soon">Coming Soon</span></a>
-</nav><div class="topsocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div>
+  <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
+  <nav>
+    <a class="navbtn" href="advertise.html">Advertise</a>
+    <a href="live-events.html">Live Events</a>
+    <a href="calendar.html">Houston Comedy Calendar</a>
+    <details class="dd"><summary>Digital Media</summary><div class="ddm"><a href="#family">Podcasts</a><a href="#watch">Stand-Up Specials</a><a href="#watch">Sketches</a><a href="#watch">Movies</a><a href="#watch">TV</a></div></details>
+    <a href="#shop">Merch<span class="soon">Coming Soon</span></a>
+    <a href="#blog">Comedy News<span class="soon">Coming Soon</span></a>
+  </nav>
+<div class="topsocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div>
 </header>
-<section class="hero"><h1 id="headline"></h1><p id="subtext"></p>
+
+<section class="hero">
+  <img class="herologo" src="ctk-logo-transparent-white.png" alt="Comics That Kill — CTK Media">
+  <h1>A national comedy media<br>&amp; live events company.<br><span class="accent">This is CTK Media.</span></h1>
+  <p>Every format of comedy — stand-up, sketches, movies, TV, podcasts — plus commercials and ads, on every visual and audio platform there is.</p>
+  <div class="cta">
+    <a class="btn btn-red" href="advertise.html">Advertise</a>
+    <a class="btn btn-ghost" href="live-events.html">See Live Shows</a>
+  </div>
+  <p class="micro">15-minute intro call. No deck, no rate card — we build it around your goals.</p>
 </section>
+
 <main>
-<div class="bar">
- <button class="nb" id="prev" aria-label="Previous month">&lsaquo;</button>
- <h2 id="mtitle" aria-live="polite"></h2>
- <button class="nb" id="next" aria-label="Next month">&rsaquo;</button>
- <button class="pill" id="todayBtn">Today</button>
- <span class="sp"></span>
- <select id="venue" aria-label="Venue"><option value="">All Venues</option></select>
+
+<section id="live">
+  <h2>Comedy + Game Night — our flagship show</h2>
+  <p class="sub">A stand-up comedy show followed by board games. The #1 Friday night choice in Houston — and by 2030, in every major comedy city in the US. We are moving quickly: by February we will have 2–3 locations running the show.</p>
+  <div class="cities">
+    <span class="city live">Houston — Live Now</span>
+    <span class="city">Austin — Coming Soon</span>
+    <span class="city">New York — Coming Soon</span>
+    <span class="city">Los Angeles — Coming Soon</span>
+    <span class="city">Chicago — Coming Soon</span>
+    <span class="city">Atlanta — Coming Soon</span>
+  </div>
+</section>
+
+<div class="ctaband">
+  <p>Founding partners get in while this is being built — positioning locked in as the audience scales.</p>
+  <a class="btn btn-red" href="advertise.html">Advertise</a>
 </div>
-<div id="cal"></div>
+
+<section id="watch">
+  <h2>Digital Media — every format of comedy</h2>
+  <p class="sub">An unlimited roster of comedians, curated. They write and do their thing — we put them in front of the world, and some of them get famous.</p>
+  <div class="grid">
+    <div class="card"><h3>Stand-Up Specials</h3><p>Filmed specials from the comedians we curate, released across streaming and social.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><h3>Sketches</h3><p>Short-form sketch comedy built for sharing — the gateway to discovering your next favorite comedian.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><h3>Movies</h3><p>Comedy features from the CTK roster and the CTK world.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><h3>TV</h3><p>Comedy series developed with our comedians, for every screen.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><h3>Podcasts</h3><p>Home of Hot Breath! — the podcast that interviews comedians about comedy — and the CTK podcast slate.</p><span class="tag tag-live">Live Now</span></div>
+    <div class="card"><h3>Live Shows</h3><p>Comedy + Game Night and the CTK live calendar — curated Houston comedy, growing city by city.</p><span class="tag tag-live">Live Now</span></div>
+  </div>
+</section>
+
+
+
+<section id="family">
+  <h2>The CTK Media family</h2>
+  <p class="sub">CTK Media is more than one brand. These are the properties under the roof:</p>
+  <div class="grid">
+    <div class="card"><img src="hotbreath-logo.png" alt="Hot Breath!" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Hot Breath! Media</h3><p>Home of the Hot Breath! podcast — 400 episodes of comedians interviewing comedians — plus a course catalogue for comedians and a community of 10,000 comedians.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><img src="respun-logo.png" alt="Respun Podcast — the best comedy tracks you haven't heard" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Respun</h3><p>The gateway to discovering your next favorite comedian.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><img src="savvy-logo.png" alt="Savvy Comic" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Savvy Comic</h3><p>A podcast about the business of comedy.</p><span class="tag tag-soon">Coming Soon</span></div>
+  </div>
+</section>
+
+<section id="partner">
+  <h2>Partner with us</h2>
+  <p class="sub">We are bringing on a small number of founding partners who grow with this — businesses in the picture now, while it is being built, with partner positioning locked in as the audience and the company scale.</p>
+  <div class="reach">
+    <div class="stat"><b>127,000</b><span>Instagram</span></div>
+    <div class="stat"><b>90,600</b><span>YouTube</span></div>
+    <div class="stat"><b>34,800</b><span>Threads</span></div>
+    <div class="stat"><b>11,000</b><span>Facebook</span></div>
+    <div class="stat"><b>341,964</b><span>Total reach incl. partners</span></div>
+  </div>
+  <p class="sub" style="margin-top:22px">The full case — the founder, the vision, and the numbers — lives on one page.</p>
+  <div class="cta" style="justify-content:flex-start">
+    <a class="btn btn-red" href="advertise.html">Meet the Founder</a>
+  </div>
+</section>
+
+<section id="shop">
+  <h2>Merch</h2>
+  <p class="sub">Digital products and merch from CTK Media and our comedians.</p>
+  <div class="grid">
+    <div class="card"><h3>Digital Products</h3><p>Courses, specials, and downloads from the CTK roster.</p><span class="tag tag-soon">Coming Soon</span></div>
+    <div class="card"><h3>Merch</h3><p>CTK Media and Comedy + Game Night gear.</p><span class="tag tag-soon">Coming Soon</span></div>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>Comedy News</h2>
+  <p class="sub">Where to see live comedy — major comedians' tour dates, city guides, and what's on — plus stories from inside CTK Media.</p>
+  <div class="grid">
+    <div class="card"><h3>Tour Dates &amp; City Guides</h3><p>Find the show. Plan the night.</p><span class="tag tag-soon">Coming Soon</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Why it matters</h2>
+  <div class="why">
+    <p>It's for the comedians first — comedians get to live the life they want to live, doing the only thing they want to do. We curate comedians and curate comedy, and we lift the whole comedy community.</p>
+    <p>And it's for the audience. We make their day. We help them escape. We help them feel seen, heard, and represented — loved, happy, and connected. And from that place, they go out and connect with others in real life.</p>
+  </div>
+</section>
+
+<div class="ctaband">
+  <p>One conversation starts it. 15 minutes, your goals, a solution we build together.</p>
+  <a class="btn btn-red" href="advertise.html">Advertise</a>
+</div>
+
 </main>
-<footer class="disc">Some links on this site are affiliate links. If you buy tickets through them, we may earn a small commission at no extra cost to you. It helps keep our picks free.</footer>
 
-<div class="ov" id="dayov" role="dialog" aria-modal="true" aria-labelledby="dayt"><div class="modal"><button class="x" id="dayx" aria-label="Close">&times;</button><h2 id="dayt"></h2><div id="dayl"></div></div></div>
-
-<div class="ov" id="nov" role="dialog" aria-modal="true" aria-labelledby="nt"><div class="modal nl"><button class="x" id="nx" aria-label="Close">&times;</button>
-<div id="nform"><h2 id="nt">Get tonight's best comedy show in your inbox</h2>
-<p>Hand-picked by us, sent every evening. Save time on comedy night.</p>
-<form id="nf" method="post"><input type="email" name="email" id="nemail" placeholder="you@example.com" required aria-label="Email address"><button class="btn" type="submit">Sign me up</button></form>
-<button class="later" id="nl">No thanks</button></div>
-<div id="nok" style="display:none"><h2>You're on the list.</h2><p>Look for our first email soon.</p></div></div></div>
-
-<script>
-// ===== EDIT YOUR HEADLINE HERE =====
-const HEADLINE = "Hand Picked Comedy Shows";
-const SUBTEXT = "Curated Houston comedy. Updated daily.";
-// Your affiliate links are read from the file affiliate.txt (no need to edit this page).
-// Each line: website | tracking link. Only links to a listed website get its tracking link.
-let AFFILIATE_RULES = [];
-fetch("affiliate.txt", { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(x => {
-  AFFILIATE_RULES = x.split("\n").map(s => s.trim()).filter(s => s && !s.startsWith("#")).map(s => {
-    const i = s.indexOf("|");
-    return i < 0 ? { domain: "ticketmaster.com", link: s } : { domain: s.slice(0, i).trim().toLowerCase().replace(/^www\./, ""), link: s.slice(i + 1).trim() };
-  }).filter(r => r.domain && r.link.startsWith("https://"));
-}).catch(() => {});
-const TICKET_URL = "https://www.ticketmaster.com/";
-// ===================================
-document.getElementById("headline").textContent = HEADLINE;
-document.getElementById("subtext").textContent = SUBTEXT;
-document.title = HEADLINE;
-const $ = id => document.getElementById(id);
-const wrap = u => {
-  let h; try { h = new URL(u).hostname; } catch (e) { return u; }
-  const r = AFFILIATE_RULES.find(r => h === r.domain || h.endsWith("." + r.domain));
-  if (!r) return u;
-  return r.link + (r.link.includes("?") ? "&" : "?") + "u=" + encodeURIComponent(u);
-};
-
-let shows = [], picks = [], picksLoaded = false;
-const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-const now = new Date();
-const thisY = now.getFullYear(), thisM = now.getMonth();
-let y = thisY, m = thisM;
-const pad = n => String(n).padStart(2, "0");
-const keyOf = (yy, mm, dd) => `${yy}-${pad(mm + 1)}-${pad(dd)}`;
-const timeOf = s => { const h = +s.start.slice(11, 13), mi = s.start.slice(14, 16); return `${h % 12 || 12}:${mi} ${h < 12 ? "AM" : "PM"}`; };
-const shortTime = s => timeOf(s).replace(":00", "").replace(" AM", "a").replace(" PM", "p");
-const GRADS = ["linear-gradient(135deg,#0f1b4c,#2d5be3)","linear-gradient(135deg,#F0B000,#C08000)","linear-gradient(135deg,#0f1b4c,#C08000)","linear-gradient(135deg,#1b2a6b,#F0B000)"];
-const grad = s => GRADS[s.venue.length % GRADS.length];
-
-function visible() {
-  const cutoff = Date.now() - 72e5, v = $("venue").value;
-  return shows.filter(s => s.pick && (!v || s.venue === v) && new Date(s.start) > cutoff);
-}
-function thumb(s) {
-  const t = document.createElement("div"); t.className = "thumb";
-  t.style.backgroundImage = s.img ? `url("${s.img}")` : "none";
-  if (!s.img) t.style.background = grad(s);
-  const sp = document.createElement("span"); sp.textContent = shortTime(s); t.append(sp); return t;
-}
-function render() {
-  const cal = $("cal"); cal.textContent = "";
-  $("mtitle").textContent = `${MONTHS[m]} ${y}`;
-  const list = visible();
-  const last = list.length ? list[list.length - 1].start : null;
-  const lastY = last ? +last.slice(0, 4) : thisY, lastM = last ? +last.slice(5, 7) - 1 : thisM;
-  $("prev").disabled = (y === thisY && m === thisM) || (y * 12 + m <= thisY * 12 + thisM);
-  $("next").disabled = y * 12 + m >= Math.max(lastY * 12 + lastM, thisY * 12 + thisM);
-  if (!picksLoaded) { const d = document.createElement("div"); d.className = "empty"; d.textContent = "Loading..."; cal.append(d); return; }
-  if (!picks.length && !shows.some(s => s.extra)) { const d = document.createElement("div"); d.className = "empty"; d.textContent = "Our picks are coming soon. Check back shortly."; cal.append(d); return; }
-  const byDay = {};
-  list.forEach(s => (byDay[s.start.slice(0, 10)] = byDay[s.start.slice(0, 10)] || []).push(s));
-  const groupBy = items => { const g = {}; items.forEach(s => { const k = s.title.toLowerCase(); g[k] = g[k] || { title: s.title, venue: s.venue, img: s.img, s: s, times: [], items: [], mine: false }; g[k].mine = g[k].mine || !!(s.extra || s.mine); g[k].times.push(shortTime(s)); g[k].items.push(s); }); return Object.values(g); };
-  const entry = (g, key) => {
-    const e = document.createElement("div"); e.className = "ent";
-    const bt = document.createElement("button"); bt.className = "entbtn"; bt.setAttribute("aria-label", `${g.title}, ${g.times[0]}, ${g.venue}`);
-    const th = document.createElement("div"); th.className = "thumb";
-    if (g.img) th.style.backgroundImage = `url("${g.img}")`; else th.style.background = grad(g.s);
-    const nm = document.createElement("div"); nm.className = "nm"; nm.textContent = g.title;
-    const tm = document.createElement("div"); tm.className = "tm"; tm.textContent = g.times[0];
-    const vn = document.createElement("div"); vn.className = "vn"; vn.textContent = g.venue;
-    bt.append(th, nm, tm, vn); bt.onclick = () => openDay(key, g.items);
-    if (g.mine) { e.className = "ent mine"; const bd = document.createElement("div"); bd.className = "minebadge"; bd.textContent = "\u2605 OUR SHOW"; e.append(bd); }
-    e.append(bt);
-    if (g.times.length > 1) { const mb = document.createElement("button"); mb.className = "mtb"; mb.textContent = "More show times"; mb.onclick = () => openDay(key, g.items); e.append(mb); }
-    return e;
-  };
-  const daysIn = new Date(y, m + 1, 0).getDate();
-  if (window.matchMedia("(max-width:700px)").matches) {
-    const ag = document.createElement("div"); ag.className = "agenda"; let any = false;
-    for (let d = 1; d <= daysIn; d++) {
-      const key = keyOf(y, m, d), items = byDay[key]; if (!items) continue; any = true;
-      const dh = document.createElement("div"); dh.className = "dh";
-      dh.textContent = new Date(y, m, d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }); ag.append(dh);
-      groupBy(items).forEach(g => { const row = document.createElement("div"); row.className = "ag"; row.append(entry(g, key)); ag.append(row); });
-    }
-    if (!any) { const e = document.createElement("div"); e.className = "empty"; e.textContent = "No picks this month. Try the next month."; ag.append(e); }
-    cal.append(ag); return;
-  }
-  const wk = document.createElement("div"); wk.className = "wk";
-  ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].forEach(n => { const d = document.createElement("div"); d.textContent = n; wk.append(d); });
-  const grid = document.createElement("div"); grid.className = "grid";
-  const first = new Date(y, m, 1).getDay();
-  for (let i = 0; i < first; i++) { const bl = document.createElement("div"); bl.className = "day blank"; grid.append(bl); }
-  for (let d = 1; d <= daysIn; d++) {
-    const key = keyOf(y, m, d), items = byDay[key] || [];
-    const cell = document.createElement("div");
-    cell.className = "day" + (items.length ? " has" : "") + (y === thisY && m === thisM && d === now.getDate() ? " today" : "");
-    const num = document.createElement("span"); num.className = "num"; num.textContent = d; cell.append(num);
-    const groups = groupBy(items);
-    groups.slice(0, 2).forEach(g => cell.append(entry(g, key)));
-    if (groups.length > 2) { const mo = document.createElement("button"); mo.className = "more"; mo.textContent = `+${groups.length - 2} more comedian${groups.length > 3 ? "s" : ""}`; mo.onclick = () => openDay(key, items); cell.append(mo); }
-    grid.append(cell);
-  }
-  cal.append(wk, grid);
-}
-let lastFocus = null;
-function openDay(key, items) {
-  lastFocus = document.activeElement;
-  const [yy, mm, dd] = key.split("-").map(Number);
-  $("dayt").textContent = new Date(yy, mm - 1, dd).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
-  const box = $("dayl"); box.textContent = "";
-  items.forEach(s => {
-    const c = document.createElement("div"); c.className = "show" + (s.extra || s.mine ? " mine" : "");
-    if (s.img) { const im = document.createElement("img"); im.src = s.img; im.alt = s.title; im.loading = "lazy"; c.append(im); }
-    const b = document.createElement("div"); b.className = "b";
-    const w = document.createElement("div"); w.className = "when"; w.textContent = timeOf(s);
-    const h = document.createElement("h3"); h.textContent = s.title;
-    const v = document.createElement("div"); v.className = "venue"; v.textContent = s.venue;
-    if (s.extra || s.mine) { const bd = document.createElement("div"); bd.className = "minebadge"; bd.textContent = "\u2605 OUR SHOW"; b.append(bd); }
-    b.append(w, h, v);
-    if (s.note) { const n = document.createElement("div"); n.className = "why"; n.textContent = "\u2605 " + s.note; b.append(n); }
-    const a = document.createElement("a"); a.className = "btn"; a.target = "_blank"; a.rel = "sponsored noopener";
-    const dest = s.link || s.url || TICKET_URL, link = wrap(dest);
-    a.href = link; a.textContent = "Get Tickets \u2192"; b.append(a);
-    if (link !== dest) { const af = document.createElement("span"); af.className = "aff"; af.textContent = "Affiliate link"; b.append(af); }
-    c.append(b); box.append(c);
-  });
-  $("dayov").classList.add("on"); $("dayx").focus();
-}
-function closeDay() { $("dayov").classList.remove("on"); if (lastFocus) lastFocus.focus(); }
-$("dayx").onclick = closeDay;
-$("dayov").onclick = e => { if (e.target === $("dayov")) closeDay(); };
-
-$("prev").onclick = () => { m--; if (m < 0) { m = 11; y--; } render(); };
-$("next").onclick = () => { m++; if (m > 11) { m = 0; y++; } render(); };
-$("todayBtn").onclick = () => { y = thisY; m = thisM; render(); };
-$("venue").onchange = render;
-window.matchMedia("(max-width:700px)").addEventListener("change", render);
-
-// ----- picks + data -----
-function dedupe() {
-  const norm = x => x.toLowerCase().replace(/\W+/g, ""), out = [];
-  // lower number = better link. Real Ticketmaster pages first, then TicketWeb, then the venue's own page.
-  // Short ticketmaster.com/event/Z7r... cross-listings go last because some of them lead to "page not found".
-  const rank = u => { u = u || ""; if (u.includes("ticketmaster.com")) return /\/event\/3A/i.test(u) ? 0 : 3; if (u.includes("ticketweb.com")) return 1; return 2; };
-  shows.forEach(s => {
-    const n = norm(s.title);
-    const i = out.findIndex(u => u.start === s.start && u.venue === s.venue && (norm(u.title).includes(n) || n.includes(norm(u.title))));
-    if (i < 0) out.push(s); else if (rank(s.url) < rank(out[i].url)) out[i] = s;
-  });
-  shows = out;
-}
-// ----- hand-added shows (extras.txt): Eventbrite, club websites, anything not on Ticketmaster -----
-function parseExtras(txt) {
-  const out = [];
-  txt.split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).forEach(l => {
-    const q = l.split("|").map(x => x.trim());
-    const dm = (q[0] || "").match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)?$/i);
-    if (!dm || !q[1] || !(q[3] || "").startsWith("https://")) return;
-    let h = +dm[4]; const ap = (dm[6] || "").toLowerCase();
-    if (ap === "pm" && h < 12) h += 12; if (ap === "am" && h === 12) h = 0;
-    out.push({ title: q[1], venue: q[2] || "Houston", start: `${dm[1]}-${dm[2]}-${dm[3]}T${pad(h)}:${dm[5] || "00"}:00`,
-      url: q[3], img: (q[4] || "").startsWith("https://") ? q[4] : null, note: q[5] || "", extra: true, price: null });
-  });
-  return out;
-}
-function applyPicks() {
-  // Mit's rule: on any day he has a show (a hand-added extra, or one of his SimpleTix shows
-  // pulled in automatically and marked "mine"), his show trumps — no other show is featured as a pick that day.
-  const isMine = s => s.extra || s.mine;
-  const myDays = new Set(shows.filter(isMine).map(s => s.start.slice(0, 10)));
-  shows.forEach(s => { if (isMine(s)) { s.pick = true; s.link = ""; return; } if (myDays.has(s.start.slice(0, 10))) { s.pick = false; s.note = ""; s.link = ""; return; } const t = s.title.toLowerCase(); const p = picks.find(p => t.includes(p.name)); s.pick = !!p; s.note = p ? p.note : ""; s.link = p && p.url ? p.url : ""; });
-  const vs = [...new Set(shows.filter(s => s.pick).map(s => s.venue))].sort();
-  const cur = $("venue").value;
-  $("venue").innerHTML = '<option value="">All Venues</option>';
-  vs.forEach(v => { const o = document.createElement("option"); o.textContent = v; o.value = v; $("venue").append(o); });
-  $("venue").value = vs.includes(cur) ? cur : "";
-}
-Promise.all([
-  fetch("shows.json", { cache: "no-store" }).then(r => r.ok ? r.json() : { shows: [] }).catch(() => ({ shows: [] })),
-  fetch("picks.txt", { cache: "no-store" }).then(r => r.ok ? r.text() : "").catch(() => ""),
-  fetch("extras.txt", { cache: "no-store" }).then(r => r.ok ? r.text() : "").catch(() => "")
-]).then(([d, txt, extraTxt]) => {
-  shows = (d.shows || []).slice(); shows.forEach(s => { delete s.extra; }); dedupe();
-  shows = shows.concat(parseExtras(extraTxt));
-  picks = txt.split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => {
-    const q = l.split("|").map(x => x.trim()); return { name: q[0].toLowerCase(), note: q[1] || "", url: (q[2] || "").startsWith("https://") ? q[2] : "" };
-  }).filter(p => p.name);
-  applyPicks(); picksLoaded = true;
-  // jump to the first month that has a pick, if this month has none
-  const list = visible();
-  if (list.length && !list.some(s => +s.start.slice(0, 4) === thisY && +s.start.slice(5, 7) - 1 === thisM)) {
-    y = +list[0].start.slice(0, 4); m = +list[0].start.slice(5, 7) - 1;
-  }
-  render();
-});
-render();
-
-// ----- newsletter popup -----
-// Paste the sign-up form address from your newsletter service here. Leave empty for a demo.
-const NEWSLETTER_FORM_URL = "";
-const POPUP_DELAY_SECONDS = 8;
-const nov = $("nov"), nf = $("nf");
-let seen = false; try { seen = localStorage.getItem("nl_seen") === "1"; } catch (e) {}
-const remember = () => { try { localStorage.setItem("nl_seen", "1"); } catch (e) {} };
-const closeN = () => { nov.classList.remove("on"); remember(); };
-if (!seen) setTimeout(() => { if (!$("dayov").classList.contains("on")) { nov.classList.add("on"); $("nemail").focus(); } }, POPUP_DELAY_SECONDS * 1000);
-$("nx").onclick = $("nl").onclick = closeN;
-nov.onclick = e => { if (e.target === nov) closeN(); };
-document.addEventListener("keydown", e => { if (e.key === "Escape") { if (nov.classList.contains("on")) closeN(); if ($("dayov").classList.contains("on")) closeDay(); } });
-nf.onsubmit = e => {
-  if (NEWSLETTER_FORM_URL) { nf.action = NEWSLETTER_FORM_URL; remember(); return; }
-  e.preventDefault(); $("nform").style.display = "none"; $("nok").style.display = "block"; remember(); setTimeout(closeN, 2200);
-};
-</script>
+<footer>
+  <p>© CTK Media — Comics That Kill · Houston, TX</p>
+</footer>
 </body>
 </html>
