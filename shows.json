@@ -1,49 +1,6 @@
 {
- "updated": "2026-12-03T23:10:21Z",
+ "updated": "2026-12-04T11:27:29Z",
  "shows": [
-  {
-   "title": "Dale Elliott Jr.",
-   "venue": "Houston Improv",
-   "start": "2026-12-03T19:30:00",
-   "price": null,
-   "url": "https://www.ticketweb.com/event/dale-elliott-jr-houston-improv-tickets/15042043?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "Comedy Allstars",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-03T19:30:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-12-03-2026/event/3A00655CACCF8D39",
-   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "The Best of TSG Headliner Series - Raambo2funny",
-   "venue": "The Secret Group",
-   "start": "2026-12-03T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-best-of-tsg-headliner-series-raambo2funny-tickets-2002926179119",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=2c4bf2a47a0ea1986ca14a261ac7a02d",
-   "extra": true
-  },
-  {
-   "title": "Karaoke every THURSDAY!",
-   "venue": "The Secret Group",
-   "start": "2026-12-03T21:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/karaoke-every-thursday-tickets-2004209379205",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F668595149%2F284483032458%2F1%2Foriginal.20240105-215425?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=3c2826ab32f7a8b047026736982e11bc",
-   "extra": true
-  },
-  {
-   "title": "BACK OF THE BUS: Thursday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-03T21:30:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/back-of-the-bus-thursday-open-mic-comedy-tickets-2004209401271",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197058321%2F65406453537%2F1%2Foriginal.20210519-142609?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3000%2C1500&s=b193a752d27c56f730932ce0b57e9cd7",
-   "extra": true
-  },
   {
    "title": "Michael Yo",
    "venue": "Punch Line Houston",
@@ -1073,6 +1030,15 @@
    "price": null,
    "url": "https://www.eventbrite.com/e/witchy-wednesdays-wednesday-open-mic-comedy-tickets-2005245155239",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1116853183%2F3558237521%2F1%2Foriginal.20250907-205756?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.494449513382&fp-y=0.0152963126216&s=433d5d01aafb873c52d5f84bdb2bf590",
+   "extra": true
+  },
+  {
+   "title": "Christmas Eve Show at The Secret Group",
+   "venue": "The Secret Group",
+   "start": "2026-12-24T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/christmas-eve-show-at-the-secret-group-tickets-2005668282825",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199183133%2F3558237521%2F1%2Foriginal.20261204-055548?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=00301aec357198b4c62f243aecb5303f",
    "extra": true
   },
   {
