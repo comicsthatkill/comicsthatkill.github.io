@@ -174,6 +174,12 @@ img{max-width:100%}
 .footsocial a:hover{color:#F0B000}
 .burgersocial{display:flex;gap:18px;justify-content:center;padding:10px 0 4px;margin-top:6px;border-top:1px solid var(--line)}
 .burgersocial a{color:var(--ink);display:inline-flex}
+
+/* One-row header (Dec 4, 2026): logo and menu share a single row on phones */
+@media (max-width:640px){
+  header{flex-wrap:nowrap}
+  nav{width:auto;flex-wrap:nowrap;margin-top:0;justify-content:flex-start}
+}
 </style>
 <script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7879732-b35f-405a-ace8-2e40744033b21.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
 <!-- Google tag (gtag.js) -->

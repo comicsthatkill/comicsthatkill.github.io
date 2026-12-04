@@ -133,6 +133,12 @@ img{max-width:100%}
 .footsocial a:hover{color:#F0B000}
 .burgersocial{display:flex;gap:18px;justify-content:center;padding:10px 0 4px;margin-top:6px;border-top:1px solid var(--line)}
 .burgersocial a{color:var(--ink);display:inline-flex}
+
+/* One-row header (Dec 4, 2026): logo and menu share a single row on phones */
+@media (max-width:640px){
+  header{flex-wrap:nowrap}
+  nav{width:auto;flex-wrap:nowrap;margin-top:0;justify-content:flex-start}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5S9W9W87Y3"></script>
