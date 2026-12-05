@@ -191,5 +191,6 @@ img{max-width:100%}
   <p>© CTK Media — Comics That Kill · Houston, TX</p>
 </footer>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a&&window.gtag){gtag('event',a.getAttribute('data-track'),{event_category:'advertise_menu',event_label:a.textContent.trim(),page_path:location.pathname});}});</script>
+<script>document.querySelectorAll('nav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){document.querySelectorAll('nav details[open]').forEach(function(o){if(o!==d){o.removeAttribute('open');}});}});});</script>
 </body>
 </html>
