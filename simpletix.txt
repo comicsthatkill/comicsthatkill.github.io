@@ -3,5 +3,4 @@
 # updates itself - nothing to edit here unless a brand-new event page is created.
 # Lines starting with # are ignored.
 
-https://www.simpletix.com/e/your-whole-date-night-planned-comedy-show-tickets-301804
-https://www.simpletix.com/e/comedy-candles-tickets-304471
+https://www.simpletix.com/e/no-plans-friday-come-drink-laugh-and-play-tickets-301804
