@@ -60,6 +60,14 @@ h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.5px;margin:
 footer{border-top:1px solid var(--line);background:var(--card);padding:26px 20px;text-align:center;color:var(--mute);font-size:14px}
 footer a{color:inherit}
 
+.showcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:760px;margin-top:26px;text-align:left}
+.showcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg)}
+.showcard .b{padding:22px 24px 26px}
+.dateband{background:var(--navy);color:#fff;font-weight:800;font-size:20px;letter-spacing:.3px;padding:14px 24px}
+.dateband span{color:#F0B000}
+.showcard h3{margin:8px 0 6px;font-size:24px;font-weight:800;letter-spacing:-.4px}
+.showcard .venue{font-weight:600;font-size:16px}
+.showcard p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:12px 0 0}
 /* Mobile pass (Dec 3, 2026) */
 img{max-width:100%}
 @media (max-width:640px){
@@ -171,6 +179,20 @@ img{max-width:100%}
 <section id="live">
   <h2>Comedy + Game Night — our flagship show</h2>
   <p class="sub">A stand-up comedy show followed by board games. The #1 Friday night choice in Houston — and by 2030, in every major comedy city in the US. We are moving quickly: by February we will have 2–3 locations running the show.</p>
+  <div id="nextshow">
+  <div class="showcard">
+    <div class="dateband">Friday, December 18, 2026 <span>· 8:15 PM</span></div>
+    <img src="https://cdn.simpletix.com/d40d8117-313a-49ea-ae2f-d671c0a1235d/shows/888/639315217835923283banner-dec18-original-logo.png" alt="Comedy + Game Night at Zoomies Dog Park, December 18">
+    <div class="b">
+      <h3>Your Whole Date Night, Planned — Comedy Show &amp; Game Night</h3>
+      <div class="venue">Zoomies Dog Park · 3123 Canal St, Houston, TX</div>
+      <p>Stand-up comedy 8:15–9 PM, then board games 9–10 PM. No two-drink minimum, plenty of free parking, tickets from $5.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
+        <a class="btn btn-red" href="https://www.simpletix.com/e/your-whole-date-night-planned-comedy-show-tickets-301804" target="_blank" rel="noopener">Get Tickets</a>
+      </div>
+    </div>
+  </div>
+  </div>
   <div class="cities">
     <span class="city live">Houston — Live Now</span>
     <span class="city">Austin — Coming Soon</span>
@@ -194,5 +216,36 @@ img{max-width:100%}
 </footer>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a&&window.gtag){gtag('event',a.getAttribute('data-track'),{event_category:'advertise_menu',event_label:a.textContent.trim(),page_path:location.pathname});}});</script>
 <script>document.querySelectorAll('nav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){document.querySelectorAll('nav details[open]').forEach(function(o){if(o!==d){o.removeAttribute('open');}});}});});</script>
+<script>
+(function(){
+  fetch('shows.json').then(function(r){return r.json();}).then(function(data){
+    var now=new Date(); now.setHours(0,0,0,0);
+    var out=(data.shows||[]).filter(function(s){ return s.mine && new Date(s.start)>=now; });
+    out.sort(function(a,b){ return new Date(a.start)-new Date(b.start); });
+    if(!out.length) return;
+    var s=out[0];
+    var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var d=new Date(s.start);
+    var h=d.getHours(), m=d.getMinutes(), ap=h>=12?'PM':'AM'; h=h%12||12;
+    var when=days[d.getDay()]+', '+months[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();
+    var time=h+':'+(m<10?'0':'')+m+' '+ap;
+    var venue=s.venue||'';
+    if(venue==='Zoomies Dog Park') venue='Zoomies Dog Park \u00B7 3123 Canal St, Houston, TX';
+    var extra='';
+    if(s.url.indexOf('tickets-301804')>-1) extra='<p>Stand-up comedy 8:15\u20139 PM, then board games 9\u201310 PM. No two-drink minimum, plenty of free parking, tickets from $5.</p>';
+    var box=document.getElementById('nextshow'); if(!box) return;
+    box.innerHTML='';
+    var card=document.createElement('div'); card.className='showcard';
+    card.innerHTML='<div class="dateband"></div>'+(s.img?'<img alt="">':'')+'<div class="b"><h3></h3><div class="venue"></div>'+extra+'<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-red" target="_blank" rel="noopener">Get Tickets</a></div></div>';
+    card.querySelector('.dateband').innerHTML=when+' <span>\u00B7 '+time+'</span>';
+    var img=card.querySelector('img'); if(img){ img.src=s.img; img.alt=s.title; }
+    card.querySelector('h3').textContent=s.title;
+    card.querySelector('.venue').textContent=venue;
+    card.querySelector('a.btn').href=s.url;
+    box.appendChild(card);
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
