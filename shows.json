@@ -1,83 +1,6 @@
 {
- "updated": "2026-12-05T04:07:28Z",
+ "updated": "2026-12-05T19:00:33Z",
  "shows": [
-  {
-   "title": "Michael Yo",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-04T19:00:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/michael-yo-houston-texas-12-04-2026/event/3A00650AB86894DD",
-   "img": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "93FEETOFSMOKE x Fats'e",
-   "venue": "The Secret Group",
-   "start": "2026-12-04T19:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/93feetofsmoke-x-fatse-tickets-2004618414641",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197635996%2F3558237521%2F1%2Foriginal.20261109-223558?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1080%2C1080&s=083ec4a0c34a61cb78a71942ba3acafd",
-   "extra": true
-  },
-  {
-   "title": "Bruce Bruce *New Material*",
-   "venue": "Houston Improv",
-   "start": "2026-12-04T19:30:00",
-   "price": null,
-   "url": "https://www.ticketweb.com/event/bruce-bruce-new-material-houston-improv-tickets/14179574?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "The Best of the Secret Group Comedy Showcase 8pm",
-   "venue": "The Secret Group",
-   "start": "2026-12-04T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-best-of-the-secret-group-comedy-showcase-8pm-tickets-2004209409295",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197058358%2F284483032458%2F1%2Foriginal.20230724-165709?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3000%2C1500&s=e18b8243046d715f44e0a673eb894d10",
-   "extra": true
-  },
-  {
-   "title": "NOTHING MATTERS Emo | Indie | Punk Dance Party",
-   "venue": "The Secret Group",
-   "start": "2026-12-04T21:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/nothing-matters-emo-indie-punk-dance-party-tickets-2004209419325",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F929405653%2F2186820483043%2F1%2Foriginal.20250107-103040?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7dfcaef91c6c31a2f6a7f5f45e1905cf",
-   "extra": true
-  },
-  {
-   "title": "Comedy Allstars",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-04T21:30:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-12-04-2026/event/3A0065828AD7321E",
-   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "Bruce Bruce *New Material*",
-   "venue": "Houston Improv",
-   "start": "2026-12-04T21:45:00",
-   "price": null,
-   "url": "https://www.ticketweb.com/event/bruce-bruce-new-material-houston-improv-tickets/14179584?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "The Best of the Secret Group Comedy Showcase 10pm",
-   "venue": "The Secret Group",
-   "start": "2026-12-04T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-best-of-the-secret-group-comedy-showcase-10pm-tickets-2004209424340",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197058431%2F284483032458%2F1%2Foriginal.20230724-165709?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3000%2C1500&s=66d91917a6a9df67a6a328657e3925f3",
-   "extra": true
-  },
-  {
-   "title": "The Late Night Dirty Show: X Rated Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-04T23:59:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-late-night-dirty-show-x-rated-comedy-tickets-2004209436376",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F923781843%2F2186820483043%2F1%2Foriginal.20241227-161803?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0871212121212&fp-y=0.526119402985&s=66f1d3c85d23998ec8f05413d2356532",
-   "extra": true
-  },
   {
    "title": "Bruce Bruce *New Material*",
    "venue": "Houston Improv",
@@ -746,11 +669,11 @@
    "extra": true
   },
   {
-   "title": "Your Whole Date Night, Planned \u2014 Comedy Show & Game Night",
+   "title": "No Plans Friday? Come Drink, Laugh, and Play \u2014 2nd Comedy and Game Night",
    "venue": "Zoomies Dog Park",
    "start": "2026-12-18T20:15:00",
    "price": 5.72,
-   "url": "https://www.simpletix.com/e/your-whole-date-night-planned-comedy-show-tickets-301804",
+   "url": "https://www.simpletix.com/e/no-plans-friday-come-drink-laugh-and-play-tickets-301804",
    "img": "https://cdn.simpletix.com/d40d8117-313a-49ea-ae2f-d671c0a1235d/shows/888/639315217835923283banner-dec18-original-logo.png",
    "mine": true
   },
