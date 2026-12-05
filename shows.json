@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:31:35Z",
+ "updated": "2026-12-05T04:07:28Z",
  "shows": [
   {
    "title": "Michael Yo",
@@ -1689,6 +1689,15 @@
    "price": null,
    "url": "https://www.eventbrite.com/e/the-capricorn-birthday-comedy-bash-tickets-2005555531583",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198939967%2F3558237521%2F1%2Foriginal.20261130-202505?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=ebafceee59304c70f578d906459a09a9",
+   "extra": true
+  },
+  {
+   "title": "As Cities Burn",
+   "venue": "The Secret Group",
+   "start": "2027-01-15T18:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/as-cities-burn-tickets-2005991954937",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199225346%2F3558237521%2F1%2Foriginal.20261204-215422?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1080%2C540&s=c07a9186b762da17f6ed96094a27872a",
    "extra": true
   },
   {
