@@ -8,6 +8,7 @@
 <style>
 :root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#C08000;--redd:#9A6A00;--navy:#0f1b4c;--gold:#F0B000;box-sizing:border-box}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
+.logow{display:none}@media (prefers-color-scheme:dark){.logol{display:none}.logow{display:block}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
 header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
@@ -168,7 +169,7 @@ img{max-width:100%}
   <h2>The CTK Media family</h2>
   <p class="sub">CTK Media is more than one brand. These are the properties under the roof:</p>
   <div class="grid">
-    <div class="card"><img src="ctk-logo-clear.png" alt="Comics That Kill" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Comics That Kill</h3><p>The flagship — stand-up, sketches, specials, and live shows. 128,000 followers on Instagram and a live room every month in Houston.</p></div>
+    <div class="card"><img class="logol" src="ctk-logo-clear.png" alt="Comics That Kill" style="width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><img class="logow" src="ctk-logo-white.png" alt="Comics That Kill" style="width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Comics That Kill</h3><p>The flagship — stand-up, sketches, specials, and live shows. 128,000 followers on Instagram and a live room every month in Houston.</p></div>
     <div class="card"><img src="hotbreath-logo.png" alt="Hot Breath!" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Hot Breath! Media</h3><p>Home of the Hot Breath! podcast — 400 episodes of comedians interviewing comedians — plus a course catalogue for comedians and a community of 10,000 comedians.</p><span class="tag tag-soon">Coming Soon</span></div>
     <div class="card"><img src="respun-logo.png" alt="Respun Podcast — the best comedy tracks you haven't heard" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Respun</h3><p>The gateway to discovering your next favorite comedian.</p><span class="tag tag-soon">Coming Soon</span></div>
     <div class="card"><img src="savvy-logo.png" alt="Savvy Comic" style="display:block;width:150px;height:150px;object-fit:contain;margin:0 auto 14px"><h3>Savvy Comic</h3><p>A podcast about the business of comedy.</p><span class="tag tag-soon">Coming Soon</span></div>
