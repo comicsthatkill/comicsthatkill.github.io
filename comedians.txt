@@ -2,15 +2,8 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-Bruce Bruce *New Material*
-Michael Yo
-D.R.I.
-The Best of the Secret Group Comedy Showcase 7pm
-DIAL UP: 90s & Y2K Dance Party!
-The Best of the Secret Group Comedy Showcase 9pm
-The Best of the Secret Group RATED R Comedy Showcase 11pm
-SPEEDBALL: Saturday Open Mic Comedy
 Teachers Gone Bad Comedy
+Bruce Bruce *New Material*
 Calimar White: The Separation Tour
 A Skylit Drive
 The Last Laugh with James Vogt & Trip Truman
@@ -44,6 +37,11 @@ Comedy Allstars
 Filthy Pop-Up Show
 The Best of the Secret Group Comedy Showcase 10pm
 The Late Night Dirty Show: X Rated Comedy
+The Best of the Secret Group Comedy Showcase 7pm
+DIAL UP: 90s & Y2K Dance Party!
+The Best of the Secret Group Comedy Showcase 9pm
+The Best of the Secret Group RATED R Comedy Showcase 11pm
+SPEEDBALL: Saturday Open Mic Comedy
 T. Murph
 Chloe Radcliffe
 Grief Sucks: A One Man Show By KevOnStage
