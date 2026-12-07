@@ -107,6 +107,14 @@ img{max-width:100%}
 </section>
 
 <main>
+  <div style="display:flex;align-items:center;gap:10px;margin:20px 0 6px">
+    <span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)">Share</span>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcomicsthatkill.github.io%2Ftop-50-best-coffee-shops-houston.html" target="_blank" rel="noopener" aria-label="Share on Facebook" data-track="coffee_share_facebook" style="width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--navy);display:inline-flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a>
+    <button id="shareig" type="button" aria-label="Share on Instagram" data-track="coffee_share_instagram" style="width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--navy);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor" stroke="none"/></svg></button>
+    <button id="sharett" type="button" aria-label="Share on TikTok" data-track="coffee_share_tiktok" style="width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--navy);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.4c0 4-2.6 6.5-6.1 6.5-3.4 0-6-2.6-6-6 0-3.5 2.9-6.3 6.6-6v3.1c-1.9-.3-3.5 1-3.5 2.9 0 1.7 1.3 3 3 3 1.8 0 3-1.3 3-3V3h3z"/></svg></button>
+    <a href="mailto:?subject=Top%2050%20Best%20Coffee%20Shops%20in%20Houston&amp;body=Vote%20for%20your%20favorites%3A%20https%3A%2F%2Fcomicsthatkill.github.io%2Ftop-50-best-coffee-shops-houston.html" aria-label="Share by Email" data-track="coffee_share_email" style="width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--navy);display:inline-flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm9 7.4L4.2 7h15.6L12 12.4z"/></svg></a>
+  </div>
+
   <div class="howto">
     <h2>How the poll works</h2>
     <p>Every shop starts with its mention count from the research. Tap <strong>Vote</strong> on your favorites — each vote adds a point, and the list re-ranks live as votes come in. One vote per shop per person. Don't see your shop, or think the list is wrong? DM me your picks on Instagram.</p>
@@ -135,15 +143,6 @@ img{max-width:100%}
     <p>DM me your Top 5 on Instagram and I'll count them. The loudest shops move up.</p>
     <a class="btn btn-red" href="https://ig.me/m/comicsthatkill" target="_blank" rel="noopener" data-track="coffee_dm_votes">DM Me Your Picks</a>
     <button class="btn btn-ghost" id="copypicks" data-track="coffee_copy_picks">Copy My Votes</button>
-  </div>
-
-  <div class="dmband">
-    <h2>Share this list</h2>
-    <p>Know a Houston coffee lover? Send them the poll — every vote moves the ranks.</p>
-    <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcomicsthatkill.github.io%2Ftop-50-best-coffee-shops-houston.html" target="_blank" rel="noopener" data-track="coffee_share_facebook">Share on Facebook</a>
-    <button class="btn btn-ghost" id="shareig" data-track="coffee_share_instagram">Share on Instagram</button>
-    <button class="btn btn-ghost" id="sharett" data-track="coffee_share_tiktok">Share on TikTok</button>
-    <a class="btn btn-ghost" href="mailto:?subject=Top%2050%20Best%20Coffee%20Shops%20in%20Houston&amp;body=Vote%20for%20your%20favorites%3A%20https%3A%2F%2Fcomicsthatkill.github.io%2Ftop-50-best-coffee-shops-houston.html" data-track="coffee_share_email">Share by Email</a>
   </div>
 
   <p class="method"><strong>How we built this list:</strong> we read the biggest coffee threads on r/houston (2023–2025, up to 327 comments each), counted how often each shop was named, then cross-checked Threads, where Houstonians were naming the same core shops — plus a few Reddit missed. Starting ranks are mention counts; from here, your votes take over.</p>
