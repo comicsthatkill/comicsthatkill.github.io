@@ -137,5 +137,6 @@ img{max-width:100%}
   <p>© 2026 CTK Media · <a href="index.html">Home</a> · <a href="calendar.html">Houston Comedy Calendar</a> · <a href="live-events.html">Our Shows</a> · <a href="best-of-houston.html">Best of Houston</a></p>
 </footer>
   <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a&&window.gtag){gtag('event',a.getAttribute('data-track'),{event_category:'best_of_houston',event_label:a.textContent.trim(),page_path:location.pathname});}});</script>
+<script>document.querySelectorAll('nav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){document.querySelectorAll('nav details[open]').forEach(function(o){if(o!==d){o.removeAttribute('open');}});}});});</script>
 </body>
 </html>
