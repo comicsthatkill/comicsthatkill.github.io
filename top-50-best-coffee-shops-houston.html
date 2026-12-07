@@ -85,7 +85,7 @@ img{max-width:100%}
   .votebtn{padding:10px 15px;font-size:14px}
   .btn-ghost{margin-left:0;margin-top:10px}
 }
-.burgermenu.bgroup{font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute,#5a6070);padding:10px 10px 2px}
+.burgermenu .bgroup{font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute,#5a6070);padding:10px 10px 2px}
 .bsub summary{list-style:none;cursor:pointer;padding:9px 10px;border-radius:8px;font-weight:600;font-size:14.5px;color:var(--ink)}
 .bsub summary::-webkit-details-marker{display:none}
 .bsub summary::after{content:" \25BE";font-size:12px}
@@ -135,6 +135,15 @@ img{max-width:100%}
     <p>DM me your Top 5 on Instagram and I'll count them. The loudest shops move up.</p>
     <a class="btn btn-red" href="https://ig.me/m/comicsthatkill" target="_blank" rel="noopener" data-track="coffee_dm_votes">DM Me Your Picks</a>
     <button class="btn btn-ghost" id="copypicks" data-track="coffee_copy_picks">Copy My Votes</button>
+  </div>
+
+  <div class="dmband">
+    <h2>Share this list</h2>
+    <p>Know a Houston coffee lover? Send them the poll — every vote moves the ranks.</p>
+    <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcomicsthatkill.github.io%2Ftop-50-best-coffee-shops-houston.html" target="_blank" rel="noopener" data-track="coffee_share_facebook">Share on Facebook</a>
+    <button class="btn btn-ghost" id="shareig" data-track="coffee_share_instagram">Share on Instagram</button>
+    <button class="btn btn-ghost" id="sharett" data-track="coffee_share_tiktok">Share on TikTok</button>
+    <a class="btn btn-ghost" href="mailto:?subject=Top%2050%20Best%20Coffee%20Shops%20in%20Houston&amp;body=Vote%20for%20your%20favorites%3A%20https%3A%2F%2Fcomicsthatkill.github.io%2Ftop-50-best-coffee-shops-houston.html" data-track="coffee_share_email">Share by Email</a>
   </div>
 
   <p class="method"><strong>How we built this list:</strong> we read the biggest coffee threads on r/houston (2023–2025, up to 327 comments each), counted how often each shop was named, then cross-checked Threads, where Houstonians were naming the same core shops — plus a few Reddit missed. Starting ranks are mention counts; from here, your votes take over.</p>
@@ -256,5 +265,17 @@ SHOPS.forEach(function(s){
 </script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a&&window.gtag){gtag('event',a.getAttribute('data-track'),{event_category:'best_of_houston',event_label:a.textContent.trim(),page_path:location.pathname});}});</script>
 <script>document.querySelectorAll('nav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){Array.prototype.forEach.call(d.parentElement.children,function(o){if(o.tagName==='DETAILS'&&o!==d){o.removeAttribute('open');}});}});});</script>
+<script>
+(function(){
+  var url = "https://comicsthatkill.github.io/top-50-best-coffee-shops-houston.html";
+  var data = {title: "Top 50 Best Coffee Shops in Houston", text: "The 50 most mentioned coffee shops in Houston, ranked — vote for your favorites and watch the ranks change.", url: url};
+  function shareApp(name){
+    if (navigator.share) { navigator.share(data).catch(function(){}); }
+    else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function(){ toast("Link copied — paste it in " + name + "."); }); }
+  }
+  document.getElementById("shareig").addEventListener("click", function(){ shareApp("Instagram"); });
+  document.getElementById("sharett").addEventListener("click", function(){ shareApp("TikTok"); });
+})();
+</script>
 </body>
 </html>
