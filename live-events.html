@@ -238,9 +238,9 @@ img{max-width:100%}
       var extra='';
       if(s.url.indexOf('tickets-301804')>-1) extra='<p>Stand-up comedy 8:15\u20139 PM, then board games 9\u201310 PM. No two-drink minimum, plenty of free parking.</p>';
       var card=document.createElement('div'); card.className='showcard';
-      card.innerHTML='<div class="dateband"></div>'+(s.img?'<img alt="">':'')+'<div class="b"><h3></h3><div class="venue"></div>'+extra+'<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-red" target="_blank" rel="noopener">Get Tickets</a></div></div>';
+      card.innerHTML='<div class="dateband"></div>'+(s.img?'<a class="flyerlink" target="_blank" rel="noopener" data-track="flyer_tickets"><img alt=""></a>':'')+'<div class="b"><h3></h3><div class="venue"></div>'+extra+'<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-red" target="_blank" rel="noopener">Get Tickets</a></div></div>';
       card.querySelector('.dateband').innerHTML=when+' <span>\u00B7 '+time+'</span>';
-      var img=card.querySelector('img'); if(img){ img.src=s.img; img.alt=s.title; }
+      var img=card.querySelector('img'); if(img){ img.src=s.img; img.alt=s.title; var fl=card.querySelector('a.flyerlink'); if(fl){ fl.href=s.url; fl.setAttribute('aria-label','Get tickets: '+s.title); } }
       card.querySelector('h3').textContent=s.title;
       card.querySelector('.venue').textContent=venue;
       card.querySelector('a.btn').href=s.url;
