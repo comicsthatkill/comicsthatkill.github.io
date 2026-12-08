@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-08T08:02:04Z",
+ "updated": "2026-12-08T22:10:03Z",
  "shows": [
-  {
-   "title": "The Passing Lane with Andrew Youngblood, Will Loden & Blake Jones",
-   "venue": "The Secret Group",
-   "start": "2026-12-07T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-passing-lane-with-andrew-youngblood-will-loden-blake-jones-tickets-2004569534439",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175278655%2F3558237521%2F1%2Foriginal.20260119-212007?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.72&s=023d5bb3c7d562512814fde470c962ca",
-   "extra": true
-  },
-  {
-   "title": "NIGHT COURT: Monday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-07T23:30:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/night-court-monday-open-mic-comedy-tickets-2004569555502",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176335183%2F3558237521%2F1%2Foriginal.20260131-175517?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=1b25cb5025ea96f52a36bfb08f6a3ba4",
-   "extra": true
-  },
   {
    "title": "Jokes & Justice",
    "venue": "Houston Improv",
@@ -1995,7 +1977,7 @@
    "start": "2027-02-04T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/des-bishop-grey-area-tour-houston-improv-tickets/14395794?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/274/ed7dc9a2-818a-47c2-bba4-24a3ca094274_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/23b/46729242-2494-46a5-a287-5eb94253f23b_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Reality Gays LIVE! w/ Mattie and Poodle!",
@@ -2004,6 +1986,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/reality-gays-live-w-mattie-and-houston-texas-02-04-2027/event/3A006569BD359492",
    "img": "https://s1.ticketm.net/dam/a/dde/ddb65e84-e8ac-4aa2-9923-702b2ea3cdde_1577531_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Frank Caliendo",
+   "venue": "Houston Improv",
+   "start": "2027-02-05T18:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/frank-caliendo-houston-improv-tickets/15100833?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/29d/5f0570c5-0612-4c97-ad58-2eecd1dc929d_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ruby Setnik",
@@ -2041,6 +2031,22 @@
    "mine": true
   },
   {
+   "title": "Frank Caliendo",
+   "venue": "Houston Improv",
+   "start": "2027-02-05T20:45:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/frank-caliendo-houston-improv-tickets/15100853?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/29d/5f0570c5-0612-4c97-ad58-2eecd1dc929d_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Frank Caliendo",
+   "venue": "Houston Improv",
+   "start": "2027-02-06T18:00:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/frank-caliendo-houston-improv-tickets/15100863?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/29d/5f0570c5-0612-4c97-ad58-2eecd1dc929d_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Ruby Setnik",
    "venue": "Punch Line Houston",
    "start": "2027-02-06T19:00:00",
@@ -2055,6 +2061,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/brincos-dieras-houston-texas-02-06-2027/event/3A006557E108776E",
    "img": "https://s1.ticketm.net/dam/a/096/1deb5fde-0f44-4ece-a818-1c145758c096_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Frank Caliendo",
+   "venue": "Houston Improv",
+   "start": "2027-02-06T20:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/frank-caliendo-houston-improv-tickets/15100843?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/29d/5f0570c5-0612-4c97-ad58-2eecd1dc929d_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ruby Setnik",
@@ -2275,6 +2289,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/denny-love-houston-texas-02-27-2027/event/3A00656AC7BE5619",
    "img": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "UpDating",
+   "venue": "House of Blues Houston",
+   "start": "2027-02-27T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/updating-houston-texas-02-27-2027/event/3A006587979B3ABD",
+   "img": "https://s1.ticketm.net/dam/a/ce8/dc1cbc4a-66dc-4d39-8780-5f495421cce8_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Denny Love",
@@ -2667,6 +2689,14 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/shapel-lacey-houston-improv-tickets/14371274?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Sarah Silverman Live",
+   "venue": "713 Music Hall",
+   "start": "2027-04-09T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/sarah-silverman-live-houston-texas-04-09-2027/event/3A006583C6738AEB",
+   "img": "https://s1.ticketm.net/dam/a/f51/3fa6a666-7d94-4856-b745-5cbb1dfbbf51_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Michael Kosta: Big Dad Energy",
