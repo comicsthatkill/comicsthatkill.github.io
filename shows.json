@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-09T07:30:56Z",
+ "updated": "2026-12-10T01:12:46Z",
  "shows": [
-  {
-   "title": "FOR THE CULTURE: A Tuesday Comedy Show for The Culture",
-   "venue": "The Secret Group",
-   "start": "2026-12-08T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/for-the-culture-a-tuesday-comedy-show-for-the-culture-tickets-2004569572553",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171686511%2F3558237521%2F1%2Foriginal.20251124-232548?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5ae98563d39c45c2bfa7b295f0858f44",
-   "extra": true
-  },
-  {
-   "title": "C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult",
-   "venue": "The Secret Group",
-   "start": "2026-12-08T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/c-u-next-tuesday-weekly-comedy-hosted-by-corlis-delauren-and-tess-vergult-tickets-2004569607658",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197569552%2F68532713233%2F1%2Foriginal.20240802-211725?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=55c68f5ebc037ad23c41ade408d044e8",
-   "extra": true
-  },
-  {
-   "title": "PASS THE MIC: Tuesday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-08T23:30:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/pass-the-mic-tuesday-open-mic-comedy-tickets-2004569610667",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197569568%2F68532713233%2F1%2Foriginal.20240806-170802?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C816%2C408&s=e5f76c65a766b35dbc410e0f690d4ea4",
-   "extra": true
-  },
   {
    "title": "Ola Dada",
    "venue": "Punch Line Houston",
@@ -1412,6 +1385,14 @@
    "extra": true
   },
   {
+   "title": "Matt Bergman",
+   "venue": "Punch Line Houston",
+   "start": "2027-01-07T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/matt-bergman-houston-texas-01-07-2027/event/3A006585E5677877",
+   "img": "https://s1.ticketm.net/dam/a/1d2/c9ff88a8-6199-4c43-817a-6570658a91d2_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "The Best of TSG Headliner Series - Ben Jackson",
    "venue": "The Secret Group",
    "start": "2027-01-07T20:00:00",
@@ -1658,12 +1639,36 @@
    "img": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_1562571_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Godfrey",
+   "venue": "Houston Improv",
+   "start": "2027-01-15T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103703?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Female Dads Tour",
    "venue": "Punch Line Houston",
    "start": "2027-01-15T21:30:00",
    "price": null,
    "url": "https://www.ticketmaster.com/female-dads-tour-houston-texas-01-15-2027/event/3A00654341951446",
    "img": "https://s1.ticketm.net/dam/e/cbe/b7a07871-9777-41a9-9d40-1dfa87637cbe_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Godfrey",
+   "venue": "Houston Improv",
+   "start": "2027-01-15T21:45:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103723?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Godfrey",
+   "venue": "Houston Improv",
+   "start": "2027-01-16T19:00:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103743?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Aaron Chen - Technology",
@@ -1682,12 +1687,36 @@
    "img": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_1562571_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Godfrey",
+   "venue": "Houston Improv",
+   "start": "2027-01-16T21:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103713?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Comedy Allstars",
+   "venue": "Punch Line Houston",
+   "start": "2027-01-16T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-01-16-2027/event/3A006585E77B7A3F",
+   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Janeane Garofalo",
    "venue": "Punch Line Houston",
    "start": "2027-01-17T19:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/janeane-garofalo-houston-texas-01-17-2027/event/3A0064D4251BD7E5",
    "img": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_1562571_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Godfrey",
+   "venue": "Houston Improv",
+   "start": "2027-01-17T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103733?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Yurie Collins",
@@ -1874,6 +1903,14 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/carlos-mencia-houston-improv-tickets/14300014?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/71e/ae08fa89-c239-4b74-bb4d-4de73688871e_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Comedy Allstars",
+   "venue": "Punch Line Houston",
+   "start": "2027-01-29T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-01-29-2027/event/3A006585E7847A51",
+   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Carlos Mencia",
@@ -2323,12 +2360,28 @@
    "img": "https://s1.ticketm.net/dam/a/86e/0663ce25-5787-4dc0-813b-b1e31445086e_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-04T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-04-2027/event/3A00658502AD9EFF",
+   "img": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Will Burkart",
    "venue": "Houston Improv",
    "start": "2027-03-04T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/will-burkart-houston-improv-tickets/14342954?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/d8c/dce0b94c-719e-4edc-a958-d7edabd5ed8c_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-05T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-05-2027/event/3A00658502B69F12",
+   "img": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Will Burkart",
@@ -2371,6 +2424,14 @@
    "img": "https://s1.ticketm.net/dam/a/d8c/dce0b94c-719e-4edc-a958-d7edabd5ed8c_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-06T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-06-2027/event/3A00658502BF9F1D",
+   "img": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Will Burkart",
    "venue": "Houston Improv",
    "start": "2027-03-06T21:30:00",
@@ -2395,6 +2456,14 @@
    "img": "https://s1.ticketm.net/dam/a/881/853bc405-3922-4368-bed0-127532b30881_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-07T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-07-2027/event/3A00658502C99F3B",
+   "img": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Margaret Cho",
    "venue": "Houston Improv",
    "start": "2027-03-07T20:30:00",
@@ -2417,6 +2486,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/sam-orson-houston-texas-03-10-2027/event/3A00656F17C04337",
    "img": "https://s1.ticketm.net/dam/a/068/16baecce-7222-4512-8b79-1b10b52ad068_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Sydnee Washington: My Black Barbie Story",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-11T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/sydnee-washington-my-black-barbie-story-houston-texas-03-11-2027/event/3A00658503C5A0D7",
+   "img": "https://s1.ticketm.net/dam/a/fde/733fcb4d-6d3e-43b7-8b36-79cd321c1fde_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Eric Andre: Subtle",
@@ -2523,6 +2600,14 @@
    "img": "https://s1.ticketm.net/dam/a/afb/bcfda8d7-bf0a-45c1-84cb-034dc7ab3afb_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
+   "venue": "713 Music Hall",
+   "start": "2027-03-14T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-houston-texas-03-14-2027/event/3A00652B2F148677",
+   "img": "https://s1.ticketm.net/dam/a/a1f/6aec4b02-7063-4485-bcc9-242f0eef6a1f_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Danny Jolles",
    "venue": "Punch Line Houston",
    "start": "2027-03-18T19:30:00",
@@ -2539,6 +2624,14 @@
    "img": "https://s1.ticketm.net/dam/a/b47/98dd3d1c-b25c-4813-b654-bb89fae3bb47_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Stoned vs Drunk vs Sober",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-19T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/stoned-vs-drunk-vs-sober-houston-texas-03-19-2027/event/3A00658504FDA2D4",
+   "img": "https://s1.ticketm.net/dam/a/d59/b0077703-808e-4459-b2ee-7a9b347e4d59_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Danny Jolles",
    "venue": "Punch Line Houston",
    "start": "2027-03-20T19:00:00",
@@ -2553,6 +2646,22 @@
    "price": null,
    "url": "https://www.ticketmaster.com/danny-jolles-houston-texas-03-20-2027/event/3A00656F1C5D4B11",
    "img": "https://s1.ticketm.net/dam/a/b47/98dd3d1c-b25c-4813-b654-bb89fae3bb47_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Jokes Over Brunch",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-21T14:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/jokes-over-brunch-houston-texas-03-21-2027/event/3A0065850688A501",
+   "img": "https://s1.ticketm.net/dam/a/b11/a0e7b7bf-0c09-49c4-af86-5f47895b9b11_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Caliente Comedy",
+   "venue": "Punch Line Houston",
+   "start": "2027-03-21T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/caliente-comedy-houston-texas-03-21-2027/event/3A0065863B91A149",
+   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ben Bankas: On Thin Ice",
@@ -2675,12 +2784,28 @@
    "img": "https://s1.ticketm.net/dam/a/a6b/7dac3db8-72e1-42ef-925f-93085a6a1a6b_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Charles McBee",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-07T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/charles-mcbee-houston-texas-04-07-2027/event/3A0065863CE4A1BF",
+   "img": "https://s1.ticketm.net/dam/a/dc6/9d2f5a7e-7063-4c5d-8c40-0fb78c972dc6_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Shapel Lacey",
    "venue": "Houston Improv",
    "start": "2027-04-08T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/shapel-lacey-houston-improv-tickets/14371274?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Rachel Feinstein",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-08T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/rachel-feinstein-houston-texas-04-08-2027/event/3A0065863E66A2B7",
+   "img": "https://s1.ticketm.net/dam/a/cdd/54c91c0d-2d1e-4469-87bd-52bb54d3fcdd_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Sarah Silverman Live",
@@ -2691,12 +2816,36 @@
    "img": "https://s1.ticketm.net/dam/a/f51/3fa6a666-7d94-4856-b745-5cbb1dfbbf51_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Rachel Feinstein",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-09T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/rachel-feinstein-houston-texas-04-09-2027/event/3A0065863E70A2C3",
+   "img": "https://s1.ticketm.net/dam/a/cdd/54c91c0d-2d1e-4469-87bd-52bb54d3fcdd_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Michael Kosta: Big Dad Energy",
    "venue": "House of Blues Houston",
    "start": "2027-04-10T19:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/michael-kosta-big-dad-energy-houston-texas-04-10-2027/event/3A0064EADB34DA4F",
    "img": "https://s1.ticketm.net/dam/a/8ec/3557067e-8b09-4209-a006-023fefb028ec_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Rachel Feinstein",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-10T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/rachel-feinstein-houston-texas-04-10-2027/event/3A0065863E62A2AE",
+   "img": "https://s1.ticketm.net/dam/a/cdd/54c91c0d-2d1e-4469-87bd-52bb54d3fcdd_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Rachel Feinstein",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-10T21:15:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/rachel-feinstein-houston-texas-04-10-2027/event/3A0065863E5DA2AB",
+   "img": "https://s1.ticketm.net/dam/a/cdd/54c91c0d-2d1e-4469-87bd-52bb54d3fcdd_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Dale Jones",
@@ -3065,6 +3214,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfk3",
    "img": "https://s1.ticketm.net/dam/a/3dc/40656816-b50d-4ec0-91c8-57509bbcb3dc_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "\"Nataly Aukar Live\"",
+   "venue": "Zilkha Hall at the Hobby Center",
+   "start": "2027-05-14T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/nataly-aukar-live-houston-texas-05-14-2027/event/3A006587C61364A2",
+   "img": "https://s1.ticketm.net/dam/a/483/ffc2d9f4-3fa8-479d-b57a-082e45a40483_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Ian Bagg",

@@ -2,9 +2,6 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-FOR THE CULTURE: A Tuesday Comedy Show for The Culture
-C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult
-PASS THE MIC: Tuesday Open Mic Comedy
 Ola Dada
 Liz Faublas-Wallace
 $2 BILL Two Dollar Comedy Show every Wednesday!
@@ -37,6 +34,9 @@ COMEDY DOJO: Sunday Open Mic Comedy
 MONDAY NIGHT COMEDY!
 The Passing Lane with Andrew Youngblood, Will Loden & Blake Jones
 NIGHT COURT: Monday Open Mic Comedy
+FOR THE CULTURE: A Tuesday Comedy Show for The Culture
+C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult
+PASS THE MIC: Tuesday Open Mic Comedy
 Chloe Radcliffe
 Grief Sucks: A One Man Show By KevOnStage
 DeRay Davis
@@ -64,6 +64,7 @@ THE END OF THE WORLD: New Year's Eve Bash at The Secret Group!
 Tony Roberts
 Brooks Wheelan
 Joselito DaPuppet
+Matt Bergman
 The Best of TSG Headliner Series - Ben Jackson
 Luke Severeid
 Chris D'Elia
@@ -75,6 +76,7 @@ Erin Cholakian
 The Capricorn Birthday Comedy Bash
 As Cities Burn
 Janeane Garofalo
+Godfrey
 Female Dads Tour
 Aaron Chen - Technology
 Yurie Collins
@@ -130,6 +132,7 @@ Kerwin Claiborne
 
 # ----- March 2027 -----
 Eagle Witt
+Roseanne Barr
 Will Burkart
 Tatiana Frank
 Neisser (En EspañOl)
@@ -137,12 +140,16 @@ Stephan Dyer (En Español)
 Margaret Cho
 Damon Darling
 Sam Orson
+Sydnee Washington: My Black Barbie Story
 Eric Andre: Subtle
 JOSH JOHNSON'S COMEDY BAND CAMP
 Ben Palmer
 NOEL MILLER: LIVE
 Sean Reilly & Friends
 Danny Jolles
+Stoned vs Drunk vs Sober
+Jokes Over Brunch
+Caliente Comedy
 Ben Bankas: On Thin Ice
 Johnny Pemberton
 Giggly Squad: The Gehls Gehl Tour
@@ -153,7 +160,9 @@ Luke Kidgell - Live In The USA
 April Fools Comedy Show
 Jeff Allen: My Second'final' Farewell Tour
 Dan Carney
+Charles McBee
 Shapel Lacey
+Rachel Feinstein
 Sarah Silverman Live
 Michael Kosta: Big Dad Energy
 Dale Jones
@@ -170,6 +179,7 @@ Ashley Gavin
 Peter Antoniou: Brain Teaser
 Matthew Broussard
 Jason Cheny
+"Nataly Aukar Live"
 Ian Bagg
 Deric Cahill
 Sommore The Chandelier Experience”
