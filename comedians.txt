@@ -2,12 +2,6 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-Ola Dada
-Liz Faublas-Wallace
-$2 BILL Two Dollar Comedy Show every Wednesday!
-Kinky Wednesdays
-Master Debaters
-WITCHY WEDNESDAYS: Wednesday Open Mic Comedy
 Nasser Al-Rayess
 Keith Alberstadt
 The Best of TSG Headliner Series - Ruben Medina
@@ -38,6 +32,9 @@ FOR THE CULTURE: A Tuesday Comedy Show for The Culture
 C U Next Tuesday: Weekly Comedy hosted by Corlis DeLauren and Tess Vergult
 PASS THE MIC: Tuesday Open Mic Comedy
 Chloe Radcliffe
+$2 BILL Two Dollar Comedy Show every Wednesday!
+Master Debaters
+WITCHY WEDNESDAYS: Wednesday Open Mic Comedy
 Grief Sucks: A One Man Show By KevOnStage
 DeRay Davis
 Gabby Bryan
@@ -47,6 +44,7 @@ DENNY LOVE: SHOW LOVE TOUR
 The Medium Spicy Show
 Houston Af
 LeMaire Lee
+Kinky Wednesdays
 Christmas Eve Show at The Secret Group
 Usama Siddiquee
 Ha Ha Holiday Allstars

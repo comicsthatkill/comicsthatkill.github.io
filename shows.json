@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-10T01:12:46Z",
+ "updated": "2026-12-10T11:08:02Z",
  "shows": [
-  {
-   "title": "Ola Dada",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-09T19:30:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/ola-dada-houston-texas-12-09-2026/event/3A006511BBFF551C",
-   "img": "https://s1.ticketm.net/dam/a/fc6/2a89fdfa-506a-476c-9bdd-e52a679a3fc6_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "Liz Faublas-Wallace",
-   "venue": "Houston Improv",
-   "start": "2026-12-09T20:00:00",
-   "price": null,
-   "url": "https://www.ticketweb.com/event/liz-faublas-wallace-houston-improv-tickets/14202124?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "$2 BILL Two Dollar Comedy Show every Wednesday!",
-   "venue": "The Secret Group",
-   "start": "2026-12-09T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/2-bill-two-dollar-comedy-show-every-wednesday-tickets-2004569615682",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192637134%2F3558237521%2F1%2Foriginal.20260903-234123?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.113&fp-y=0.474&s=8fcbe277bae4eb9f7c7bd8d6e2555488",
-   "extra": true
-  },
-  {
-   "title": "Kinky Wednesdays",
-   "venue": "The Secret Group",
-   "start": "2026-12-09T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/kinky-wednesdays-tickets-2004689502266",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193704512%2F3558237521%2F1%2Foriginal.20260916-231130?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.482&fp-y=0.038&s=6d2eab31826a0486825bb475a5052ace",
-   "extra": true
-  },
-  {
-   "title": "Master Debaters",
-   "venue": "The Secret Group",
-   "start": "2026-12-09T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/master-debaters-tickets-2004569621700",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186105427%2F3558237521%2F1%2Foriginal.20260603-215732?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.459&fp-y=0.062&s=407a0319bd1ae4b2bdaf6f5ca6173ebd",
-   "extra": true
-  },
-  {
-   "title": "WITCHY WEDNESDAYS: Wednesday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-09T23:59:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/witchy-wednesdays-wednesday-open-mic-comedy-tickets-2004569639754",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1116853183%2F3558237521%2F1%2Foriginal.20250907-205756?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.494449513382&fp-y=0.0152963126216&s=433d5d01aafb873c52d5f84bdb2bf590",
-   "extra": true
-  },
   {
    "title": "Nasser Al-Rayess",
    "venue": "Houston Improv",
