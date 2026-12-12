@@ -40,6 +40,12 @@ main{max-width:880px;margin:0 auto;padding:36px 16px 70px}
 .howto p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.6}
 .searchbar{margin:0 0 18px}
 .searchbar input{width:100%;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;font-family:inherit}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.filters select{flex:1;min-width:190px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;font-family:inherit}
+.meettoggle{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:600;cursor:pointer}
+.meettoggle input{width:18px;height:18px;accent-color:var(--navy)}
+.clearbtn{padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font-size:15px;font-family:inherit;font-weight:600;cursor:pointer}
+#filtercount{color:var(--mute);font-size:14px;margin:0 0 14px;font-weight:600}
 .shop{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px;transition:border-color .3s, background .3s}
 .shop.moved{border-color:var(--gold)}
 .rank{font-size:24px;font-weight:800;min-width:44px;text-align:center;color:var(--navy)}
@@ -122,6 +128,12 @@ img{max-width:100%}
   </div>
 
   <div class="searchbar"><input id="filter" type="search" placeholder="Search the list…" aria-label="Search the list"></div>
+  <div class="filters">
+    <select id="neighborhood" aria-label="Filter by neighborhood"><option value="">All neighborhoods</option></select>
+    <label class="meettoggle"><input id="meetings" type="checkbox"> Good for meetings</label>
+    <button class="clearbtn" id="clearfilters" type="button">Clear</button>
+  </div>
+  <p id="filtercount" aria-live="polite"></p>
 
   <div id="list" aria-live="polite"></div>
 
@@ -210,6 +222,33 @@ var SHOPS = [
 ["qurabah","Qurbah Coffee",3,"A Threads suggestion for downtown coffee."],
 ["haraz","Haraz Coffee House",3,"Yemeni coffee house, suggested on Threads."]
 ];
+
+/* Neighborhoods: from the page copy where given, otherwise the shop's actual
+   address (official sites / local listings, checked Dec 11, 2026).
+   MEETINGS: only shops with evidence — named for meetings in the Threads
+   "best coffee shops Houston for meetings" thread (Slowpokes Sawyer Yards,
+   Boomtown Memorial Park, the Coffee House at West End), or described on
+   this page as having tons/huge seating or being a work-from-café spot
+   (Agora, Tenfold, Brass Tacks, Coffee Fellows, Lazy Daze). */
+var NEIGHBORHOODS = {
+"catalina-coffee":["Washington Ave"],"luce":["Garden Oaks"],"blendin":["Allen Parkway"],
+"agora":["Montrose"],"tenfold":["The Heights"],"cambrian":["Spring Branch"],"xela":["Montrose"],
+"antidote":["The Heights"],"black-hole":["Montrose"],"siphon":["Montrose"],"campesino":["Montrose"],
+"slowpokes":["East End","Sawyer Yards","Garden Oaks","Memorial","West University","Spring Branch","Upper Kirby"],
+"boomtown":["The Heights","Memorial Park","Downtown"],"blacksmith":["Montrose"],"brass-tacks":["EaDo"],
+"mercantile":["Montrose"],"un-caffe":["Midtown"],"koffeteria":["EaDo"],"native-coffee":["Fourth Ward"],
+"segundo":["EaDo"],"simply-coffie":["The Heights"],"doshi-house":["Third Ward"],
+"coffee-fellows":["Bellaire","Katy"],"ella-coffee":["Rice Village"],"la-tazza":["Braeswood"],
+"new-heights":["The Heights"],"oso":["East End"],"retrospect":["Midtown"],
+"three-keys":["Downtown","Third Ward"],"coral-sword":["East End"],"day-6":["Downtown"],
+"amaya":["Near Northside"],"ledrip":["Chinatown"],"giant-leap":["Uptown"],
+"fix-coffeehouse":["West End"],"brasil":["Montrose"],"verbena":["Memorial"],"fioza":["Meyerland"],
+"district-roasters":["Roaster (no café)"],"empire-cafe":["Montrose"],"fifth-vessel":["Downtown"],
+"roast-and-brew":["The Heights"],"java-pura":["Gulfton"],"house-of-coffee-beans":["Rice Village"],
+"double-trouble":["Midtown"],"bean-and-bottle":["Memorial"],"bitty-and-beaus":["Rice Village"],
+"lazy-daze":["Fifth Ward"],"qurabah":["Pearland"],"haraz":["Pearland","Sugar Land","Katy","Cypress"]
+};
+var MEETINGS = {"slowpokes":1,"boomtown":1,"fix-coffeehouse":1,"agora":1,"tenfold":1,"brass-tacks":1,"coffee-fellows":1,"lazy-daze":1};
 var votes = {}; SHOPS.forEach(function(s){ votes[s[0]] = 0; });
 var myVotes = {};
 try { myVotes = JSON.parse(localStorage.getItem("ctk_coffee_votes") || "{}"); } catch(e) { myVotes = {}; }
@@ -219,10 +258,16 @@ function toast(msg){ toastEl.textContent = msg; toastEl.classList.add("show"); s
 function score(s){ return s[2] + (votes[s[0]] || 0); }
 function render(movedSlug){
   var q = (document.getElementById("filter").value || "").toLowerCase();
+  var hood = document.getElementById("neighborhood").value;
+  var meet = document.getElementById("meetings").checked;
+  var shown = 0;
   var sorted = SHOPS.slice().sort(function(a,b){ return score(b) - score(a); });
   listEl.innerHTML = "";
   sorted.forEach(function(s, i){
     if (q && s[1].toLowerCase().indexOf(q) === -1) return;
+    if (hood && (NEIGHBORHOODS[s[0]] || []).indexOf(hood) === -1) return;
+    if (meet && !MEETINGS[s[0]]) return;
+    shown++;
     var row = document.createElement("div");
     row.className = "shop" + (s[0] === movedSlug ? " moved" : "");
     var voted = !!myVotes[s[0]];
@@ -237,7 +282,8 @@ function render(movedSlug){
     }
     listEl.appendChild(row);
   });
-  if (!listEl.children.length) listEl.innerHTML = '<p style="color:var(--mute)">No shops match that search.</p>';
+  document.getElementById("filtercount").textContent = "Showing " + shown + " of " + SHOPS.length + " shops";
+  if (!listEl.children.length) listEl.innerHTML = '<p style="color:var(--mute)">No shops match those filters. Try clearing one.</p>';
 }
 function castVote(s){
   myVotes[s[0]] = 1;
@@ -250,6 +296,19 @@ function castVote(s){
     if (typeof d.value === "number") { votes[s[0]] = d.value; render(); }
   }).catch(function(){});
 }
+(function(){
+  var seen = {}, hoods = [];
+  SHOPS.forEach(function(s){ (NEIGHBORHOODS[s[0]] || []).forEach(function(h){ if (!seen[h]) { seen[h] = 1; hoods.push(h); } }); });
+  hoods.sort();
+  var sel = document.getElementById("neighborhood");
+  hoods.forEach(function(h){ var o = document.createElement("option"); o.value = h; o.textContent = h; sel.appendChild(o); });
+  sel.addEventListener("change", function(){ render(); });
+  document.getElementById("meetings").addEventListener("change", function(){ render(); });
+  document.getElementById("clearfilters").addEventListener("click", function(){
+    document.getElementById("filter").value = ""; sel.value = "";
+    document.getElementById("meetings").checked = false; render();
+  });
+})();
 document.getElementById("filter").addEventListener("input", function(){ render(); });
 document.getElementById("copypicks").addEventListener("click", function(){
   var names = SHOPS.filter(function(s){ return myVotes[s[0]]; }).map(function(s){ return s[1]; });
