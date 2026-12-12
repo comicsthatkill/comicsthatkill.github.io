@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:56:28Z",
+ "updated": "2026-12-12T03:53:10Z",
  "shows": [
   {
    "title": "Chris Redd",
@@ -347,15 +347,6 @@
    "url": "https://www.eventbrite.com/e/the-best-of-the-secret-group-comedy-showcase-8pm-tickets-2004878377196",
    "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198052327%2F284483032458%2F1%2Foriginal.20230724-165709?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3000%2C1500&s=73fab0c82f70507d093ec34fed277cf6",
    "extra": true
-  },
-  {
-   "title": "No Plans Friday? Come Drink, Laugh, and Play \u2014 2nd Comedy and Game Night",
-   "venue": "Zoomies Dog Park",
-   "start": "2026-12-18T20:15:00",
-   "price": 5.72,
-   "url": "https://www.simpletix.com/e/no-plans-friday-come-drink-laugh-and-play-tickets-301804",
-   "img": "https://cdn.simpletix.com/d40d8117-313a-49ea-ae2f-d671c0a1235d/shows/888/639315217835923283banner-dec18-original-logo.png",
-   "mine": true
   },
   {
    "title": "NOTHING MATTERS Emo | Indie | Punk Dance Party",
@@ -1864,6 +1855,14 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/carlos-mencia-houston-improv-tickets/14299984?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/71e/ae08fa89-c239-4b74-bb4d-4de73688871e_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Flip Phone: Selena and Jenni Rivera Drag Brunch",
+   "venue": "Houston Improv",
+   "start": "2027-01-31T14:00:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/flip-phone-selena-and-jenni-houston-improv-tickets/15108113?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Isiah Kelly",
