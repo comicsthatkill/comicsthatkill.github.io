@@ -124,21 +124,71 @@ try:
 except Exception:
     CT = None
 
+def _event_nodes(node):
+    """Yield every dict in a JSON-LD value (lists and @graph included)."""
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            yield from _event_nodes(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _event_nodes(v)
+
+def _find_simpletix_event(html):
+    # A SimpleTix page can carry several JSON-LD blocks (for example a
+    # VideoObject once an event video is added, plus the Event itself).
+    # Read them all and pick the Event with a startDate -- never assume the
+    # first block is the event. (The Dec 18, 2026 show disappeared from
+    # shows.json in the first run after its sizzle video was added.)
+    blocks = re.findall(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html, re.S | re.I)
+    candidates = []
+    for block in blocks:
+        try:
+            data = json.loads(block.strip())
+        except Exception:
+            continue
+        for node in _event_nodes(data):
+            if node.get("startDate"):
+                typ = node.get("@type") or ""
+                types = typ if isinstance(typ, list) else [typ]
+                candidates.append((0 if any("Event" in str(t) for t in types) else 1, node))
+    candidates.sort(key=lambda c: c[0])
+    return candidates[0][1] if candidates else None
+
+# Last good "mine" entries, so a transient SimpleTix fetch/parse failure can
+# never silently delete one of Mit's future shows from the site.
+_previous_mine = {}
+try:
+    with open("shows.json", encoding="utf-8") as _f:
+        for _s in json.load(_f).get("shows", []):
+            if _s.get("mine") and _s.get("url"):
+                _previous_mine[_s["url"]] = _s
+except Exception:
+    pass
+
 if os.path.exists("simpletix.txt"):
     for line in open("simpletix.txt", encoding="utf-8"):
         url = line.split("#")[0].strip()
         if not url.startswith("https://"):
             continue
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                html = r.read().decode("utf-8", "ignore")
-            m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
-            if not m:
-                print(f"SimpleTix {url}: no JSON-LD found, skipping")
-                continue
-            d = json.loads(m.group(1))
-            start_utc = datetime.fromisoformat(d["startDate"].replace("Z", "+00:00"))
+            html = None
+            for attempt in range(3):
+                try:
+                    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        html = r.read().decode("utf-8", "ignore")
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
+                    time.sleep(2)
+            d = _find_simpletix_event(html or "")
+            if not d:
+                raise ValueError("no Event JSON-LD with startDate found")
+            start_utc = datetime.fromisoformat(str(d["startDate"]).replace("Z", "+00:00"))
+            if start_utc.tzinfo is None:
+                start_utc = start_utc.replace(tzinfo=timezone.utc)
             if start_utc < datetime.now(timezone.utc):
                 print(f"SimpleTix {url}: last date has passed, skipping")
                 continue
@@ -165,7 +215,12 @@ if os.path.exists("simpletix.txt"):
             })
             print(f"SimpleTix {url}: added '{d.get('name')}' at {local}")
         except Exception as ex:
-            print(f"SimpleTix {url}: skipped ({ex})")
+            prev = _previous_mine.get(url)
+            if prev and prev.get("start", "") >= datetime.now(CT).strftime("%Y-%m-%dT%H:%M:%S"):
+                shows.append(prev)
+                print(f"SimpleTix {url}: fetch/parse failed ({ex}); kept last good future entry")
+            else:
+                print(f"SimpleTix {url}: skipped ({ex})")
 
 # Remove duplicates: same venue and start time, with matching or overlapping titles.
 # Keep the most reliable link: real Ticketmaster pages first, then TicketWeb, then the venue's own page.
