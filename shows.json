@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-14T10:31:50Z",
+ "updated": "2026-12-15T08:08:37Z",
  "shows": [
-  {
-   "title": "MONDAY NIGHT COMEDY!",
-   "venue": "The Secret Group",
-   "start": "2026-12-14T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/monday-night-comedy-tickets-2004877554736",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1084977123%2F3558237521%2F1%2Foriginal.20250730-234417?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.005&fp-y=0.005&s=78dcb3dc8d37991932ef9b60f388ad4e",
-   "extra": true
-  },
   {
    "title": "The Passing Lane with Andrew Youngblood, Will Loden & Blake Jones",
    "venue": "The Secret Group",
@@ -2522,6 +2513,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/ben-palmer-houston-texas-03-13-2027/event/3A00654B49E85948",
    "img": "https://s1.ticketm.net/dam/a/e21/b3062972-f063-433d-b65f-ad8dd9a9ae21_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Set Phasers to Metal - William Shatner & The *Uckers",
+   "venue": "Bayou Music Center",
+   "start": "2027-03-13T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/set-phasers-to-metal-william-shatner-houston-texas-03-13-2027/event/3A00658A99367FC7",
+   "img": "https://s1.ticketm.net/dam/a/f4d/2e175fd9-7554-4663-b1c5-d6b50fb59f4d_1275301_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "JOSH JOHNSON'S COMEDY BAND CAMP",
