@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:06:05Z",
+ "updated": "2026-12-16T20:06:29Z",
  "shows": [
   {
    "title": "Chloe Radcliffe",
@@ -1970,6 +1970,14 @@
    "img": "https://s1.ticketm.net/dam/a/29d/5f0570c5-0612-4c97-ad58-2eecd1dc929d_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Alvin Perry & Friends",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-05T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/alvin-perry-friends-houston-texas-02-05-2027/event/3A00658DF48CBAFE",
+   "img": "https://s1.ticketm.net/dam/a/919/d5d75b16-06ad-469f-8693-4d1c6cc81919_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Frank Caliendo",
    "venue": "Houston Improv",
    "start": "2027-02-06T18:00:00",
@@ -2023,6 +2031,14 @@
    "start": "2027-02-07T18:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/malik-elassal-houston-texas-02-07-2027/event/3A00656E0DD4EE83",
+   "img": "https://s1.ticketm.net/dam/a/ccf/b8d3d6e1-722c-4fb4-ab6d-d474b3080ccf_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Malik Elassal",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-07T20:15:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/malik-elassal-houston-texas-02-07-2027/event/3A00659094225AA1",
    "img": "https://s1.ticketm.net/dam/a/ccf/b8d3d6e1-722c-4fb4-ab6d-d474b3080ccf_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
@@ -2082,6 +2098,14 @@
    "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Comedy Allstars",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-12T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-02-12-2027/event/3A00658FA9337224",
+   "img": "https://s1.ticketm.net/dam/a/204/1cf0a6ef-fc13-449d-a78a-210f4ddbd204_1486961_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Marcus D. Wiley",
    "venue": "Houston Improv",
    "start": "2027-02-13T16:00:00",
@@ -2122,6 +2146,14 @@
    "img": "https://s1.ticketm.net/dam/a/17c/00b7e436-dcc6-418f-8ac1-780f6f77f17c_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Gabriel Iglesias",
+   "venue": "Toyota Center",
+   "start": "2027-02-13T20:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIee",
+   "img": "https://s1.ticketm.net/dam/a/f02/33a32096-d2fb-45cf-9d95-b71260f94f02_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Chris Porter",
    "venue": "Punch Line Houston",
    "start": "2027-02-13T21:15:00",
@@ -2136,6 +2168,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/cupids-comedy-allstars-houston-texas-02-14-2027/event/3A00657D037CA502",
    "img": "https://s1.ticketm.net/dam/e/746/258f9d81-b653-43a7-9f26-f73e06865746_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Una cita con Jorge Cremades (En Espa\u00f1ol)",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-18T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/una-cita-con-jorge-cremades-en-houston-texas-02-18-2027/event/3A00658ED5528DB9",
+   "img": "https://s1.ticketm.net/dam/a/74b/5517bb84-b136-44a5-93f4-83436ce3d74b_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Joe List (Comedy Central, Last Comic Standing, Netflix) - THU. 8PM SHOW",
@@ -2198,6 +2238,14 @@
    "img": "https://s1.ticketm.net/dam/a/b02/976d3378-2fa9-4173-9abf-68ac05f30b02_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Dressed to Kill",
+   "venue": "Punch Line Houston",
+   "start": "2027-02-25T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/dressed-to-kill-houston-texas-02-25-2027/event/3A00658FAB867DC0",
+   "img": "https://s1.ticketm.net/dam/e/c48/141ce58f-94b4-482a-b098-2133d3514c48_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Denny Love",
    "venue": "Punch Line Houston",
    "start": "2027-02-26T19:00:00",
@@ -2206,12 +2254,36 @@
    "img": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Bill Bellamy",
+   "venue": "Houston Improv",
+   "start": "2027-02-26T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120433?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/f04/b7629b58-e272-4c21-a565-76dc189cff04_818971_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Denny Love",
    "venue": "Punch Line Houston",
    "start": "2027-02-26T21:15:00",
    "price": null,
    "url": "https://www.ticketmaster.com/denny-love-houston-texas-02-26-2027/event/3A00656AC7B055E8",
    "img": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Bill Bellamy",
+   "venue": "Houston Improv",
+   "start": "2027-02-26T21:45:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120443?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/f04/b7629b58-e272-4c21-a565-76dc189cff04_818971_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Bill Bellamy",
+   "venue": "Houston Improv",
+   "start": "2027-02-27T19:00:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120463?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/f04/b7629b58-e272-4c21-a565-76dc189cff04_818971_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Denny Love",
@@ -2238,6 +2310,14 @@
    "img": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Bill Bellamy",
+   "venue": "Houston Improv",
+   "start": "2027-02-27T21:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120453?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/f04/b7629b58-e272-4c21-a565-76dc189cff04_818971_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Clownvis Presley",
    "venue": "White Oak Music Hall - Upstairs",
    "start": "2027-02-28T19:00:00",
@@ -2252,6 +2332,14 @@
    "price": null,
    "url": "https://www.ticketmaster.com/kerwin-claiborne-houston-texas-02-28-2027/event/3A00656E119BFD3B",
    "img": "https://s1.ticketm.net/dam/a/865/db634674-68e3-4060-8e9d-dda7dcf33865_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Bill Bellamy",
+   "venue": "Houston Improv",
+   "start": "2027-02-28T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120473?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/f04/b7629b58-e272-4c21-a565-76dc189cff04_818971_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Eagle Witt",
@@ -2854,12 +2942,36 @@
    "img": "https://s1.ticketm.net/dam/a/015/175803bf-dcd6-4da9-b9eb-dc65bd661015_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Emo Philips",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-21T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/emo-philips-houston-texas-04-21-2027/event/3A00658DF5ACBD93",
+   "img": "https://s1.ticketm.net/dam/a/d32/6a68bcf2-b4ba-40f5-bc4b-468b02144d32_1104111_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Chris Distefano",
    "venue": "Houston Improv",
    "start": "2027-04-22T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/chris-distefano-houston-improv-tickets/15060543?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/be8/e5189d29-b6d4-4703-a7df-f9bbb25e7be8_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Trae Crowder",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-22T19:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/trae-crowder-houston-texas-04-22-2027/event/3A00658DF71DC18D",
+   "img": "https://s1.ticketm.net/dam/a/ff0/33da1e93-61d4-4c4a-8d49-b2e71207fff0_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Trae Crowder",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-23T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/trae-crowder-houston-texas-04-23-2027/event/3A00658DF725C1A2",
+   "img": "https://s1.ticketm.net/dam/a/ff0/33da1e93-61d4-4c4a-8d49-b2e71207fff0_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Chris Distefano",
@@ -2870,12 +2982,28 @@
    "img": "https://s1.ticketm.net/dam/a/be8/e5189d29-b6d4-4703-a7df-f9bbb25e7be8_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Pedro Gonzalez",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-23T21:30:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/pedro-gonzalez-houston-texas-04-23-2027/event/3A00658DF89CC4B0",
+   "img": "https://s1.ticketm.net/dam/a/a22/13da9e35-b26e-49eb-ba50-d00562fa1a22_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Chris Distefano",
    "venue": "Houston Improv",
    "start": "2027-04-23T21:45:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/chris-distefano-houston-improv-tickets/15060583?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/be8/e5189d29-b6d4-4703-a7df-f9bbb25e7be8_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Trae Crowder",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-24T18:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/trae-crowder-houston-texas-04-24-2027/event/3A00658DF72EC1BD",
+   "img": "https://s1.ticketm.net/dam/a/ff0/33da1e93-61d4-4c4a-8d49-b2e71207fff0_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Chris Distefano",
@@ -2886,12 +3014,28 @@
    "img": "https://s1.ticketm.net/dam/a/be8/e5189d29-b6d4-4703-a7df-f9bbb25e7be8_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Trae Crowder",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-24T20:15:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/trae-crowder-houston-texas-04-24-2027/event/3A00658DF733C1C0",
+   "img": "https://s1.ticketm.net/dam/a/ff0/33da1e93-61d4-4c4a-8d49-b2e71207fff0_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Chris Distefano",
    "venue": "Houston Improv",
    "start": "2027-04-24T21:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/chris-distefano-houston-improv-tickets/15060573?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/be8/e5189d29-b6d4-4703-a7df-f9bbb25e7be8_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Rajasekhar Mamidanna",
+   "venue": "Punch Line Houston",
+   "start": "2027-04-25T18:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/rajasekhar-mamidanna-houston-texas-04-25-2027/event/3A00658DF95EC64A",
+   "img": "https://s1.ticketm.net/dam/a/96b/c97b3263-7544-4973-9455-256cde13e96b_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Oh, Mary! (Touring)",
