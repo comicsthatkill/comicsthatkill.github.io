@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:06:29Z",
+ "updated": "2026-12-17T03:04:05Z",
  "shows": [
   {
    "title": "Chloe Radcliffe",
@@ -2146,12 +2146,30 @@
    "img": "https://s1.ticketm.net/dam/a/17c/00b7e436-dcc6-418f-8ac1-780f6f77f17c_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "The Battle of The Sexes - SAT. 2/13 7PM",
+   "venue": "The Secret Group",
+   "start": "2027-02-13T19:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-battle-of-the-sexes-sat-213-7pm-tickets-2007025861379",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199930998%2F3558237521%2F1%2Foriginal.20261216-205830?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=bc970de25e9b5816f3fe068afcbd9bf6",
+   "extra": true
+  },
+  {
    "title": "Gabriel Iglesias",
    "venue": "Toyota Center",
    "start": "2027-02-13T20:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIee",
    "img": "https://s1.ticketm.net/dam/a/f02/33a32096-d2fb-45cf-9d95-b71260f94f02_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "The Battle of The Sexes - SAT. 2/13 9PM",
+   "venue": "The Secret Group",
+   "start": "2027-02-13T21:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-battle-of-the-sexes-sat-213-9pm-tickets-2007025869403",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199930998%2F3558237521%2F1%2Foriginal.20261216-205830?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=bc970de25e9b5816f3fe068afcbd9bf6",
+   "extra": true
   },
   {
    "title": "Chris Porter",
@@ -2168,6 +2186,15 @@
    "price": null,
    "url": "https://www.ticketmaster.com/cupids-comedy-allstars-houston-texas-02-14-2027/event/3A00657D037CA502",
    "img": "https://s1.ticketm.net/dam/e/746/258f9d81-b653-43a7-9f26-f73e06865746_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "The Battle of The Sexes - SUN. 2/14 8PM",
+   "venue": "The Secret Group",
+   "start": "2027-02-14T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/the-battle-of-the-sexes-sun-214-8pm-tickets-2007025870406",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199930998%2F3558237521%2F1%2Foriginal.20261216-205830?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=bc970de25e9b5816f3fe068afcbd9bf6",
+   "extra": true
   },
   {
    "title": "Una cita con Jorge Cremades (En Espa\u00f1ol)",
@@ -2260,6 +2287,15 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120433?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/f04/b7629b58-e272-4c21-a565-76dc189cff04_818971_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "80s Dance Party Houston!",
+   "venue": "The Secret Group",
+   "start": "2027-02-26T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/80s-dance-party-houston-tickets-2007039267477",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199942962%2F3558237521%2F1%2Foriginal.20261217-004909?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=278e5e5a9c3bbf9f20b988c3cbc076b9",
+   "extra": true
   },
   {
    "title": "Denny Love",
@@ -3382,7 +3418,7 @@
    "img": "https://s1.ticketm.net/dam/a/222/fb91c43c-97c0-4ed6-99b8-9e9493a2b222_1299251_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
-   "title": "Sommore The Chandelier Experience\u201d",
+   "title": "Sommore \u00c1The Chandelier Experience\u201d",
    "venue": "Houston Improv",
    "start": "2027-05-23T19:30:00",
    "price": null,
