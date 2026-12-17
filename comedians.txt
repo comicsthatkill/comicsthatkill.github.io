@@ -2,10 +2,6 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-Chloe Radcliffe
-$2 BILL Two Dollar Comedy Show every Wednesday!
-Master Debaters
-WITCHY WEDNESDAYS: Wednesday Open Mic Comedy
 Grief Sucks: A One Man Show By KevOnStage
 DeRay Davis
 Gabby Bryan
@@ -38,6 +34,9 @@ PASS THE MIC: Tuesday Open Mic Comedy
 Houston Af
 LeMaire Lee
 Kinky Wednesdays
+$2 BILL Two Dollar Comedy Show every Wednesday!
+Master Debaters
+WITCHY WEDNESDAYS: Wednesday Open Mic Comedy
 Christmas Eve Show at The Secret Group
 Usama Siddiquee
 Ha Ha Holiday Allstars
@@ -187,6 +186,7 @@ Matthew Broussard
 Jason Cheny
 "Nataly Aukar Live"
 Ian Bagg
+Sarper Güven
 Deric Cahill
 Sommore The Chandelier Experience”
 Carrot Top LIVE

@@ -1,41 +1,6 @@
 {
- "updated": "2026-12-17T03:04:05Z",
+ "updated": "2026-12-17T17:00:41Z",
  "shows": [
-  {
-   "title": "Chloe Radcliffe",
-   "venue": "Punch Line Houston",
-   "start": "2026-12-16T19:30:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com/chloe-radcliffe-houston-texas-12-16-2026/event/3A0065369C3DD8EB",
-   "img": "https://s1.ticketm.net/dam/a/bd6/7b2d83dc-9e22-4262-b8f7-a27eec2fbbd6_TABLET_LANDSCAPE_16_9.jpg"
-  },
-  {
-   "title": "$2 BILL Two Dollar Comedy Show every Wednesday!",
-   "venue": "The Secret Group",
-   "start": "2026-12-16T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/2-bill-two-dollar-comedy-show-every-wednesday-tickets-2004877850621",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192637134%2F3558237521%2F1%2Foriginal.20260903-234123?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.113&fp-y=0.474&s=8fcbe277bae4eb9f7c7bd8d6e2555488",
-   "extra": true
-  },
-  {
-   "title": "Master Debaters",
-   "venue": "The Secret Group",
-   "start": "2026-12-16T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/master-debaters-tickets-2004877858645",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186105427%2F3558237521%2F1%2Foriginal.20260603-215732?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.459&fp-y=0.062&s=407a0319bd1ae4b2bdaf6f5ca6173ebd",
-   "extra": true
-  },
-  {
-   "title": "WITCHY WEDNESDAYS: Wednesday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-16T23:59:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/witchy-wednesdays-wednesday-open-mic-comedy-tickets-2004877860651",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1116853183%2F3558237521%2F1%2Foriginal.20250907-205756?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.494449513382&fp-y=0.0152963126216&s=433d5d01aafb873c52d5f84bdb2bf590",
-   "extra": true
-  },
   {
    "title": "Grief Sucks: A One Man Show By KevOnStage",
    "venue": "House of Blues Houston",
@@ -2151,7 +2116,7 @@
    "start": "2027-02-13T19:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/the-battle-of-the-sexes-sat-213-7pm-tickets-2007025861379",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199930998%2F3558237521%2F1%2Foriginal.20261216-205830?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=bc970de25e9b5816f3fe068afcbd9bf6",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199982787%2F3558237521%2F1%2Foriginal.20261217-165626?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=a6f32ec7af060e8b00f7801f7d921f13",
    "extra": true
   },
   {
@@ -2168,7 +2133,7 @@
    "start": "2027-02-13T21:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/the-battle-of-the-sexes-sat-213-9pm-tickets-2007025869403",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199930998%2F3558237521%2F1%2Foriginal.20261216-205830?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=bc970de25e9b5816f3fe068afcbd9bf6",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199982787%2F3558237521%2F1%2Foriginal.20261217-165626?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=a6f32ec7af060e8b00f7801f7d921f13",
    "extra": true
   },
   {
@@ -2193,7 +2158,7 @@
    "start": "2027-02-14T20:00:00",
    "price": null,
    "url": "https://www.eventbrite.com/e/the-battle-of-the-sexes-sun-214-8pm-tickets-2007025870406",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199930998%2F3558237521%2F1%2Foriginal.20261216-205830?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=bc970de25e9b5816f3fe068afcbd9bf6",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199982787%2F3558237521%2F1%2Foriginal.20261217-165626?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=a6f32ec7af060e8b00f7801f7d921f13",
    "extra": true
   },
   {
@@ -3344,6 +3309,14 @@
    "price": null,
    "url": "https://www.ticketweb.com/event/ian-bagg-houston-improv-tickets/14324104?REFERRAL_ID=tmfeed",
    "img": "https://s1.ticketm.net/dam/a/554/749b612f-0474-4ca7-89dc-0ec429c3d554_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Sarper G\u00fcven",
+   "venue": "Punch Line Houston",
+   "start": "2027-05-19T19:00:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com/sarper-guven-houston-texas-05-19-2027/event/3A006590C779A2BA",
+   "img": "https://s1.ticketm.net/dam/a/ed9/fb31b4e7-480d-445a-989f-ea2980289ed9_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Deric Cahill",
