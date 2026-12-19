@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:33:56Z",
+ "updated": "2026-12-19T01:55:50Z",
  "shows": [
   {
    "title": "Gabby Bryan",
@@ -1702,7 +1702,7 @@
    "start": "2027-01-29T19:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/emily-catalano-houston-texas-01-29-2027/event/3A0065433E72FC9E",
-   "img": "https://s1.ticketm.net/dam/a/4bf/47ce3eb0-d387-4396-96f9-77eb5ec014bf_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/e09/5ac083c9-9a1a-4fa6-9cf5-4160b5c7fe09_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Carlos Mencia",
@@ -1742,7 +1742,7 @@
    "start": "2027-01-30T19:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/emily-catalano-houston-texas-01-30-2027/event/3A0065433E7AFCA7",
-   "img": "https://s1.ticketm.net/dam/a/4bf/47ce3eb0-d387-4396-96f9-77eb5ec014bf_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/e09/5ac083c9-9a1a-4fa6-9cf5-4160b5c7fe09_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Anthony Jeselnik: Wrath of Man",
@@ -1758,7 +1758,7 @@
    "start": "2027-01-30T21:15:00",
    "price": null,
    "url": "https://www.ticketmaster.com/emily-catalano-houston-texas-01-30-2027/event/3A0065433E80FCB0",
-   "img": "https://s1.ticketm.net/dam/a/4bf/47ce3eb0-d387-4396-96f9-77eb5ec014bf_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/e09/5ac083c9-9a1a-4fa6-9cf5-4160b5c7fe09_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Carlos Mencia",
@@ -2636,6 +2636,14 @@
    "img": "https://s1.ticketm.net/dam/a/72c/c4afb7f7-496b-48b4-9e8a-4669d7a5272c_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Rogelio Ramos",
+   "venue": "Houston Improv",
+   "start": "2027-03-24T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/rogelio-ramos-houston-improv-tickets/15128453?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/96b/3ad9b8a0-47e1-45ef-b8f4-4a77adc8696b_1445051_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Ben Bankas: On Thin Ice",
    "venue": "Houston Improv",
    "start": "2027-03-25T19:30:00",
@@ -2724,6 +2732,14 @@
    "img": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Tony Rock",
+   "venue": "Houston Improv",
+   "start": "2027-04-01T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/tony-rock-houston-improv-tickets/15128483?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/b48/08dbf706-15bc-49e0-a136-15660bf15b48_1092281_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "Luke Kidgell - Live In The USA",
    "venue": "Punch Line Houston",
    "start": "2027-04-01T19:30:00",
@@ -2732,12 +2748,44 @@
    "img": "https://s1.ticketm.net/dam/a/ef4/43eff045-db29-49d7-b366-91d33d4ebef4_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
+   "title": "Tony Rock",
+   "venue": "Houston Improv",
+   "start": "2027-04-02T19:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/tony-rock-houston-improv-tickets/15128513?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/b48/08dbf706-15bc-49e0-a136-15660bf15b48_1092281_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Tony Rock",
+   "venue": "Houston Improv",
+   "start": "2027-04-02T21:45:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/tony-rock-houston-improv-tickets/15128503?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/b48/08dbf706-15bc-49e0-a136-15660bf15b48_1092281_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Tony Rock",
+   "venue": "Houston Improv",
+   "start": "2027-04-03T19:00:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/tony-rock-houston-improv-tickets/15128493?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/b48/08dbf706-15bc-49e0-a136-15660bf15b48_1092281_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
    "title": "April Fools Comedy Show",
    "venue": "Reliant Arena",
    "start": "2027-04-03T20:00:00",
    "price": null,
    "url": "https://www.ticketmaster.com/april-fools-comedy-show-houston-texas-04-03-2027/event/3A00653EE0D48D87",
    "img": "https://s1.ticketm.net/dam/e/76c/38095998-9268-4f22-9394-9c1e0fd3c76c_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Tony Rock",
+   "venue": "Houston Improv",
+   "start": "2027-04-03T21:30:00",
+   "price": null,
+   "url": "https://www.ticketweb.com/event/tony-rock-houston-improv-tickets/15128523?REFERRAL_ID=tmfeed",
+   "img": "https://s1.ticketm.net/dam/a/b48/08dbf706-15bc-49e0-a136-15660bf15b48_1092281_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Jeff Allen: My Second'final' Farewell Tour",
@@ -3041,7 +3089,7 @@
    "start": "2027-04-30T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343054?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/751/6d9abf46-f0a6-4db0-9a1f-2900988a7751_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Oh, Mary! (Touring)",
@@ -3057,7 +3105,7 @@
    "start": "2027-04-30T21:45:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343074?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/751/6d9abf46-f0a6-4db0-9a1f-2900988a7751_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Oh, Mary! (Touring)",
@@ -3073,7 +3121,7 @@
    "start": "2027-05-01T19:00:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343064?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/751/6d9abf46-f0a6-4db0-9a1f-2900988a7751_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Oh, Mary! (Touring)",
@@ -3089,7 +3137,7 @@
    "start": "2027-05-01T21:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343094?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/751/6d9abf46-f0a6-4db0-9a1f-2900988a7751_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Oh, Mary! (Touring)",
@@ -3105,7 +3153,7 @@
    "start": "2027-05-02T19:30:00",
    "price": null,
    "url": "https://www.ticketweb.com/event/ashley-gavin-houston-improv-tickets/14343084?REFERRAL_ID=tmfeed",
-   "img": "https://s1.ticketm.net/dam/a/3de/1f83f1c5-fe3f-4c20-afc3-24224ee8a3de_TABLET_LANDSCAPE_16_9.jpg"
+   "img": "https://s1.ticketm.net/dam/a/751/6d9abf46-f0a6-4db0-9a1f-2900988a7751_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
    "title": "Oh, Mary! (Touring)",
