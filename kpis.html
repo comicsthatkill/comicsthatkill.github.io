@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>CTK KPI Dashboard</title>
+<style>
+  :root{ --navy:#0F1B4C; --gold:#F0B000; --ink:#1a1a2e; --muted:#5b6070; --line:#e3e5ec; --bg:#f6f7fa; --card:#ffffff; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); }
+  header{ background:var(--navy); color:#fff; padding:28px 20px 22px; }
+  header .wrap, main{ max-width:880px; margin:0 auto; }
+  header h1{ font-size:26px; letter-spacing:.5px; }
+  header h1 span{ color:var(--gold); }
+  header p{ color:#c9cfe4; font-size:14px; margin-top:6px; }
+  main{ padding:22px 20px 40px; }
+  h2{ font-size:13px; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted); margin:26px 0 10px; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .card .name{ font-size:14px; font-weight:600; color:var(--ink); }
+  .card .nums{ margin-top:8px; font-size:15px; color:var(--muted); }
+  .card .nums b{ font-size:26px; color:var(--navy); }
+  .bar{ height:8px; background:var(--line); border-radius:4px; margin-top:12px; overflow:hidden; }
+  .bar i{ display:block; height:100%; background:var(--gold); }
+  .card .note{ font-size:12.5px; color:var(--muted); margin-top:10px; line-height:1.45; }
+  table{ width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  th,td{ text-align:left; padding:10px 14px; font-size:14px; border-bottom:1px solid var(--line); }
+  th{ background:var(--navy); color:#fff; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  tr:last-child td{ border-bottom:none; }
+  td.n{ text-align:right; font-variant-numeric:tabular-nums; }
+  .total td{ font-weight:700; background:#fdf6dd; }
+  .pos{ color:#1c7c3c; } .neg{ color:#b3261e; }
+  footer{ max-width:880px; margin:0 auto; padding:0 20px 34px; color:var(--muted); font-size:12.5px; line-height:1.5; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>CTK <span>KPI DASHBOARD</span></h1>
+    <p>Comics That Kill — company goals and current numbers. Snapshot as of December 20, 2026.</p>
+  </div>
+</header>
+<main>
+
+  <h2>Content</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="name">Stand-up catalogue content</div>
+      <div class="nums"><b>0</b> of 200 hours</div>
+      <div class="bar"><i style="width:0%"></i></div>
+      <div class="note">Goal: 200 hours of stand-up catalogue content.</div>
+    </div>
+    <div class="card">
+      <div class="name">Podcast shows</div>
+      <div class="nums"><b>3</b> of 300 shows</div>
+      <div class="bar"><i style="width:1%"></i></div>
+      <div class="note">Goal: 300 podcast shows.</div>
+    </div>
+    <div class="card">
+      <div class="name">Average views per piece of content</div>
+      <div class="nums"><b>2,489</b> of 30,000 views</div>
+      <div class="bar"><i style="width:8.3%"></i></div>
+      <div class="note">Instagram @comicsthatkill, last 30 days: 16 posts and reels (reels avg 2,692; posts avg 1,879; median 2,313).</div>
+    </div>
+    <div class="card">
+      <div class="name">Engagements per 1,000 views</div>
+      <div class="nums"><b>40.4</b> of 60 per 1k views</div>
+      <div class="bar"><i style="width:67.3%"></i></div>
+      <div class="note">Likes + comments + shares per 1,000 views. Current 40.4 = best post (Dec 17 carousel: 128 engagements on 3,165 views). Goal: 60. Typical (median) last 30 days: 17.6.</div>
+    </div>
+    <div class="card">
+      <div class="name">Original IP show with sponsors</div>
+      <div class="nums"><b>0</b> of 1 show</div>
+      <div class="bar"><i style="width:0%"></i></div>
+      <div class="note">Candidate: Coffee Shop Comics.</div>
+    </div>
+  </div>
+
+  <h2>Live Shows</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="name">Tickets per live show (average)</div>
+      <div class="nums"><b>Not entered yet</b> — goal 30 tickets / show</div>
+      <div class="note">Dec 18 show sold 6 tickets (campaign goal was 12).</div>
+    </div>
+  </div>
+
+  <h2>Money</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="name">Break even — shows + content productions</div>
+      <div class="nums"><b>Not yet</b></div>
+      <div class="note">Financial goal: break even on shows plus content productions.</div>
+    </div>
+    <div class="card">
+      <div class="name">Major sponsors — 1 per month for 7 months</div>
+      <div class="nums"><b>0</b> of 7 sponsors</div>
+      <div class="bar"><i style="width:0%"></i></div>
+      <div class="note">Each at $750 — $25 CPM × 30k views — for $5,250 total. Parity reference: $81.92, what Facebook ads cost to market the Dec 18 show (11,597 impressions at $7.06 CPM).</div>
+    </div>
+  </div>
+
+  <h2>Audience &amp; Traffic</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="name">Website visits from Instagram</div>
+      <div class="nums"><b>59</b> sessions / 30 days</div>
+      <div class="note">Google Analytics, Nov 20 – Dec 19, 2026: 59 of 141 total sessions (41.8%) — Instagram is the site's #1 traffic source.</div>
+    </div>
+    <div class="card">
+      <div class="name">Followers across all socials (total)</div>
+      <div class="nums"><b>260,003</b> followers</div>
+      <div class="note">Instagram goal: 1M followers by end of 2027, 50,000 of them in Houston.</div>
+    </div>
+  </div>
+
+  <h2>Followers by Platform</h2>
+  <table>
+    <tr><th>Platform</th><th style="text-align:right">Followers</th><th style="text-align:right">Growth, last month</th></tr>
+    <tr><td>Instagram @comicsthatkill</td><td class="n">126,762</td><td class="n neg">−323 (30 days)</td></tr>
+    <tr><td>YouTube @comicsthatkill</td><td class="n">90,400</td><td class="n">not public</td></tr>
+    <tr><td>Threads @comicsthatkill</td><td class="n">36,385</td><td class="n neg">−1 (7 days)</td></tr>
+    <tr><td>Facebook Page</td><td class="n">6,174</td><td class="n pos">+11 net (28 days)</td></tr>
+    <tr><td>TikTok @comicsthatkill</td><td class="n">255</td><td class="n">not public</td></tr>
+    <tr><td>X</td><td class="n">27</td><td class="n">—</td></tr>
+    <tr class="total"><td>Total</td><td class="n">260,003</td><td class="n"></td></tr>
+  </table>
+
+</main>
+<footer>
+  CTK Media — Comics That Kill. This page is a snapshot of the internal KPI dashboard as of December 20, 2026. The live numbers are kept in the CTK KPI Dashboard (Google Sheet / Muse dashboard) and this page is refreshed from them.
+</footer>
+</body>
+</html>
