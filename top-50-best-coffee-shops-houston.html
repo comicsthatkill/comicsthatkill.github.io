@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Top 50 Best Coffee Shops in Houston — Best of Houston | CTK Media</title>
-<meta name="description" content="We dug through Reddit, Threads and the local guides to find the 50 most mentioned coffee shops in Houston. Ranked by mentions — vote for your favorites and the ranks change.">
+<title>Top 41 Best Coffee Shops in Houston's Inner Loop — Best of Houston | CTK Media</title>
+<meta name="description" content="We dug through Reddit, Threads and the local guides to find the most mentioned coffee shops inside Loop 610 — the Heights, Montrose, EaDo, Midtown. Ranked by mentions — vote for your favorites and the ranks change.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <script src="tracking.js"></script>
 <!-- Google tag (gtag.js) -->
@@ -40,12 +40,6 @@ main{max-width:880px;margin:0 auto;padding:36px 16px 70px}
 .howto p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.6}
 .searchbar{margin:0 0 18px}
 .searchbar input{width:100%;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;font-family:inherit}
-.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
-.filters select{flex:1;min-width:190px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;font-family:inherit}
-.meettoggle{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:600;cursor:pointer}
-.meettoggle input{width:18px;height:18px;accent-color:var(--navy)}
-.clearbtn{padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font-size:15px;font-family:inherit;font-weight:600;cursor:pointer}
-#filtercount{color:var(--mute);font-size:14px;margin:0 0 14px;font-weight:600}
 .shop{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px;transition:border-color .3s, background .3s}
 .shop.moved{border-color:var(--gold)}
 .rank{font-size:24px;font-weight:800;min-width:44px;text-align:center;color:var(--navy)}
@@ -76,7 +70,7 @@ img{max-width:100%}
   .navbtn{padding:7px 11px}
   .soon{display:none}
   .shoplink{display:none}
-  .bohlink{display:none}
+  .dd-si{display:none}
   .dd{position:static}
   .ddm{left:12px;right:12px;top:100%;margin-top:6px;min-width:0}
   .burger{display:block;position:relative}
@@ -103,14 +97,14 @@ img{max-width:100%}
 <body>
 <header>
   <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
-  <nav> <details class="burger"><summary aria-label="Menu">&#9776;</summary><div class="burgermenu"><a href="#shop">Shop<span class="soon">Coming Soon</span></a><a href="best-of-houston.html">Best of Houston</a><a href="mission.html">Our Mission</a></div></details> <details class="dd"><summary class="navbtn">Advertise</summary><div class="ddm"><a href="advertise.html" data-track="partner_with_us">Partner With Us</a><a href="#create-funny-ad" data-track="create_funny_ad">Create Funny Ad</a></div></details> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="https://comicsthatkill.simpletix.com/">Our Shows</a><a href="calendar.html">Houston Comedy Calendar</a><a href="digital-media.html">Digital Media</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" data-track="get_featured_on_ig">Get Featured on IG</a><a href="https://tally.so/r/4aJyZb" data-track="apply_for_showcase">Apply For Showcase</a><a href="#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="#shop">Shop<span class="soon">Coming Soon</span></a> <a class="bohlink" href="best-of-houston.html">Best of Houston</a> <a href="meet-the-founder.html">Meet the Founder</a> <a href="mission.html">Our Mission</a> </nav>
+  <nav> <details class="burger"><summary aria-label="Menu">&#9776;</summary><div class="burgermenu"><a href="#shop">Shop<span class="soon">Coming Soon</span></a><details class="bsub"><summary>Stay Informed</summary><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></details><a href="mission.html">Our Mission</a></div></details> <details class="dd"><summary class="navbtn">Advertise</summary><div class="ddm"><a href="advertise.html" data-track="partner_with_us">Partner With Us</a><a href="#create-funny-ad" data-track="create_funny_ad">Create Funny Ad</a></div></details> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="live-events.html">Our Shows</a><a href="calendar.html">Houston Comedy Calendar</a><a href="digital-media.html">Digital Media</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" data-track="get_featured_on_ig">Get Featured on IG</a><a href="https://tally.so/r/4aJyZb" data-track="apply_for_showcase">Apply For Showcase</a><a href="#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="#shop">Shop<span class="soon">Coming Soon</span></a> <details class="dd dd-si"><summary>Stay Informed</summary><div class="ddm"><a href="#blog">Comedy News</a><a href="#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></div></details> <a href="meet-the-founder.html">Meet the Founder</a> <a href="mission.html">Our Mission</a> </nav>
 </header>
 
 <section class="hero">
   <p class="kicker">Best of Houston</p>
-  <h1>Top 50 Best Coffee Shops <span class="accent">in Houston</span></h1>
-  <p>I did some deep research on social — digging through Reddit's r/houston, Threads, and the local guides — and found the 50 most mentioned coffee shops in Houston. These are them, ranked by mentions. Do you agree? Vote now — and as the votes come in, the ranks will change.</p>
-  <p class="byline">By Mit Gandhi · CTK Media · December 6, 2026</p>
+  <h1>Top 41 Best Coffee Shops <span class="accent">in Houston's Inner Loop</span></h1>
+  <p>I did some deep research on social — digging through Reddit's r/houston, Threads, and the local guides — and found the 50 most mentioned coffee shops in Houston. These are them, ranked by mentions — every one inside Loop 610. Outside the Loop? There's a list for that too. Do you agree? Vote now — and as the votes come in, the ranks will change.</p>
+  <p class="byline">By Mit Gandhi · CTK Media · December 6, 2026 · Updated December 22, 2026</p>
 </section>
 
 <main>
@@ -128,17 +122,11 @@ img{max-width:100%}
   </div>
 
   <div class="searchbar"><input id="filter" type="search" placeholder="Search the list…" aria-label="Search the list"></div>
-  <div class="filters">
-    <select id="neighborhood" aria-label="Filter by neighborhood"><option value="">All neighborhoods</option></select>
-    <label class="meettoggle"><input id="meetings" type="checkbox"> Good for meetings</label>
-    <button class="clearbtn" id="clearfilters" type="button">Clear</button>
-  </div>
-  <p id="filtercount" aria-live="polite"></p>
 
   <div id="list" aria-live="polite"></div>
 
   <div class="dmband" style="background:var(--gold)">
-    <h2 style="color:var(--navy)">Want a map of all 50 coffee shops?</h2>
+    <h2 style="color:var(--navy)">Want a map of all 41 coffee shops?</h2>
     <p style="color:#4a3a00">Sign up for our newsletter and we'll send you the map — you'll also get weekly and monthly emails of cool stuff to do, curated by Mit, founder of CTK Media.</p>
     <form action="https://formsubmit.co/mitulm.gandhi@gmail.com" method="POST" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:560px;margin:0 auto">
       <input type="hidden" name="_subject" value="New newsletter signup — Houston coffee map">
@@ -158,11 +146,11 @@ img{max-width:100%}
     <button class="btn btn-ghost" id="copypicks" data-track="coffee_copy_picks">Copy My Votes</button>
   </div>
 
-  <p class="method"><strong>How we built this list:</strong> we read the biggest coffee threads on r/houston (2023–2025, up to 327 comments each), counted how often each shop was named, then cross-checked Threads, where Houstonians were naming the same core shops — plus a few Reddit missed. Starting ranks are mention counts; from here, your votes take over.</p>
+  <p class="method"><strong>How we built this list:</strong> we read the biggest coffee threads on r/houston (2023–2025, up to 327 comments each), counted how often each shop was named, then cross-checked Threads, where Houstonians were naming the same core shops — plus a few Reddit missed. Starting ranks are mention counts; from here, your votes take over. On December 22, 2026 we split the list by the Loop: nine shops that sit outside Loop 610 — Cambrian, Bean &amp; Bottle, Verbena, Fioza, Le'DRIP, Giant Leap, Java Pura, Haraz and District Roasters — moved to the companion list, <a href="top-30-outer-loop-coffee-shops-houston.html">Top 38 Best Coffee Shops in Houston's Outer Loop</a>.</p>
 </main>
 
 <footer>
-  <p>© 2026 CTK Media · <a href="index.html">Home</a> · <a href="calendar.html">Houston Comedy Calendar</a> · <a href="https://comicsthatkill.simpletix.com/">Our Shows</a> · <a href="best-of-houston.html">Best of Houston</a></p>
+  <p>© 2026 CTK Media · <a href="index.html">Home</a> · <a href="calendar.html">Houston Comedy Calendar</a> · <a href="live-events.html">Our Shows</a> · <a href="best-of-houston.html">Best of Houston</a></p>
 </footer>
 
 <div id="toast" role="status"></div>
@@ -176,7 +164,6 @@ var SHOPS = [
 ["blendin","BlendIn Coffee Club",40,"Allen Parkway · Ranked #20 on the World's 100 Best Coffee Shops list for 2026."],
 ["agora","Agora",29,"Montrose · Open late, tons of seating, Greek pastries — the room everyone loves."],
 ["tenfold","Tenfold Coffee",27,"The Heights · Pour-over king, with room to actually get work done."],
-["cambrian","Cambrian Coffee",27,"Spring Branch · The sausage rolls and kolaches get as much love as the coffee."],
 ["xela","Xela Coffee Roasters",26,"Montrose · Guatemalan-rooted roastery, a specialty-scene staple."],
 ["antidote","Antidote Coffee",24,"The Heights · A longtime local favorite."],
 ["black-hole","Black Hole Coffee House",23,"Montrose · Cajeta lattes and a hang-out-all-day vibe."],
@@ -203,52 +190,17 @@ var SHOPS = [
 ["coral-sword","Coral Sword",8,"East End · Serious coffee in a room built for board games and comics."],
 ["day-6","Day 6 Coffee",8,"Named on both Reddit and Threads' Houston lists."],
 ["amaya","Amaya Roasting Co.",7,"The roaster behind Catalina — the beans half the city drinks."],
-["ledrip","Le'DRIP",7,"Great coffee, almost no seating — grab it and go."],
-["giant-leap","Giant Leap Coffee",6,"A regular in the r/houston coffee-snob threads."],
 ["fix-coffeehouse","FIX Coffeehouse at West End",6,"Attached to the West End Church, in a historic 1930 building."],
 ["brasil","Cafe Brasil",6,"Montrose · An artsy Dunlavy institution, open since 1992."],
-["verbena","Verbena",5,"Named in the r/houston roasters and snobs threads."],
-["fioza","Fioza",5,"Named in the r/houston coffee threads."],
-["district-roasters","District Roasters",5,"Farmers-market favorite roaster, named by the snobs thread."],
 ["empire-cafe","Empire Cafe",5,"Montrose · A Threads write-in favorite."],
 ["fifth-vessel","Fifth Vessel Coffee Co",5,"Main Street, by UH Downtown — a Threads suggestion."],
 ["roast-and-brew","Roast & Brew",5,"From the viral Threads list of Houston's best."],
-["java-pura","Java Pura",4,"Houston roaster named in the snobs thread."],
 ["house-of-coffee-beans","House of Coffee Beans",4,"Long-running Houston roaster and bean shop."],
 ["double-trouble","Double Trouble Caffeine & Cocktails",4,"Coffee by day, cocktails by night — from the Threads list."],
-["bean-and-bottle","Bean & Bottle",4,"From the viral Threads list of Houston's best."],
 ["bitty-and-beaus","Bitty & Beau's Coffee",4,"The café chain famous for its people-first hiring."],
 ["lazy-daze","Lazy Daze",4,"A Threads pick for a coffee shop to work from."],
 ["qurabah","Qurbah Coffee",3,"A Threads suggestion for downtown coffee."],
-["haraz","Haraz Coffee House",3,"Yemeni coffee house, suggested on Threads."]
 ];
-
-/* Neighborhoods: from the page copy where given, otherwise the shop's actual
-   address (official sites / local listings, checked Dec 11, 2026).
-   MEETINGS: only shops with evidence — named for meetings in the Threads
-   "best coffee shops Houston for meetings" thread (Slowpokes Sawyer Yards,
-   Boomtown Memorial Park, the Coffee House at West End), or described on
-   this page as having tons/huge seating or being a work-from-café spot
-   (Agora, Tenfold, Brass Tacks, Coffee Fellows, Lazy Daze). */
-var NEIGHBORHOODS = {
-"catalina-coffee":["Washington Ave"],"luce":["Garden Oaks"],"blendin":["Allen Parkway"],
-"agora":["Montrose"],"tenfold":["The Heights"],"cambrian":["Spring Branch"],"xela":["Montrose"],
-"antidote":["The Heights"],"black-hole":["Montrose"],"siphon":["Montrose"],"campesino":["Montrose"],
-"slowpokes":["East End","Sawyer Yards","Garden Oaks","Memorial","West University","Spring Branch","Upper Kirby"],
-"boomtown":["The Heights","Memorial Park","Downtown"],"blacksmith":["Montrose"],"brass-tacks":["EaDo"],
-"mercantile":["Montrose"],"un-caffe":["Midtown"],"koffeteria":["EaDo"],"native-coffee":["Fourth Ward"],
-"segundo":["EaDo"],"simply-coffie":["The Heights"],"doshi-house":["Third Ward"],
-"coffee-fellows":["Bellaire","Katy"],"ella-coffee":["Rice Village"],"la-tazza":["Braeswood"],
-"new-heights":["The Heights"],"oso":["East End"],"retrospect":["Midtown"],
-"three-keys":["Downtown","Third Ward"],"coral-sword":["East End"],"day-6":["Downtown"],
-"amaya":["Near Northside"],"ledrip":["Chinatown"],"giant-leap":["Uptown"],
-"fix-coffeehouse":["West End"],"brasil":["Montrose"],"verbena":["Memorial"],"fioza":["Meyerland"],
-"district-roasters":["Roaster (no café)"],"empire-cafe":["Montrose"],"fifth-vessel":["Downtown"],
-"roast-and-brew":["The Heights"],"java-pura":["Gulfton"],"house-of-coffee-beans":["Rice Village"],
-"double-trouble":["Midtown"],"bean-and-bottle":["Memorial"],"bitty-and-beaus":["Rice Village"],
-"lazy-daze":["Fifth Ward"],"qurabah":["Pearland"],"haraz":["Pearland","Sugar Land","Katy","Cypress"]
-};
-var MEETINGS = {"slowpokes":1,"boomtown":1,"fix-coffeehouse":1,"agora":1,"tenfold":1,"brass-tacks":1,"coffee-fellows":1,"lazy-daze":1};
 var votes = {}; SHOPS.forEach(function(s){ votes[s[0]] = 0; });
 var myVotes = {};
 try { myVotes = JSON.parse(localStorage.getItem("ctk_coffee_votes") || "{}"); } catch(e) { myVotes = {}; }
@@ -258,16 +210,10 @@ function toast(msg){ toastEl.textContent = msg; toastEl.classList.add("show"); s
 function score(s){ return s[2] + (votes[s[0]] || 0); }
 function render(movedSlug){
   var q = (document.getElementById("filter").value || "").toLowerCase();
-  var hood = document.getElementById("neighborhood").value;
-  var meet = document.getElementById("meetings").checked;
-  var shown = 0;
   var sorted = SHOPS.slice().sort(function(a,b){ return score(b) - score(a); });
   listEl.innerHTML = "";
   sorted.forEach(function(s, i){
     if (q && s[1].toLowerCase().indexOf(q) === -1) return;
-    if (hood && (NEIGHBORHOODS[s[0]] || []).indexOf(hood) === -1) return;
-    if (meet && !MEETINGS[s[0]]) return;
-    shown++;
     var row = document.createElement("div");
     row.className = "shop" + (s[0] === movedSlug ? " moved" : "");
     var voted = !!myVotes[s[0]];
@@ -282,8 +228,7 @@ function render(movedSlug){
     }
     listEl.appendChild(row);
   });
-  document.getElementById("filtercount").textContent = "Showing " + shown + " of " + SHOPS.length + " shops";
-  if (!listEl.children.length) listEl.innerHTML = '<p style="color:var(--mute)">No shops match those filters. Try clearing one.</p>';
+  if (!listEl.children.length) listEl.innerHTML = '<p style="color:var(--mute)">No shops match that search.</p>';
 }
 function castVote(s){
   myVotes[s[0]] = 1;
@@ -296,19 +241,6 @@ function castVote(s){
     if (typeof d.value === "number") { votes[s[0]] = d.value; render(); }
   }).catch(function(){});
 }
-(function(){
-  var seen = {}, hoods = [];
-  SHOPS.forEach(function(s){ (NEIGHBORHOODS[s[0]] || []).forEach(function(h){ if (!seen[h]) { seen[h] = 1; hoods.push(h); } }); });
-  hoods.sort();
-  var sel = document.getElementById("neighborhood");
-  hoods.forEach(function(h){ var o = document.createElement("option"); o.value = h; o.textContent = h; sel.appendChild(o); });
-  sel.addEventListener("change", function(){ render(); });
-  document.getElementById("meetings").addEventListener("change", function(){ render(); });
-  document.getElementById("clearfilters").addEventListener("click", function(){
-    document.getElementById("filter").value = ""; sel.value = "";
-    document.getElementById("meetings").checked = false; render();
-  });
-})();
 document.getElementById("filter").addEventListener("input", function(){ render(); });
 document.getElementById("copypicks").addEventListener("click", function(){
   var names = SHOPS.filter(function(s){ return myVotes[s[0]]; }).map(function(s){ return s[1]; });
@@ -327,7 +259,7 @@ SHOPS.forEach(function(s){
 <script>
 (function(){
   var url = "https://comicsthatkill.github.io/top-50-best-coffee-shops-houston.html";
-  var data = {title: "Top 50 Best Coffee Shops in Houston", text: "The 50 most mentioned coffee shops in Houston, ranked — vote for your favorites and watch the ranks change.", url: url};
+  var data = {title: "Top 41 Best Coffee Shops in Houston's Inner Loop", text: "The Top 41 coffee shops in Houston's Inner Loop, ranked by mentions — vote for your favorites and watch the ranks change.", url: url};
   function shareApp(name){
     if (navigator.share) { navigator.share(data).catch(function(){}); }
     else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function(){ toast("Link copied — paste it in " + name + "."); }); }
