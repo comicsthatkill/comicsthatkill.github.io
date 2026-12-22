@@ -38,6 +38,7 @@ main{max-width:880px;margin:0 auto;padding:36px 16px 70px}
 .howto{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:26px}
 .howto h2{font-size:19px;margin:0 0 8px}
 .howto p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.6}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.filters button{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;font-weight:600;font-family:inherit;cursor:pointer}.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
 .searchbar{margin:0 0 18px}
 .searchbar input{width:100%;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;font-family:inherit}
 .shop{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px;transition:border-color .3s, background .3s}
@@ -122,6 +123,7 @@ img{max-width:100%}
   </div>
 
   <div class="searchbar"><input id="filter" type="search" placeholder="Search the list…" aria-label="Search the list"></div>
+  <div class="filters" id="areafilters" role="group" aria-label="Filter by area"></div>
 
   <div id="list" aria-live="polite"></div>
 
@@ -213,6 +215,7 @@ function render(movedSlug){
   listEl.innerHTML = "";
   sorted.forEach(function(s, i){
     if (q && s[1].toLowerCase().indexOf(q) === -1) return;
+    if (activeArea && AREAS[s[0]] !== activeArea) return;
     var row = document.createElement("div");
     row.className = "shop" + (s[0] === movedSlug ? " moved" : "");
     var voted = !!myVotes[s[0]];
@@ -240,6 +243,64 @@ function castVote(s){
     if (typeof d.value === "number") { votes[s[0]] = d.value; render(); }
   }).catch(function(){});
 }
+var AREAS = {
+  "summer-moon": "Katy",
+  "long-coffee": "Katy",
+  "qamaria": "Energy Corridor",
+  "cafetales": "Energy Corridor",
+  "yemex": "Energy Corridor",
+  "minuti-eldridge": "Energy Corridor",
+  "concafe": "Energy Corridor",
+  "fellini": "Memorial & Spring Branch",
+  "cambrian": "Memorial & Spring Branch",
+  "bean-theory": "Memorial & Spring Branch",
+  "giant-leap": "Memorial & Spring Branch",
+  "bean-and-bottle": "Memorial & Spring Branch",
+  "slowpokes": "Memorial & Spring Branch",
+  "verbena": "Memorial & Spring Branch",
+  "cuppo": "Cypress & Jersey Village",
+  "mazajj-cypress": "Cypress & Jersey Village",
+  "crema-espresso": "Cypress & Jersey Village",
+  "eden-coffee": "Cypress & Jersey Village",
+  "district-roasters": "Cypress & Jersey Village",
+  "trilogy-brew": "Spring & Kingwood",
+  "shouting-grounds": "Spring & Kingwood",
+  "purefi": "Spring & Kingwood",
+  "fig-and-table": "Spring & Kingwood",
+  "conduit-coffee": "The Woodlands",
+  "java-owl": "Clear Lake & Friendswood",
+  "art-of-coffee": "Clear Lake & Friendswood",
+  "cafecito-latin": "Clear Lake & Friendswood",
+  "nawa": "Clear Lake & Friendswood",
+  "waygood-pearland": "Pearland",
+  "pearland-coffee-roasters-broadway": "Pearland",
+  "first-cup": "Pearland",
+  "haraz": "Pearland",
+  "blendin-sugar-land": "Sugar Land & Missouri City",
+  "qahwah-house": "Sugar Land & Missouri City",
+  "day-6-sugar-land": "Sugar Land & Missouri City",
+  "beans-up": "Sugar Land & Missouri City",
+  "fioza": "Southwest Houston",
+  "java-pura": "Southwest Houston",
+  "ledrip": "Southwest Houston",
+  "heart-and-whisk": "Baytown"
+};
+var AREA_LIST = ["Katy", "Energy Corridor", "Memorial & Spring Branch", "Cypress & Jersey Village", "Spring & Kingwood", "The Woodlands", "Clear Lake & Friendswood", "Pearland", "Sugar Land & Missouri City", "Southwest Houston", "Baytown"];
+var activeArea = "";
+var afEl = document.getElementById("areafilters");
+[""].concat(AREA_LIST).forEach(function(a){
+  var b = document.createElement("button");
+  b.type = "button";
+  b.textContent = a === "" ? "All Areas" : a;
+  if (a === "") b.className = "on";
+  b.addEventListener("click", function(){
+    activeArea = a;
+    afEl.querySelectorAll("button").forEach(function(x){ x.classList.remove("on"); });
+    b.classList.add("on");
+    render();
+  });
+  afEl.appendChild(b);
+});
 document.getElementById("filter").addEventListener("input", function(){ render(); });
 document.getElementById("copypicks").addEventListener("click", function(){
   var names = SHOPS.filter(function(s){ return myVotes[s[0]]; }).map(function(s){ return s[1]; });
