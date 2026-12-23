@@ -10,3 +10,4 @@
 #
 # Example (delete the # to turn it on, then replace with the real details):
 # 2026-10-10 8:00pm | Ranaan Hersberg | VENUE NAME | https://www.eventbrite.com/e/PASTE-THE-REAL-LINK | | Not to be missed
+2027-01-02 1:00pm | HTX Coffee Shop Cowork/Costudy Meetup | Coffee shop to be announced | https://www.simpletix.com/e/htx-coffee-shop-cowork-costudy-meetup-tickets-306863 | | Free community cowork/costudy meetup - bring a laptop or a book
