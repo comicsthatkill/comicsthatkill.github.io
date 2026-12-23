@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Events — CTK Media</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#C08000;--redd:#9A6A00;--navy:#0f1b4c;--gold:#F0B000;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
+.micro{margin:16px auto 0;color:#9aa3c7;font-size:14.5px}
+.ctaband{text-align:center;padding:44px 24px;background:var(--navy)}
+.ctaband p{color:#c7cbdd;margin:0 auto 20px;max-width:640px;font-size:17px;line-height:1.55}
+.logo{background:var(--navy);color:#fff;font-weight:800;padding:8px 14px;border-radius:4px;letter-spacing:.5px}
+.brandlogo{height:48px;width:auto;display:block}
+.topsocial{position:absolute;top:8px;right:24px;height:48px;display:flex;gap:14px;align-items:center}.topsocial a{color:inherit;display:inline-flex}.topsocial a:hover{color:#C08000}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;align-items:center}
+nav a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--red)}
+nav .navbtn{background:#F0B000;color:var(--navy);font-weight:700;padding:9px 18px;border-radius:999px}
+nav .navbtn:hover{background:#D99A00;color:var(--navy)}
+.dd{position:relative}.dd summary{cursor:pointer;list-style:none}.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:" \25BE";font-size:12px}
+.ddm{position:absolute;top:100%;left:0;margin-top:8px;min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.12);padding:6px;z-index:20}
+.ddm a{display:block;padding:8px 12px;border-radius:6px}.ddm a:hover{background:var(--bg)}
+.soon{font-size:10px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.hero{background:var(--navy);color:#fff;text-align:center;padding:64px 20px 54px}
+.hero h1{font-size:clamp(30px,5vw,56px);margin:0 0 16px;font-weight:800;letter-spacing:-1px;line-height:1.08}
+.hero h1 .accent{background:linear-gradient(90deg,#F0B000,#C08000);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0 auto 28px;max-width:780px;color:#c7cbdd;font-size:19px;line-height:1.55}
+.hero .herologo{display:block;margin:0 auto 26px;width:min(240px,58vw);height:auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none}
+.btn-red{background:#F0B000;color:var(--navy)}.btn-red:hover{background:#D99A00}
+.btn-ghost{border:1px solid #4a5480;color:#fff}.btn-ghost:hover{border-color:#fff}
+main{max-width:1180px;margin:0 auto;padding:44px 16px 70px}
+section{margin-bottom:56px}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.5px;margin:0 0 8px}
+.sub{color:var(--mute);font-size:17px;line-height:1.55;max-width:820px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:15px;line-height:1.55}
+.tag{display:inline-block;margin-top:14px;font-size:11px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.tag-live{background:#e7f6ec;color:#177245}
+.tag-soon{background:#fdf3e0;color:#96690a}
+.cities{display:flex;gap:10px;flex-wrap:wrap}
+.city{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px}
+.city.live{border-color:var(--red);color:var(--red)}
+.reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.stat b{display:block;font-size:26px;font-weight:800}
+.stat span{color:var(--mute);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.why{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+.why p{font-size:18px;line-height:1.65;margin:0 0 14px}
+.why p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);background:var(--card);padding:26px 20px;text-align:center;color:var(--mute);font-size:14px}
+footer a{color:inherit}
+
+.showcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:760px;margin-top:26px;text-align:left}
+.showcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg)}
+.showcard .b{padding:22px 24px 26px}
+.dateband{background:var(--navy);color:#fff;font-weight:800;font-size:20px;letter-spacing:.3px;padding:14px 24px}
+.dateband span{color:#F0B000}
+.showcard h3{margin:8px 0 6px;font-size:24px;font-weight:800;letter-spacing:-.4px}
+.showcard .venue{font-weight:600;font-size:16px}
+.showcard p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:12px 0 0}
+/* Mobile pass (Dec 3, 2026) */
+img{max-width:100%}
+@media (max-width:640px){
+  html,body{overflow-x:clip}
+  header{gap:12px}
+  nav{gap:12px;font-size:14px}
+  nav a{padding:6px 0}
+  .hero{padding:44px 16px 38px}
+  .hero p{font-size:16.5px}
+  main{padding-left:12px;padding-right:12px}
+  section{margin-bottom:40px}
+  .card{padding:18px}
+  .ctaband{padding:36px 18px}
+  .band{padding:30px 18px}
+  .stat b{font-size:21px}
+  .stat{padding:16px 4px}
+  .vision,.book{padding:30px 20px}
+  footer{padding:22px 16px}
+}
+
+/* Mobile menu fix v2 (Dec 4, 2026): full-width row, no dead block on the right */
+@media (max-width:640px){
+  header{padding-right:24px}
+  nav{flex-wrap:nowrap;width:100%;justify-content:space-between;gap:10px;overflow-x:visible}
+  nav a,nav summary{white-space:nowrap}
+  .navbtn{padding:8px 14px}
+  .soon{display:none}
+  .dd{position:static}
+  .ddm{left:12px;right:12px;top:100%;margin-top:6px;min-width:0}
+}
+@media (max-width:380px){
+  nav{font-size:13px;gap:8px}
+  .navbtn{padding:7px 11px}
+}
+
+/* Mobile menu fix v3 (Dec 4, 2026): five items, tighter fit */
+@media (max-width:640px){
+  header{padding-left:16px;padding-right:16px}
+  nav{font-size:13px;gap:8px}
+  .navbtn{padding:7px 11px}
+}
+@media (max-width:380px){
+  nav{font-size:12px;gap:6px}
+}
+
+/* Mobile menu v4.1 (Dec 4, 2026): hamburger on the left; Advertise + Laugh + Perform visible */
+.burger{display:none}
+.burgermenu a{display:block}
+.burgermenu .bgroup{font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute,#5a6070);padding:10px 10px 2px}
+@media (max-width:640px){
+  nav{font-size:14.5px}
+  .shoplink{display:none}
+  .dd-si{display:none}
+  .burger{display:block;position:relative}
+  .burger>summary{list-style:none;cursor:pointer;font-size:21px;line-height:1;padding:6px 8px;color:var(--ink)}
+  .burger>summary::-webkit-details-marker{display:none}
+  .burgermenu{position:absolute;left:0;top:100%;margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 34px rgba(10,16,48,.20);padding:8px;min-width:190px;z-index:60}
+  .burgermenu a{padding:9px 10px;border-radius:8px;font-weight:600;font-size:14.5px}
+  .burgermenu a:hover{background:var(--bg)}
+}
+
+/* Mobile header v5 (Dec 4, 2026): tightened top row - smaller logo, less padding */
+@media (max-width:640px){
+  header{padding-top:10px;padding-bottom:10px}
+  .brand img{height:40px}
+  nav{margin-top:8px}
+}
+
+/* Burger panel fix (Dec 4, 2026): panel links in navy ink, not header white */
+.burgermenu a{color:var(--ink)}
+
+/* Socials move (Dec 4, 2026): out of the header, into the footer and the hamburger panel */
+.footsocial{display:flex;gap:18px;justify-content:center;margin-bottom:10px}
+.footsocial a{color:#fff;display:inline-flex}
+.footsocial a:hover{color:#F0B000}
+.bsub summary{list-style:none;cursor:pointer;padding:9px 10px;border-radius:8px;font-weight:600;font-size:14.5px;color:var(--ink)}
+.bsub summary::-webkit-details-marker{display:none}
+.bsub summary::after{content:" \25BE";font-size:12px}
+.bsub a{padding-left:24px}
+.burgersocial{display:flex;gap:18px;justify-content:center;padding:10px 0 4px;margin-top:6px;border-top:1px solid var(--line)}
+.burgersocial a{color:var(--ink);display:inline-flex}
+
+/* One-row header (Dec 4, 2026): logo and menu share a single row on phones */
+@media (max-width:640px){
+  header{flex-wrap:wrap}
+  nav{width:100%;flex-wrap:wrap;margin-top:0;justify-content:flex-start}
+}
+@media (max-width:640px){nav>a[href="mission.html"]{display:none}}
+
+/* Events above the fold (Dec 23, 2026): SimpleTix Pinboard embed */
+.events-top{max-width:1180px;margin:0 auto;padding:34px 16px 6px;text-align:center}
+.events-top h2{margin:0 0 6px}
+.events-top .sub{margin:0 auto 20px}
+.events-top .smt-pin-board{text-align:left}
+</style>
+<script src="tracking.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E1DWNVW1QV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E1DWNVW1QV');
+</script>
+</head>
+<body>
+<header>
+  <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
+  <nav> <details class="burger"><summary aria-label="Menu">&#9776;</summary><div class="burgermenu"><a href="index.html#shop">Shop<span class="soon">Coming Soon</span></a><details class="bsub"><summary>Stay Informed</summary><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></details><a href="mission.html">Our Mission</a><div class="burgersocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div></div></details> <details class="dd"><summary class="navbtn">Advertise</summary><div class="ddm"><a href="advertise.html" data-track="partner_with_us">Partner With Us</a><a href="#create-funny-ad" data-track="create_funny_ad">Create Funny Ad</a></div></details> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="our-events.html">Our Events</a><a href="calendar.html">Houston Community Calendar</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" data-track="get_featured_on_ig">Get Featured on IG</a><a href="https://tally.so/r/4aJyZb" data-track="apply_for_showcase">Apply For Showcase</a><a href="index.html#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="index.html#shop">Shop<span class="soon">Coming Soon</span></a> <details class="dd dd-si"><summary>Stay Informed</summary><div class="ddm"><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></div></details> <a href="meet-the-founder.html">Meet the Founder</a> <a href="mission.html">Our Mission</a> </nav>
+
+</header>
+
+<section class="events-top" id="events">
+  <h2>Upcoming Events</h2>
+  <p class="sub">Every show, right here. Pick your tickets and check out without leaving this page.</p>
+  <link href='https://embed.prod.simpletix.com/assets/widget/widget.min.css?t=2026.02.18' rel="stylesheet" />
+  <script src='https://embed.prod.simpletix.com/assets/widget/widget.min.js?t=2026.11.16' ></script>
+  <div class="smt-pin-board" id="smt_pinBoard">
+  	<input type="hidden" value="d40d8117-313a-49ea-ae2f-d671c0a1235d" id="smt_hdnApplicationId" />
+  	<input type="hidden" value="Comics That Kill" id="smt_hdnStoreName" />
+  	<input type="hidden" value="0" id="smt_openEventPageType" />
+  	<input type="hidden" value="0" id="smt_isDisplayEventCategory" />
+  	<input type="hidden" value="" id="smt_selectedEventCategories" />
+  	<input type="hidden" value="Next50" id="smt_displayStyle" />
+  	<input type="hidden" value="" id="smt_selectedInternalCategories" />
+  </div>
+</section>
+
+<footer>
+  <div class="footsocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div>
+  <p>© CTK Media — Comics That Kill · Houston, TX</p>
+</footer>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('[data-track]');if(a&&window.gtag){gtag('event',a.getAttribute('data-track'),{event_category:'advertise_menu',event_label:a.textContent.trim(),page_path:location.pathname});}});</script>
+<script>document.querySelectorAll('nav details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){Array.prototype.forEach.call(d.parentElement.children,function(o){if(o.tagName==='DETAILS'&&o!==d){o.removeAttribute('open');}});}});});</script>
+<script>
+(function(){
+  fetch('shows.json').then(function(r){return r.json();}).then(function(data){
+    var now=new Date(); now.setHours(0,0,0,0);
+    var out=(data.shows||[]).filter(function(s){ return s.mine && new Date(s.start)>=now; });
+    out.sort(function(a,b){ return new Date(a.start)-new Date(b.start); });
+    if(!out.length) return;
+    var s=out[0];
+    var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var d=new Date(s.start);
+    var h=d.getHours(), m=d.getMinutes(), ap=h>=12?'PM':'AM'; h=h%12||12;
+    var when=days[d.getDay()]+', '+months[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();
+    var time=h+':'+(m<10?'0':'')+m+' '+ap;
+    var venue=s.venue||'';
+    if(venue==='Zoomies Dog Park') venue='Zoomies Dog Park \u00B7 3123 Canal St, Houston, TX';
+    var extra='';
+    if(s.url.indexOf('tickets-301804')>-1) extra='<p>Stand-up comedy 8:15\u20139 PM, then board games 9\u201310 PM. No two-drink minimum, plenty of free parking.</p>';
+    var box=document.getElementById('nextshow'); if(!box) return;
+    box.innerHTML='';
+    var card=document.createElement('div'); card.className='showcard';
+    card.innerHTML='<div class="dateband"></div>'+(s.img?'<a class="flyerlink" target="_blank" rel="noopener" data-track="flyer_tickets"><img alt=""></a>':'')+'<div class="b"><h3></h3><div class="venue"></div>'+extra+'<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-red" target="_blank" rel="noopener">Get Tickets</a></div></div>';
+    card.querySelector('.dateband').innerHTML=when+' <span>\u00B7 '+time+'</span>';
+    var img=card.querySelector('img'); if(img){ img.src=s.img; img.alt=s.title; var fl=card.querySelector('a.flyerlink'); if(fl){ fl.href=s.url; fl.setAttribute('aria-label','Get tickets: '+s.title); } }
+    card.querySelector('h3').textContent=s.title;
+    card.querySelector('.venue').textContent=venue;
+    card.querySelector('a.btn').href=s.url;
+    box.appendChild(card);
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
