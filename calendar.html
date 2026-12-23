@@ -33,6 +33,9 @@ nav a{color:inherit;text-decoration:none}
 .hero p{margin:0 auto;max-width:760px;color:var(--mute);font-size:18px;line-height:1.5}
 main{max-width:1180px;margin:0 auto;padding:28px 14px 60px}
 .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.smt-events{margin:0 0 34px}
+.smt-events h2{font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.5px;margin:0 0 6px}
+.smt-events .smt-sub{color:var(--mute,#6b7280);font-size:16px;margin:0 0 16px}
 .bar h2{margin:0;font-size:24px;min-width:190px;text-align:center}
 .sp{flex:1}
 .pill,.nb{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font:500 15px Inter,sans-serif;cursor:pointer}
@@ -150,7 +153,7 @@ img{max-width:100%}
 @media (max-width:640px){
   nav{font-size:14.5px}
   .shoplink{display:none}
-  .bohlink{display:none}
+  .dd-si{display:none}
   .burger{display:block;position:relative}
   .burger>summary{list-style:none;cursor:pointer;font-size:21px;line-height:1;padding:6px 8px;color:var(--ink)}
   .burger>summary::-webkit-details-marker{display:none}
@@ -201,11 +204,23 @@ img{max-width:100%}
 <body>
 <header>
 <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
-<nav> <details class="burger"><summary aria-label="Menu">&#9776;</summary><div class="burgermenu"><a href="index.html#shop">Shop<span class="soon">Coming Soon</span></a><a href="best-of-houston.html">Best of Houston</a><a href="mission.html">Our Mission</a><div class="burgersocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div></div></details> <details class="dd"><summary class="navbtn">Advertise</summary><div class="ddm"><a href="advertise.html" data-track="partner_with_us">Partner With Us</a><a href="#create-funny-ad" data-track="create_funny_ad">Create Funny Ad</a></div></details> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="https://comicsthatkill.simpletix.com/">Our Shows</a><a href="calendar.html">Houston Comedy Calendar</a><a href="digital-media.html">Digital Media</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" data-track="get_featured_on_ig">Get Featured on IG</a><a href="https://tally.so/r/4aJyZb" data-track="apply_for_showcase">Apply For Showcase</a><a href="index.html#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="index.html#shop">Shop<span class="soon">Coming Soon</span></a> <a class="bohlink" href="best-of-houston.html">Best of Houston</a> <a href="meet-the-founder.html">Meet the Founder</a> <a href="mission.html">Our Mission</a> </nav>
+<nav> <details class="burger"><summary aria-label="Menu">&#9776;</summary><div class="burgermenu"><a href="index.html#shop">Shop<span class="soon">Coming Soon</span></a><details class="bsub"><summary>Stay Informed</summary><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></details><a href="mission.html">Our Mission</a><div class="burgersocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div></div></details> <details class="dd"><summary class="navbtn">Advertise</summary><div class="ddm"><a href="advertise.html" data-track="partner_with_us">Partner With Us</a><a href="#create-funny-ad" data-track="create_funny_ad">Create Funny Ad</a></div></details> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="index.html#events">Our Events</a><a href="calendar.html">Houston Community Calendar</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" data-track="get_featured_on_ig">Get Featured on IG</a><a href="https://tally.so/r/4aJyZb" data-track="apply_for_showcase">Apply For Showcase</a><a href="index.html#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="index.html#shop">Shop<span class="soon">Coming Soon</span></a> <details class="dd dd-si"><summary>Stay Informed</summary><div class="ddm"><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></div></details> <a href="meet-the-founder.html">Meet the Founder</a> <a href="mission.html">Our Mission</a> </nav>
 </header>
 <section class="hero"><h1 id="headline"></h1><p id="subtext"></p>
 </section>
 <main>
+<section class="smt-events">
+  <h2>Our Events</h2>
+  <p class="smt-sub">Every Comics That Kill event on SimpleTix, in one calendar.</p>
+  <link href='https://embed.prod.simpletix.com/assets/widget/widget.min.css?t=2026.02.18' rel="stylesheet" />
+  <script src='https://embed.prod.simpletix.com/assets/widget/widget.min.js?t=2026.11.16'></script>
+  <div class="smt-Calendar">
+  	<input type="hidden" value="d40d8117-313a-49ea-ae2f-d671c0a1235d" id="smt_hdnApplicationId" />
+  	<input type="hidden" value="Comics That Kill" id="smt_hdnStoreName" />
+  	<div id="smt_CalendarTable"></div>
+  	<input type="hidden" value="" id="smt_selectedInternalCategories" />
+  </div>
+</section>
 <div class="bar">
  <button class="nb" id="prev" aria-label="Previous month">&lsaquo;</button>
  <h2 id="mtitle" aria-live="polite"></h2>
@@ -229,7 +244,7 @@ img{max-width:100%}
 
 <script>
 // ===== EDIT YOUR HEADLINE HERE =====
-const HEADLINE = "Hand Picked Comedy Shows";
+const HEADLINE = "Houston Community Calendar";
 const SUBTEXT = "Curated Houston comedy. Updated daily.";
 // Your affiliate links are read from the file affiliate.txt (no need to edit this page).
 // Each line: website | tracking link. Only links to a listed website get its tracking link.
