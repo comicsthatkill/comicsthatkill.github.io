@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meet in the Middle — Houston Coffee Shops Fair to Everyone | CTK Media</title>
+<meta name="description" content="Pick your Houston areas and find the coffee shops closest to the middle — drawn from CTK Media's Top 40 Inner Loop and Outer Loop coffee lists.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="tracking.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E1DWNVW1QV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E1DWNVW1QV');</script>
+<style>
+:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--red:#C08000;--navy:#0f1b4c;--gold:#F0B000;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:500}
+.brandlogo{height:48px;width:auto;display:block}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;align-items:center}
+nav a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--red)}
+nav .navbtn{background:#F0B000;color:var(--navy);font-weight:700;padding:9px 18px;border-radius:999px}
+.dd{position:relative}.dd summary{cursor:pointer;list-style:none}.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:" \25BE";font-size:12px}
+.ddm{position:absolute;top:100%;left:0;margin-top:8px;min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.12);padding:6px;z-index:520}
+.ddm a{display:block;padding:8px 12px;border-radius:6px}.ddm a:hover{background:var(--bg)}
+.soon{font-size:10px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.burger{display:none}
+.hero{background:var(--navy);color:#fff;text-align:center;padding:56px 20px 46px}
+.hero .kicker{font-size:13px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.hero h1{font-size:clamp(30px,5vw,52px);margin:0 0 16px;font-weight:800;letter-spacing:-1px;line-height:1.08}
+.hero p{margin:0 auto;max-width:760px;color:#c7cbdd;font-size:18px;line-height:1.6}
+main{max-width:880px;margin:0 auto;padding:36px 16px 70px}
+.howto{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:26px}
+.howto h2{font-size:19px;margin:0 0 8px}
+.howto p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.6}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.filters button{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;font-weight:600;font-family:inherit;cursor:pointer}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+#map{height:340px;border-radius:14px;border:1px solid var(--line);margin:0 0 22px;display:none;z-index:1}
+.centerline{font-size:16px;font-weight:600;margin:0 0 16px;display:none}
+.shop{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.rank{font-size:24px;font-weight:800;min-width:44px;text-align:center;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rank{color:var(--gold)}}
+.shopinfo{flex:1;min-width:0}
+.shopinfo h3{margin:0 0 3px;font-size:18px}
+.shopinfo p{margin:0;color:var(--mute);font-size:14px;line-height:1.45}
+.counts{font-size:12.5px;color:var(--mute);margin-top:5px;font-weight:600}
+.dist{flex-shrink:0;font-weight:800;font-size:17px;color:var(--navy);text-align:right}
+@media (prefers-color-scheme:dark){.dist{color:var(--gold)}}
+.dist small{display:block;font-weight:600;font-size:11.5px;color:var(--mute)}
+.method{margin-top:30px;color:var(--mute);font-size:14px;line-height:1.6}
+footer{border-top:1px solid var(--line);background:var(--card);padding:26px 20px;text-align:center;color:var(--mute);font-size:14px}
+footer a{color:inherit}
+img{max-width:100%}
+@media (max-width:640px){
+  header{gap:12px;padding-left:16px;padding-right:16px}
+  nav{gap:8px;font-size:13px;flex-wrap:wrap;width:100%;justify-content:space-between}
+  nav a,nav summary{white-space:nowrap}
+  .navbtn{padding:7px 11px}
+  .soon{display:none}
+  .dd{position:static}
+  .ddm{left:12px;right:12px;top:100%;margin-top:6px;min-width:0}
+  .burger{display:block;position:relative}
+  .burger>summary{list-style:none;cursor:pointer;font-size:21px;line-height:1;padding:6px 8px;color:var(--ink)}
+  .burger>summary::-webkit-details-marker{display:none}
+  .burgermenu{position:absolute;left:0;top:100%;margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 34px rgba(10,16,48,.20);padding:8px;min-width:190px;z-index:600}
+  .burgermenu a{display:block;padding:9px 10px;border-radius:8px;font-weight:600;font-size:14.5px}
+  .hero{padding:44px 16px 38px}
+  .hero p{font-size:16.5px}
+  .shop{gap:10px;padding:13px 14px}
+  .rank{font-size:20px;min-width:34px}
+  .shopinfo h3{font-size:16.5px}
+}
+.burgermenu .bgroup{font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute);padding:10px 10px 2px}
+.bsub summary{list-style:none;cursor:pointer;padding:9px 10px;border-radius:8px;font-weight:600;font-size:14.5px;color:var(--ink)}
+.bsub summary::-webkit-details-marker{display:none}
+.bsub summary::after{content:" \25BE";font-size:12px}
+.bsub a{padding-left:24px}
+@media (max-width:640px){nav>a[href="mission.html"]{display:none}}
+.burgersocial{display:flex;gap:18px;justify-content:center;padding:10px 0 4px;margin-top:6px;border-top:1px solid var(--line)}.burgersocial a{color:var(--ink);display:inline-flex}
+</style>
+</head>
+<body>
+<header>
+  <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
+  <nav> <details class="burger"><summary aria-label="Menu">&#9776;</summary><div class="burgermenu"><a href="index.html#shop">Shop<span class="soon">Coming Soon</span></a><details class="bsub"><summary>Stay Informed</summary><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></details><a href="meet-the-founder.html">Meet the Founder</a><a href="mission.html">Our Mission</a><div class="burgersocial"><a href="https://www.instagram.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@comicsthatkill" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://www.facebook.com/comicsthatkill/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8S15.6 3.5 14.3 3.5c-2.7 0-4.4 1.6-4.4 4.6v2.4H7v3.3h2.9V22z"/></svg></a></div></div></details> <details class="dd"><summary class="navbtn">Advertise</summary><div class="ddm"><a href="advertise.html" data-track="partner_with_us">Partner With Us</a><a href="#create-funny-ad" data-track="create_funny_ad">Create Funny Ad</a></div></details> <details class="dd"><summary>Laugh</summary><div class="ddm"><a href="our-events.html">Our Events</a><a href="calendar.html">Houston Community Calendar</a></div></details> <details class="dd"><summary>Perform</summary><div class="ddm"><a href="https://tally.so/r/KYBKKz" data-track="get_featured_on_ig">Get Featured on IG</a><a href="https://tally.so/r/4aJyZb" data-track="apply_for_showcase">Apply For Showcase</a><a href="index.html#learn-comedy">Learn Comedy</a></div></details> <a class="shoplink" href="index.html#shop">Shop<span class="soon">Coming Soon</span></a> <details class="dd dd-si"><summary>Stay Informed</summary><div class="ddm"><a href="index.html#blog">Comedy News</a><a href="index.html#updates">CTK Updates</a><a href="best-of-houston.html">Best of Houston</a></div></details> <a href="meet-the-founder.html">Meet the Founder</a> <a href="mission.html">Our Mission</a> </nav>
+
+</header>
+<section class="hero">
+  <p class="kicker">Best of Houston &middot; Coffee</p>
+  <h1>Meet in the Middle</h1>
+  <p>Coming from different parts of Houston? Pick everyone's areas and we'll find the coffee shops closest to the middle &mdash; pulled from our Top 40 Inner Loop and Top 40 Outer Loop lists.</p>
+</section>
+<main>
+  <div class="howto">
+    <h2>How it works</h2>
+    <p>Tap two or more areas &mdash; one for each person or part of town. We average them into a center point, then rank every coffee shop on our lists by distance to that point. Closest first.</p>
+  </div>
+  <div class="filters" id="areafilters"></div>
+  <p class="centerline" id="centerline"></p>
+  <div id="map"></div>
+  <div id="results"></div>
+  <p class="method">Shops come from the <a href="top-50-best-coffee-shops-houston.html">Top 40 Best Coffee Shops in Houston's Inner Loop</a> and the <a href="top-30-outer-loop-coffee-shops-houston.html">Top 40 Best Coffee Shops in Houston's Outer Loop</a>. Distances are straight-line from the center of the areas you picked, so treat them as a fairness guide, not drive times.</p>
+</main>
+<footer>
+  <p>© 2026 CTK Media · <a href="index.html">Home</a> · <a href="calendar.html">Houston Comedy Calendar</a> · <a href="live-events.html">Our Shows</a> · <a href="best-of-houston.html">Best of Houston</a></p>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var AREAS = {"The Heights": [29.79, -95.398], "Montrose": [29.742, -95.39], "Downtown & Midtown": [29.755, -95.37], "EaDo & East End": [29.75, -95.345], "Washington Ave & Garden Oaks": [29.775, -95.395], "Rice Village & West U": [29.715, -95.415], "Third & Fifth Ward": [29.765, -95.335], "South & Medical Center": [29.705, -95.4], "River Oaks": [29.756, -95.425], "Afton Oaks": [29.735, -95.458], "Westchase": [29.737, -95.529], "Energy Corridor": [29.785, -95.645], "Memorial & Spring Branch": [29.785, -95.51], "Katy": [29.785, -95.824], "Cypress & Jersey Village": [29.905, -95.57], "Spring & Kingwood": [30.06, -95.35], "The Woodlands": [30.165, -95.461], "Clear Lake & Friendswood": [29.585, -95.15], "Pearland": [29.563, -95.286], "Sugar Land & Missouri City": [29.62, -95.59], "Missouri City": [29.618, -95.538], "Southwest Houston": [29.68, -95.53], "Baytown": [29.735, -94.977]};
+var SHOPS = [{"id": "catalina-coffee", "name": "Catalina Coffee", "list": "inner", "reviews": 45, "desc": "Washington Ave \u00b7 The gold standard \u2014 named in every r/houston coffee thread we read.", "lat": 29.767992, "lon": -95.380654, "approx": false}, {"id": "luce", "name": "Luce", "list": "inner", "reviews": 42, "desc": "Garden Oaks \u00b7 Island latte and a house roast home brewers swear by.", "lat": 29.822513, "lon": -95.412585, "approx": true}, {"id": "blendin", "name": "BlendIn Coffee Club", "list": "inner", "reviews": 40, "desc": "Allen Parkway \u00b7 Ranked #20 on the World's 100 Best Coffee Shops list for 2026.", "lat": 29.619797, "lon": -95.629657, "approx": false}, {"id": "agora", "name": "Agora", "list": "inner", "reviews": 29, "desc": "Montrose \u00b7 Open late, tons of seating, Greek pastries \u2014 the room everyone loves.", "lat": 29.742947, "lon": -95.402585, "approx": false}, {"id": "tenfold", "name": "Tenfold Coffee", "list": "inner", "reviews": 27, "desc": "The Heights \u00b7 Pour-over king, with room to actually get work done.", "lat": 29.809899, "lon": -95.398904, "approx": false}, {"id": "xela", "name": "Xela Coffee Roasters", "list": "inner", "reviews": 26, "desc": "Montrose \u00b7 Guatemalan-rooted roastery, a specialty-scene staple.", "lat": 29.744698, "lon": -95.391275, "approx": true}, {"id": "antidote", "name": "Antidote Coffee", "list": "inner", "reviews": 24, "desc": "The Heights \u00b7 A longtime local favorite.", "lat": 29.784912, "lon": -95.388082, "approx": false}, {"id": "black-hole", "name": "Black Hole Coffee House", "list": "inner", "reviews": 23, "desc": "Montrose \u00b7 Cajeta lattes and a hang-out-all-day vibe.", "lat": 29.732466, "lon": -95.39501, "approx": false}, {"id": "siphon", "name": "Siphon Coffee", "list": "inner", "reviews": 21, "desc": "Montrose \u00b7 Named for its siphon brewers; coffee rated 9/10 in the big 2025 guide.", "lat": 29.738387, "lon": -95.388299, "approx": false}, {"id": "campesino", "name": "Campesino Coffee House", "list": "inner", "reviews": 20, "desc": "Horchata lattes and caf\u00e9 de olla \u2014 coffee and food both rated 10/10.", "lat": 29.745979, "lon": -95.394216, "approx": false}, {"id": "slowpokes", "name": "Slowpokes", "list": "inner", "reviews": 19, "desc": "All over Houston \u00b7 The local empire: eight locations and counting.", "lat": 29.801808, "lon": -95.491854, "approx": false}, {"id": "boomtown", "name": "Boomtown Coffee", "list": "inner", "reviews": 19, "desc": "The Heights \u00b7 The milk & honey latte is the order. Always busy.", "lat": 29.802686, "lon": -95.400673, "approx": false}, {"id": "blacksmith", "name": "Blacksmith", "list": "inner", "reviews": 18, "desc": "Montrose \u00b7 The Inner Loop's Cheers \u2014 everyone ends up here eventually.", "lat": 29.744862, "lon": -95.392486, "approx": false}, {"id": "brass-tacks", "name": "Brass Tacks", "list": "inner", "reviews": 15, "desc": "EaDo \u00b7 Huge space, huge tables \u2014 a work-from-caf\u00e9 favorite on Reddit and Threads.", "lat": 29.751439, "lon": -95.349399, "approx": false}, {"id": "mercantile", "name": "Mercantile", "list": "inner", "reviews": 14, "desc": "Montrose \u00b7 The rosemary latte gets called liquid gold.", "lat": 29.742546, "lon": -95.388652, "approx": false}, {"id": "un-caffe", "name": "Un Caffe", "list": "inner", "reviews": 14, "desc": "Midtown \u00b7 Vanilla latte described as perfection, plus great pastries.", "lat": 29.74124, "lon": -95.376171, "approx": true}, {"id": "koffeteria", "name": "Koffeteria", "list": "inner", "reviews": 12, "desc": "EaDo \u00b7 James Beard semifinalist bakery; the pastry case is the draw.", "lat": 29.748371, "lon": -95.355272, "approx": true}, {"id": "segundo", "name": "Segundo Coffee Lab", "list": "inner", "reviews": 12, "desc": "EaDo \u00b7 Cool building, good coffee \u2014 and the most argued-about shop on the list.", "lat": 29.748371, "lon": -95.355272, "approx": true}, {"id": "simply-coffie", "name": "Simply Coffie", "list": "inner", "reviews": 12, "desc": "The Heights \u00b7 Single-origin, no sweeteners, serious pour-overs.", "lat": 29.808046, "lon": -95.411897, "approx": false}, {"id": "doshi-house", "name": "The Doshi House", "list": "inner", "reviews": 12, "desc": "Third Ward \u00b7 A community room pouring local beans, with a vegetarian kitchen.", "lat": 29.732639, "lon": -95.366316, "approx": false}, {"id": "coffee-fellows", "name": "Coffee Fellows", "list": "inner", "reviews": 10, "desc": "Solid coffee and a calm, rarely-crowded work vibe.", "lat": 29.709474, "lon": -95.464905, "approx": false}, {"id": "ella-coffee", "name": "Ella Coffee", "list": "inner", "reviews": 9, "desc": "The tiramisu latte is the one to get.", "lat": 29.723259, "lon": -95.415771, "approx": false}, {"id": "la-tazza", "name": "La Tazza", "list": "inner", "reviews": 9, "desc": "Coffee rated 10/10 in the 2025 r/houston guide.", "lat": 29.692646, "lon": -95.439349, "approx": false}, {"id": "new-heights", "name": "New Heights Coffee", "list": "inner", "reviews": 9, "desc": "Studewood \u00b7 9/10 coffee, loud room \u2014 come for the cup, not the quiet.", "lat": 29.78648, "lon": -95.388127, "approx": false}, {"id": "oso", "name": "Oso Coffee", "list": "inner", "reviews": 9, "desc": "East End \u00b7 Threads fans said a Houston list without Oso is null and void.", "lat": 30.06366, "lon": -95.148517, "approx": true}, {"id": "retrospect", "name": "Retrospect Coffee Bar", "list": "inner", "reviews": 8, "desc": "Midtown \u00b7 Inside a restored 1921 Gulf gas station.", "lat": 29.74124, "lon": -95.376171, "approx": true}, {"id": "coral-sword", "name": "Coral Sword", "list": "inner", "reviews": 8, "desc": "East End \u00b7 Serious coffee in a room built for board games and comics.", "lat": 29.73071, "lon": -95.32739, "approx": false}, {"id": "brasil", "name": "Cafe Brasil", "list": "inner", "reviews": 6, "desc": "Montrose \u00b7 An artsy Dunlavy institution, open since 1992.", "lat": 29.742532, "lon": -95.40226, "approx": false}, {"id": "empire-cafe", "name": "Empire Cafe", "list": "inner", "reviews": 5, "desc": "Montrose \u00b7 A Threads write-in favorite.", "lat": 29.743009, "lon": -95.403532, "approx": false}, {"id": "roast-and-brew", "name": "Roast & Brew", "list": "inner", "reviews": 5, "desc": "From the viral Threads list of Houston's best.", "lat": 29.803042, "lon": -95.415876, "approx": false}, {"id": "blendin-sugar-land", "name": "BlendIn Coffee Club", "list": "outer", "reviews": 1405, "desc": "Sugar Land \u00b7 Specialty roastery and bright caf\u00e9 \u2014 Cherry Berry Swirl iced coffee, Lavender Latte, single-origin Geisha pours \u00b7 \u26054.5", "lat": 29.619797, "lon": -95.629657, "approx": false}, {"id": "qamaria", "name": "Qamaria Yemeni Coffee Co.", "list": "outer", "reviews": 1375, "desc": "Westchase \u00b7 Yemeni coffee house \u2014 pistachio latte and honeycomb bread, in a big room built for long sits \u00b7 \u26054.7", "lat": 29.736525, "lon": -95.592923, "approx": false}, {"id": "waygood-pearland", "name": "Waygood \u2014 Coffee Shop", "list": "outer", "reviews": 1245, "desc": "Pearland \u00b7 The Waygood Latte and the James Brown iced coffee \u2014 pet-friendly, drive-thru, patio \u00b7 \u26054.8", "lat": 29.55974, "lon": -95.333005, "approx": false}, {"id": "pearland-coffee-roasters-broadway", "name": "Pearland Coffee Roasters", "list": "outer", "reviews": 1145, "desc": "Pearland \u00b7 The roastery's Broadway shop \u2014 Old Townsite, Magnolia, Golden Pear and Southdown drinks \u00b7 \u26054.6", "lat": 29.56334, "lon": -95.287687, "approx": false}, {"id": "summer-moon", "name": "Summer Moon Coffee", "list": "outer", "reviews": 951, "desc": "Katy \u00b7 Wood-fired coffee and the signature moon milk \u2014 big room, lots of seating \u00b7 \u26054.6", "lat": 29.7671, "lon": -95.875024, "approx": false}, {"id": "qahwah-house", "name": "Qahwah House Coffee", "list": "outer", "reviews": 944, "desc": "Sugar Land \u00b7 Yemeni coffee house on Highway 6 \u00b7 \u26054.6", "lat": 29.590656, "lon": -95.600784, "approx": false}, {"id": "java-owl", "name": "Java Owl Coffee House", "list": "outer", "reviews": 933, "desc": "Clear Lake \u00b7 On NASA Parkway \u2014 Sweet Lavender Latte and the Honey Owl, pet-friendly patio, board games \u00b7 \u26054.8", "lat": 29.547158, "lon": -95.09899, "approx": false}, {"id": "cuppo", "name": "The Cuppo Coffee & Tea", "list": "outer", "reviews": 777, "desc": "Jersey Village \u00b7 Pandan latte, ube latte and Vietnamese coffee \u2014 free Wi-Fi, a study-and-catch-up room \u00b7 \u26054.6", "lat": 30.001426, "lon": -95.583589, "approx": false}, {"id": "fellini", "name": "Fellini Gelato & Caffe", "list": "outer", "reviews": 689, "desc": "CityCentre \u00b7 European-style caf\u00e9, house-made gelato, two floors \u2014 the affogato is the order \u00b7 \u26054.7", "lat": 29.779773, "lon": -95.561711, "approx": false}, {"id": "conduit-coffee", "name": "Conduit Coffee", "list": "outer", "reviews": 632, "desc": "The Woodlands \u00b7 House-made 3 Little Birds latte \u2014 honey, rose and lavender \u2014 plus breakfast sandwiches \u00b7 \u26054.8", "lat": 30.151665, "lon": -95.494499, "approx": false}, {"id": "first-cup", "name": "First Cup Coffee Co.", "list": "outer", "reviews": 598, "desc": "Pearland \u00b7 Spacious modern-rustic shop with a kids playroom \u2014 iced blueberry latte, cinnamon rolls \u00b7 \u26054.7", "lat": 29.553886, "lon": -95.257599, "approx": false}, {"id": "cambrian", "name": "Cambrian Coffee", "list": "outer", "reviews": 560, "desc": "Spring Branch \u00b7 The sausage rolls and kolaches get as much love as the coffee \u00b7 \u26054.8", "lat": 29.809436, "lon": -95.525113, "approx": false}, {"id": "art-of-coffee", "name": "Art Of Coffee", "list": "outer", "reviews": 516, "desc": "Clear Lake \u00b7 A coffee-gallery hybrid \u2014 Milky Way Latte, Pistachio Macadamia Latte, coffee flights \u00b7 \u26054.7", "lat": 29.577362, "lon": -95.122559, "approx": false}, {"id": "cafetales", "name": "Cafetales Specialty Coffee", "list": "outer", "reviews": 417, "desc": "Westchase \u00b7 Colombian coffee house \u2014 V-60 pour-overs and avocado waffles in a big open room \u00b7 \u26054.8", "lat": 29.736567, "lon": -95.573896, "approx": false}, {"id": "long-coffee", "name": "Long Coffee", "list": "outer", "reviews": 411, "desc": "Katy \u00b7 Vietnamese coffee \u2014 caf\u00e9 sua da, cushioned seats and a covered patio \u00b7 \u26054.5", "lat": 29.703539, "lon": -95.568601, "approx": false}, {"id": "yemex", "name": "Yemex Bakehouse & Specialty Coffee", "list": "outer", "reviews": 400, "desc": "Energy Corridor \u00b7 Bakehouse and specialty coffee on Park Row \u2014 the fancy one \u00b7 \u26054.6", "lat": 29.784902, "lon": -95.617404, "approx": true}, {"id": "minuti-eldridge", "name": "Minuti Coffee", "list": "outer", "reviews": 370, "desc": "Energy Corridor \u00b7 Italian espresso on Eldridge Pkwy \u2014 cozy room, patio, gelato \u00b7 \u26054.4", "lat": 29.763191, "lon": -95.62464, "approx": false}, {"id": "trilogy-brew", "name": "Trilogy Brew", "list": "outer", "reviews": 369, "desc": "Old Town Spring \u00b7 Geek-friendly coffee and craft beer \u2014 Rivendell Cold Brew, Cookie Butter Latte, live music \u00b7 \u26054.4", "lat": 30.078562, "lon": -95.420895, "approx": false}, {"id": "day-6-sugar-land", "name": "Day 6 Coffee Co", "list": "outer", "reviews": 350, "desc": "Sugar Land \u00b7 Peach cobbler muffin and the Texas Latte \u00b7 \u26054.6", "lat": 29.592854, "lon": -95.605052, "approx": false}, {"id": "bean-theory", "name": "Bean Theory", "list": "outer", "reviews": 338, "desc": "Spring Branch \u00b7 Locally roasted and budget-friendly \u2014 lots of seating, plenty of outlets, breakfast tacos \u00b7 \u26054.7", "lat": 29.799405, "lon": -95.517313, "approx": false}, {"id": "mazajj-cypress", "name": "Mazajj Organic Coffee", "list": "outer", "reviews": 246, "desc": "Cypress \u00b7 Organic coffee on the US-290 corridor \u00b7 \u26054.6", "lat": 29.973195, "lon": -95.703556, "approx": false}, {"id": "cafecito-latin", "name": "Caf\u00e9cito Latin Coffee Shop", "list": "outer", "reviews": 229, "desc": "Friendswood \u00b7 Horchata latte, mazap\u00e1n latte, caf\u00e9 de olla \u2014 with a drive-thru \u00b7 \u26054.7", "lat": 29.520498, "lon": -95.189298, "approx": false}, {"id": "beans-up", "name": "Beans Up Coffee", "list": "outer", "reviews": 224, "desc": "Missouri City \u00b7 Pistachio latte, tiramisu latte and macarons \u00b7 \u26054.6", "lat": 29.560689, "lon": -95.560201, "approx": false}, {"id": "crema-espresso", "name": "Crema Espresso Stand", "list": "outer", "reviews": 223, "desc": "Cypress \u00b7 Family-owned since 2010 \u2014 Crema latte, Teddy Graham latte, praline latte \u00b7 \u26054.7", "lat": 29.977095, "lon": -95.674277, "approx": false}, {"id": "nawa", "name": "Nawa Coffee House", "list": "outer", "reviews": 223, "desc": "Friendswood \u00b7 Turkish coffee, karak chai and peach matcha \u2014 a chill room \u00b7 \u26054.9", "lat": 29.495464, "lon": -95.180415, "approx": false}, {"id": "purefi", "name": "Purefi Coffee Roasters", "list": "outer", "reviews": 199, "desc": "Old Town Spring \u00b7 In-house roastery \u2014 Cherry Coffee Cola, Fig Cardamom Latte, single-origin pour-overs \u00b7 \u26055.0", "lat": 30.079108, "lon": -95.425115, "approx": false}, {"id": "concafe", "name": "ConCafe", "list": "outer", "reviews": 197, "desc": "Energy Corridor \u00b7 Pour-overs, flat whites and croissants on Eldridge Pkwy \u00b7 \u26054.8", "lat": 29.759955, "lon": -95.625425, "approx": false}, {"id": "eden-coffee", "name": "Eden Coffee & Tea", "list": "outer", "reviews": 194, "desc": "Cypress \u00b7 Family-owned \u2014 tres leches latte, matcha with strawberry foam, apple pie matcha \u00b7 \u26054.9", "lat": 30.001426, "lon": -95.583589, "approx": false}, {"id": "haraz", "name": "Haraz Coffee House", "list": "outer", "reviews": 703, "desc": "Pearland \u00b7 Yemeni coffee house \u00b7 \u26054.7", "lat": 29.59739, "lon": -95.266175, "approx": true}, {"id": "giant-leap", "name": "Giant Leap Coffee", "list": "outer", "reviews": 584, "desc": "Uptown \u00b7 Specialty coffee on Uptown Park Blvd \u2014 a regular in the coffee-snob threads \u00b7 \u26054.3", "lat": 29.745562, "lon": -95.461364, "approx": true}, {"id": "fioza", "name": "Fioza", "list": "outer", "reviews": 386, "desc": "Chimney Rock \u00b7 Named in the r/houston coffee threads \u00b7 \u26054.6", "lat": 29.679534, "lon": -95.477406, "approx": false}, {"id": "verbena", "name": "Verbena Coffee", "list": "outer", "reviews": 361, "desc": "Memorial \u00b7 Named in the r/houston roasters and snobs threads \u00b7 \u26054.6", "lat": 29.765615, "lon": -95.44192, "approx": true}, {"id": "ledrip", "name": "Le'DRIP", "list": "outer", "reviews": 330, "desc": "Chinatown \u00b7 Great coffee, almost no seating \u2014 grab it and go \u00b7 \u26054.6", "lat": 29.713576, "lon": -95.547843, "approx": true}, {"id": "bean-and-bottle", "name": "Bean & Bottle", "list": "outer", "reviews": 193, "desc": "Memorial Villages \u00b7 Boutique coffee and wine \u2014 the honey & cinnamon latte \u00b7 \u26054.6", "lat": 29.782861, "lon": -95.530593, "approx": false}, {"id": "java-pura", "name": "Java Pura", "list": "outer", "reviews": 95, "desc": "Gulfton \u00b7 Houston roaster named in the snobs thread \u00b7 \u26054.8", "lat": 29.71642, "lon": -95.484903, "approx": true}, {"id": "district-roasters", "name": "District Roasters", "list": "outer", "reviews": 31, "desc": "Northwest Houston \u00b7 Farmers-market favorite roaster, named by the snobs thread \u00b7 \u26055.0", "lat": 29.832454, "lon": -95.445013, "approx": true}, {"id": "slowpokes", "name": "Slowpokes", "list": "outer", "reviews": 193, "desc": "Memorial \u00b7 The Memorial Dr location of the Houston mini-chain \u2014 eight spots around town \u00b7 \u26054.6", "lat": 29.801808, "lon": -95.491854, "approx": false}, {"id": "fig-and-table", "name": "Fig and Table Coffee Co", "list": "outer", "reviews": 186, "desc": "Kingwood \u00b7 House scones and lavender lemonade on Northpark Dr \u00b7 \u26054.6", "lat": 30.069675, "lon": -95.211945, "approx": false}];
+var picked = {};
+var afEl = document.getElementById("areafilters");
+Object.keys(AREAS).forEach(function(a){
+  var b = document.createElement("button");
+  b.type = "button"; b.textContent = a;
+  b.addEventListener("click", function(){
+    if (picked[a]) { delete picked[a]; b.classList.remove("on"); }
+    else { picked[a] = true; b.classList.add("on"); }
+    render();
+  });
+  afEl.appendChild(b);
+});
+function hav(lat1, lon1, lat2, lon2){
+  var R = 3958.8, p1 = lat1*Math.PI/180, p2 = lat2*Math.PI/180;
+  var dp = (lat2-lat1)*Math.PI/180, dl = (lon2-lon1)*Math.PI/180;
+  var h = Math.sin(dp/2)*Math.sin(dp/2) + Math.cos(p1)*Math.cos(p2)*Math.sin(dl/2)*Math.sin(dl/2);
+  return 2*R*Math.asin(Math.sqrt(h));
+}
+var map = null, layer = null;
+function render(){
+  var names = Object.keys(picked);
+  var resEl = document.getElementById("results");
+  var clEl = document.getElementById("centerline");
+  var mapEl = document.getElementById("map");
+  if (names.length < 2) {
+    clEl.style.display = "none"; mapEl.style.display = "none";
+    resEl.innerHTML = names.length === 1 ? '<p class="method">Pick at least one more area to find the middle.</p>' : "";
+    return;
+  }
+  var clat = 0, clon = 0;
+  names.forEach(function(n){ clat += AREAS[n][0]; clon += AREAS[n][1]; });
+  clat /= names.length; clon /= names.length;
+  var nearest = null, nd = 1e9;
+  Object.keys(AREAS).forEach(function(n){ var d = hav(clat, clon, AREAS[n][0], AREAS[n][1]); if (d < nd) { nd = d; nearest = n; } });
+  clEl.textContent = "The middle of " + names.join(", ") + " is near " + nearest + ". Closest coffee shops:";
+  clEl.style.display = "block";
+  var ranked = SHOPS.map(function(s){ return {s: s, d: hav(clat, clon, s.lat, s.lon)}; })
+    .sort(function(x, y){ return x.d - y.d; }).slice(0, 8);
+  resEl.innerHTML = ranked.map(function(r, i){
+    var listPage = r.s.list === "inner" ? "top-50-best-coffee-shops-houston.html" : "top-30-outer-loop-coffee-shops-houston.html";
+    var listName = r.s.list === "inner" ? "Inner Loop Top 40" : "Outer Loop Top 40";
+    return '<div class="shop"><div class="rank">' + (i+1) + '</div><div class="shopinfo"><h3>' +
+      r.s.name + '</h3><p>' + r.s.desc + '</p><p class="counts">' + Number(r.s.reviews).toLocaleString() +
+      ' Google reviews &middot; <a href="' + listPage + '">On the ' + listName + '</a></p></div>' +
+      '<div class="dist">' + r.d.toFixed(1) + ' mi<small>from the middle</small></div></div>';
+  }).join("");
+  if (window.L) {
+    mapEl.style.display = "block";
+    if (!map) {
+      map = L.map("map");
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18, attribution: "&copy; OpenStreetMap contributors"}).addTo(map);
+      layer = L.layerGroup().addTo(map);
+    }
+    layer.clearLayers();
+    L.marker([clat, clon]).addTo(layer).bindPopup("The middle");
+    var pts = [[clat, clon]];
+    ranked.forEach(function(r){ L.marker([r.s.lat, r.s.lon]).addTo(layer).bindPopup(r.s.name); pts.push([r.s.lat, r.s.lon]); });
+    map.fitBounds(pts, {padding: [28, 28]});
+    setTimeout(function(){ map.invalidateSize(); }, 60);
+  }
+}
+</script>
+</body>
+</html>
