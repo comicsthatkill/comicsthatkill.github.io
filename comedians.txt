@@ -2,9 +2,6 @@
 # To pick one, copy its line into picks.txt. Soonest shows come first.
 
 # ----- December 2026 -----
-Christmas Eve Show at The Secret Group
-Karaoke every THURSDAY!
-BACK OF THE BUS: Thursday Open Mic Comedy
 The Best of the Secret Group Comedy Showcase 8pm
 NOTHING MATTERS Emo | Indie | Punk Dance Party
 The Best of the Secret Group Comedy Showcase 10pm
@@ -45,6 +42,8 @@ Brooks Wheelan
 Joselito DaPuppet
 Matt Bergman
 The Best of TSG Headliner Series - Ben Jackson
+Karaoke every THURSDAY!
+BACK OF THE BUS: Thursday Open Mic Comedy
 Luke Severeid
 Chris D'Elia
 Don McMillan: the Venn Master
