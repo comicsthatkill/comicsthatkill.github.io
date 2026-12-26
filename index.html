@@ -162,6 +162,18 @@ img{max-width:100%}
 .events-top h2{margin:0 0 6px}
 .events-top .sub{margin:0 auto 20px}
 .events-top .smt-pin-board{text-align:left}
+.events-top .ev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left}
+.events-top .ev-card{display:block;background:#fff;border-radius:12px;overflow:hidden;text-decoration:none;color:#111827;box-shadow:0 1px 4px rgba(15,27,76,.14)}
+.events-top .ev-card .ev-art{width:100%;height:170px;object-fit:cover;background:#fff;display:block}
+.events-top .ev-card .ev-art-contain{width:100%;height:170px;object-fit:contain;background:#fff;display:block}
+.events-top .ev-card .ev-imgwrap{position:relative;display:block}
+.events-top .ev-card .ev-logo{position:absolute;top:10px;left:10px;width:52px;height:auto;display:block}
+.events-top .ev-body{padding:14px 16px 16px}
+.events-top .ev-body h4{margin:0 0 6px;font-size:18px;color:#111827}
+.events-top .ev-body p{margin:0 0 6px;font-size:14px;line-height:1.45;color:#374151}
+.events-top .ev-body p.ev-date{font-weight:600;color:#111827}
+@media(max-width:760px){.events-top .ev-grid{grid-template-columns:1fr}}
+
 .events-top .ew-row{display:flex;gap:32px;margin-top:16px}
 .events-top .ew-tile{display:block;width:calc(50% - 16px);background:#fff;border-radius:12px;overflow:hidden;text-align:left;text-decoration:none;color:#111827;box-shadow:0 1px 4px rgba(15,27,76,.14)}
 .events-top .ew-tile .ew-imgwrap{position:relative;display:block}
@@ -201,25 +213,29 @@ img{max-width:100%}
 
 <section class="events-top" id="events">
   <h2>Upcoming Events</h2>
-  <link href='https://embed.prod.simpletix.com/assets/widget/widget.min.css?t=2026.02.18' rel="stylesheet" />
-  <script src='https://embed.prod.simpletix.com/assets/widget/widget.min.js?t=2026.11.16' ></script>
-  <div class="smt-pin-board" id="smt_pinBoard">
-  	<input type="hidden" value="d40d8117-313a-49ea-ae2f-d671c0a1235d" id="smt_hdnApplicationId" />
-  	<input type="hidden" value="Comics That Kill" id="smt_hdnStoreName" />
-  	<input type="hidden" value="0" id="smt_openEventPageType" />
-  	<input type="hidden" value="0" id="smt_isDisplayEventCategory" />
-  	<input type="hidden" value="" id="smt_selectedEventCategories" />
-  	<input type="hidden" value="Next50" id="smt_displayStyle" />
-  	<input type="hidden" value="" id="smt_selectedInternalCategories" />
-  </div>
-
-  <div class="ew-row">
-    <a class="ew-tile" href="https://nandtproductions.ticketspice.com/electric-wonderland-music-arts-festival" target="_blank" rel="noopener">
-      <span class="ew-imgwrap"><img class="ew-art" src="https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773" alt="Electric Wonderland Music &amp; Arts Festival"><img class="ew-logo" src="ctk-logo-small.png" alt="Comics That Kill"></span>
-      <div class="ew-body">
+  <div class="ev-grid">
+    <a class="ev-card" href="https://www.simpletix.com/e/htx-coffee-shop-cowork-costudy-meetup-tickets-306863" target="_blank" rel="noopener">
+      <img class="ev-art" src="meetup-banner.png" alt="HTX Coffee Shop Cowork/Costudy Meetup">
+      <div class="ev-body">
+        <h4>HTX Coffee Shop Cowork/Costudy Meetup</h4>
+        <p class="ev-date">Sat, Jan 2, 2027 · 1:00 PM</p>
+        <p>Meetup at a coffee shop and cowork, costudy, coread, cojournal... whatever you feel will further your life's purpose :) Bring your laptop or your book, grab a coffee, and sit with people who are also here to grow.</p>
+      </div>
+    </a>
+    <a class="ev-card" href="https://nandtproductions.ticketspice.com/electric-wonderland-music-arts-festival" target="_blank" rel="noopener">
+      <span class="ev-imgwrap"><img class="ev-art-contain" src="https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773" alt="Electric Wonderland Music &amp; Arts Festival"><img class="ev-logo" src="ctk-logo-small.png" alt="Comics That Kill"></span>
+      <div class="ev-body">
         <h4>Electric Wonderland Music &amp; Arts Festival</h4>
-        <p class="ew-date">Fri, Jan 15 – Sat, Jan 16, 2027 · Hidden Oaks, Navasota, TX</p>
+        <p class="ev-date">Fri, Jan 15 – Sat, Jan 16, 2027 · Hidden Oaks, Navasota, TX</p>
         <p>Comedy produced by Comics That Kill. Two days of music, art and stand-up at Hidden Oaks. Ages 21+.</p>
+      </div>
+    </a>
+    <a class="ev-card" href="https://www.simpletix.com/e/comedy-candles-tickets-304471" target="_blank" rel="noopener">
+      <img class="ev-art" src="candles-banner.jpg" alt="Comedy &amp; Candles">
+      <div class="ev-body">
+        <h4>Comedy &amp; Candles</h4>
+        <p class="ev-date">Fri, Feb 5, 2027 · 7:00 PM · Zoomies, Houston</p>
+        <p>Vulnerability Meets Hilarity. The moments that made us. A night of comedians, candles, and champagne. Comedy &amp; Candles Night — Houston. Presented by Comics That Kill.</p>
       </div>
     </a>
   </div>
