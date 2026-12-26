@@ -164,7 +164,9 @@ img{max-width:100%}
 .events-top .smt-pin-board{text-align:left}
 .events-top .ew-row{display:flex;gap:32px;margin-top:16px}
 .events-top .ew-tile{display:block;width:calc(50% - 16px);background:#fff;border-radius:12px;overflow:hidden;text-align:left;text-decoration:none;color:#111827;box-shadow:0 1px 4px rgba(15,27,76,.14)}
-.events-top .ew-tile img{width:100%;height:200px;object-fit:contain;background:#fff;display:block}
+.events-top .ew-tile .ew-imgwrap{position:relative;display:block}
+.events-top .ew-tile .ew-art{width:100%;height:200px;object-fit:contain;background:#fff;display:block}
+.events-top .ew-tile .ew-logo{position:absolute;top:10px;left:10px;width:58px;height:auto;display:block}
 .events-top .ew-body{padding:16px 18px 18px}
 .events-top .ew-body h4{margin:0 0 6px;font-size:19px;color:#111827}
 .events-top .ew-body p{margin:0 0 6px;font-size:14.5px;line-height:1.45;color:#374151}
@@ -213,10 +215,10 @@ img{max-width:100%}
 
   <div class="ew-row">
     <a class="ew-tile" href="https://nandtproductions.ticketspice.com/electric-wonderland-music-arts-festival" target="_blank" rel="noopener">
-      <img src="https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773" alt="Electric Wonderland Music &amp; Arts Festival">
+      <span class="ew-imgwrap"><img class="ew-art" src="https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773" alt="Electric Wonderland Music &amp; Arts Festival"><img class="ew-logo" src="ctk-logo-small.png" alt="Comics That Kill"></span>
       <div class="ew-body">
         <h4>Electric Wonderland Music &amp; Arts Festival</h4>
-        <p class="ew-date">Fri, Jan 15 \u2013 Sat, Jan 16, 2027 \u00b7 Hidden Oaks, Navasota, TX</p>
+        <p class="ew-date">Fri, Jan 15 – Sat, Jan 16, 2027 · Hidden Oaks, Navasota, TX</p>
         <p>Comedy produced by Comics That Kill. Two days of music, art and stand-up at Hidden Oaks. Ages 21+.</p>
       </div>
     </a>
@@ -255,7 +257,7 @@ img{max-width:100%}
     var venue=s.venue||'';
     if(venue==='Zoomies Dog Park') venue='Zoomies Dog Park \u00B7 3123 Canal St, Houston, TX';
     var extra='';
-    if(s.url.indexOf('tickets-301804')>-1) extra='<p>Stand-up comedy 8:15\u20139 PM, then board games 9\u201310 PM. No two-drink minimum, plenty of free parking.</p>';
+    if(s.url.indexOf('tickets-301804')>-1) extra='<p>Stand-up comedy 8:15–9 PM, then board games 9–10 PM. No two-drink minimum, plenty of free parking.</p>';
     var box=document.getElementById('nextshow'); if(!box) return;
     box.innerHTML='';
     var card=document.createElement('div'); card.className='showcard';
