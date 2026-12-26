@@ -162,6 +162,15 @@ img{max-width:100%}
 .events-top h2{margin:0 0 6px}
 .events-top .sub{margin:0 auto 20px}
 .events-top .smt-pin-board{text-align:left}
+.events-top .ew-row{display:flex;gap:32px;margin-top:16px}
+.events-top .ew-tile{display:block;width:calc(50% - 16px);background:#fff;border-radius:12px;overflow:hidden;text-align:left;text-decoration:none;color:#111827;box-shadow:0 1px 4px rgba(15,27,76,.14)}
+.events-top .ew-tile img{width:100%;height:200px;object-fit:contain;background:#fff;display:block}
+.events-top .ew-body{padding:16px 18px 18px}
+.events-top .ew-body h4{margin:0 0 6px;font-size:19px;color:#111827}
+.events-top .ew-body p{margin:0 0 6px;font-size:14.5px;line-height:1.45;color:#374151}
+.events-top .ew-body p.ew-date{font-weight:600;color:#111827}
+@media(max-width:700px){.events-top .ew-tile{width:100%}}
+
 .smt-pin-board .smt-search-wrapper{display:none!important}
 </style>
 <script src="tracking.js"></script>
@@ -200,6 +209,17 @@ img{max-width:100%}
   	<input type="hidden" value="" id="smt_selectedEventCategories" />
   	<input type="hidden" value="Next50" id="smt_displayStyle" />
   	<input type="hidden" value="" id="smt_selectedInternalCategories" />
+  </div>
+
+  <div class="ew-row">
+    <a class="ew-tile" href="https://nandtproductions.ticketspice.com/electric-wonderland-music-arts-festival" target="_blank" rel="noopener">
+      <img src="https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773" alt="Electric Wonderland Music &amp; Arts Festival">
+      <div class="ew-body">
+        <h4>Electric Wonderland Music &amp; Arts Festival</h4>
+        <p class="ew-date">Fri, Jan 15 \u2013 Sat, Jan 16, 2027 \u00b7 Hidden Oaks, Navasota, TX</p>
+        <p>Comedy produced by Comics That Kill. Two days of music, art and stand-up at Hidden Oaks. Ages 21+.</p>
+      </div>
+    </a>
   </div>
 </section>
 
@@ -247,53 +267,6 @@ img{max-width:100%}
     card.querySelector('a.btn').href=s.url;
     box.appendChild(card);
   }).catch(function(){});
-})();
-</script>
-<script>
-(function(){
-  var DONE=false;
-  function setImg(scope, src){
-    var img=scope.querySelector('img');
-    if(img){ img.src=src; img.removeAttribute('srcset'); return; }
-    var els=scope.querySelectorAll('*');
-    for(var i=0;i<els.length;i++){
-      var bg=getComputedStyle(els[i]).backgroundImage;
-      if(bg&&bg!=='none'){ els[i].style.backgroundImage='url("'+src+'")'; return; }
-    }
-  }
-  function addTile(){
-    if(DONE) return true;
-    var board=document.getElementById('smt_pinBoard');
-    if(!board) return false;
-    if(board.querySelector('[data-ctk-ew="1"]')){ DONE=true; return true; }
-    var anchors=board.querySelectorAll('a');
-    var tile=null;
-    for(var i=0;i<anchors.length;i++){ if(anchors[i].querySelector('h4')){ tile=anchors[i]; } }
-    if(!tile) return false;
-    var clone=tile.cloneNode(true);
-    clone.setAttribute('data-ctk-ew','1');
-    clone.removeAttribute('id');
-    clone.removeAttribute('onclick');
-    var attrs=clone.getAttributeNames();
-    for(var j=0;j<attrs.length;j++){ if(attrs[j].indexOf('data-')===0 && attrs[j]!=='data-ctk-ew') clone.removeAttribute(attrs[j]); }
-    clone.setAttribute('href','https://nandtproductions.ticketspice.com/electric-wonderland-music-arts-festival');
-    clone.setAttribute('target','_blank');
-    clone.setAttribute('rel','noopener');
-    clone.addEventListener('click',function(e){ e.stopPropagation(); });
-    setImg(clone,'https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773');
-    var h=clone.querySelector('h4'); if(h) h.textContent='Electric Wonderland Music & Arts Festival';
-    var ps=clone.querySelectorAll('p');
-    if(ps.length>0) ps[0].textContent='Fri, Jan 15 \u2013 Sat, Jan 16, 2027 \u00b7 Hidden Oaks, Navasota, TX';
-    if(ps.length>1) ps[1].textContent='Comedy produced by Comics That Kill. Two days of music, art and stand-up at Hidden Oaks. Ages 21+.';
-    tile.parentNode.appendChild(clone);
-    DONE=true;
-    return true;
-  }
-  if(addTile()) return;
-  var n=0, iv=setInterval(function(){ if(addTile()||++n>80) clearInterval(iv); },500);
-  var mo=new MutationObserver(function(){ if(addTile()){ mo.disconnect(); clearInterval(iv); } });
-  if(document.body) mo.observe(document.body,{childList:true,subtree:true});
-  setTimeout(function(){ mo.disconnect(); },45000);
 })();
 </script>
 </body>
