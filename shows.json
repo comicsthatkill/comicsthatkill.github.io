@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-26T02:47:08Z",
+ "updated": "2026-12-26T16:43:57Z",
  "shows": [
-  {
-   "title": "The Best of the Secret Group Comedy Showcase 8pm",
-   "venue": "The Secret Group",
-   "start": "2026-12-25T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-best-of-the-secret-group-comedy-showcase-8pm-tickets-2005245336782",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198513499%2F284483032458%2F1%2Foriginal.20230724-165709?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3000%2C1500&s=fcfc898a96fb34d38ad91d79a2004559",
-   "extra": true
-  },
-  {
-   "title": "NOTHING MATTERS Emo | Indie | Punk Dance Party",
-   "venue": "The Secret Group",
-   "start": "2026-12-25T21:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/nothing-matters-emo-indie-punk-dance-party-tickets-2005245350824",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F929405653%2F2186820483043%2F1%2Foriginal.20250107-103040?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7dfcaef91c6c31a2f6a7f5f45e1905cf",
-   "extra": true
-  },
-  {
-   "title": "The Best of the Secret Group Comedy Showcase 10pm",
-   "venue": "The Secret Group",
-   "start": "2026-12-25T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-best-of-the-secret-group-comedy-showcase-10pm-tickets-2005245518325",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198513555%2F284483032458%2F1%2Foriginal.20230724-165709?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3000%2C1500&s=723e47485e5750bd59688a21ddbcf62f",
-   "extra": true
-  },
-  {
-   "title": "The Late Night Dirty Show: X Rated Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-25T23:59:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-late-night-dirty-show-x-rated-comedy-tickets-2005246438076",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F923781843%2F2186820483043%2F1%2Foriginal.20241227-161803?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0871212121212&fp-y=0.526119402985&s=66f1d3c85d23998ec8f05413d2356532",
-   "extra": true
-  },
   {
    "title": "Usama Siddiquee",
    "venue": "Houston Improv",
