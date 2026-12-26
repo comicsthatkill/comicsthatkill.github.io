@@ -15,8 +15,7 @@ header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24
 .ctaband{text-align:center;padding:44px 24px;background:var(--navy)}
 .ctaband p{color:#c7cbdd;margin:0 auto 20px;max-width:640px;font-size:17px;line-height:1.55}
 .mediatiles{max-width:1180px;margin:0 auto;padding:34px 16px 8px}
-.mediatiles .mt-grid{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:24px;margin-bottom:24px}
-@media(max-width:1000px){.mediatiles .mt-grid{grid-template-columns:1fr 1fr}}
+.mediatiles .mt-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-bottom:24px}
 .mediatiles .pcard{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fbfbfc;text-align:left}
 .mediatiles .pcard b{display:block;font-size:17px;margin-bottom:6px;color:var(--navy)}
 .mediatiles .pcard p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.55}
@@ -27,6 +26,11 @@ header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24
 .mediatiles .case p{color:var(--mute);font-size:15.5px;line-height:1.6}
 .mediatiles .eyebrow{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--redd);margin-bottom:10px}
 .mediatiles .big{font-size:20px;color:var(--ink);font-weight:700}
+.mediatiles .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mediatiles .pcard.navy{background:var(--navy);border-color:var(--navy)}
+.mediatiles .pcard.navy b{color:var(--gold)}
+.mediatiles .pcard.navy p{color:#c7cbdd}
+@media(max-width:760px){.mediatiles .story-grid{grid-template-columns:1fr}}
 @media(max-width:760px){.mediatiles .mt-grid{grid-template-columns:1fr}}
 
 .logo{background:var(--navy);color:#fff;font-weight:800;padding:8px 14px;border-radius:4px;letter-spacing:.5px}
@@ -271,18 +275,16 @@ img{max-width:100%}
     <div class="pcard"><b>65M views</b><img class="pcardimg after" src="rafi-reel.jpg" alt="Rafi reel on Comics That Kill — 3.8M likes"></div>
     <div class="pcard"><b>Sponsored posts across all socials</b><p>Your project promoted on our Instagram, YouTube, Threads, Facebook, and TikTok — where our audience already watches every day.</p><img class="pcardimg after" src="akaash-singh-reel.jpg" alt="Akaash Singh reel on Comics That Kill — 197K views"></div>
     <div class="pcard"><b>1M views</b><img class="pcardimg after" src="neel-nanda-reel.jpg" alt="Neel Nanda reel on Comics That Kill — 1M views"></div>
-    <div class="pcard"><b>156K views</b><img class="pcardimg after" src="dane-cook-tile.jpg" alt="Dane Cook Above It All announcement post with Comics That Kill — the week-long takeover drew 156,329 views across 8 posts"></div>
   </div>
-  <div class="case">
-    <div>
-      <div class="eyebrow">Case Study</div>
-      <h3>Dane Cook — "Above It All" Instagram Takeover</h3>
-      <img src="dane-cook-comment.jpg" alt="Dane Cook's pinned comment on the Comics That Kill tribute reel">
-      <p>To promote Dane Cook's special "Above It All" (Moment, October 2022), CTK ran a week-long takeover of @comicsthatkill: a countdown of his top 5 bits as reels, a fan impressions contest, and an original tribute video on release day.</p>
-      <p class="big">156,329 views across 8 posts — the tribute video alone drew 50,050.</p>
-      <p><b>This is what CTK promotion looks like in action</b> — a special to promote, a week of posts, and an audience that showed up.</p>
-      <p>And Dane Cook answered in his own words, in the pinned comment above: "whoever edited this with you or on your page deserves an award. This sizzles."</p>
-    </div>
+  <div class="eyebrow">Case Study</div>
+  <h3>Dane Cook — "Above It All" Instagram Takeover</h3>
+  <div class="story-grid">
+    <div class="pcard navy"><b>The job</b><p>Promote Dane Cook's special "Above It All" — Moment, October 2022.</p></div>
+    <div class="pcard"><b>The announcement</b><img class="pcardimg after" src="dane-cook-tile.jpg" alt="Dane Cook and Comics That Kill collab announcement post for Above It All — 30.1K views"></div>
+    <div class="pcard"><b>The countdown</b><img class="pcardimg after" src="dane-cook-top5.jpg" alt="Top 5 Dane Cook Jokes countdown reel on Comics That Kill"></div>
+    <div class="pcard navy"><b>The tribute</b><p>An original tribute video on release day drew 50,050 views on its own — plus a fan impressions contest.</p></div>
+    <div class="pcard"><b>Dane Cook answered</b><img class="pcardimg after" src="dane-cook-comment.jpg" alt="Dane Cook's pinned comment on the Comics That Kill tribute reel"></div>
+    <div class="pcard navy"><b>The result</b><p>156,329 views across 8 posts. A week of posts, and an audience that showed up.</p></div>
   </div>
 </div>
 </main>
