@@ -233,5 +233,32 @@ img{max-width:100%}
   }).catch(function(){});
 })();
 </script>
+<script>
+(function(){
+  var TILE_ID='ctk-ew-tile';
+  function addTile(){
+    if(document.getElementById(TILE_ID)) return true;
+    var board=document.getElementById('smt_pinBoard');
+    if(!board) return false;
+    var row=board.querySelector('.smt-row');
+    if(!row||!row.querySelector('.smt-list-box')) return false;
+    var box=document.createElement('div');
+    box.className='smt-list-box'; box.id=TILE_ID;
+    box.innerHTML='<a href="https://nandtproductions.ticketspice.com/electric-wonderland-music-arts-festival" target="_blank" rel="noopener">'
+      +'<div class="smt-event_image"><img src="https://cdn.uploads.webconnex.com/205190/electric%20wonderland%20eye%20monogram.png?1791121047773" alt="Electric Wonderland Music &amp; Arts Festival"></div>'
+      +'<div class="smt-event_contentdiv"><h4>Electric Wonderland Music &amp; Arts Festival</h4>'
+      +'<div>Friday, January 15 \u2013 Saturday, January 16, 2027</div>'
+      +'<div class="venue-name">Hidden Oaks, Navasota, TX</div>'
+      +'<p>Comedy produced by Comics That Kill. Two days of music, art and stand-up at Hidden Oaks. Ages 21+.</p></div></a>';
+    row.appendChild(box);
+    return true;
+  }
+  if(addTile()) return;
+  var n=0, iv=setInterval(function(){ if(addTile()||++n>60) clearInterval(iv); },500);
+  var mo=new MutationObserver(function(){ if(addTile()){ mo.disconnect(); clearInterval(iv); } });
+  if(document.body) mo.observe(document.body,{childList:true,subtree:true});
+  setTimeout(function(){ mo.disconnect(); },30000);
+})();
+</script>
 </body>
 </html>
