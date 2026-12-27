@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>$5 Early Bird Tickets — Comedy &amp; Candles · CTK Media</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<script src="tracking.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E1DWNVW1QV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E1DWNVW1QV');</script>
+<style>
+:root{--bg:#f3f4f6;--card:#fff;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--navy:#0F1B4C;--gold:#F0B000;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--ink:#f3f4f6;--mute:#9ca3af;--line:#2a303a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
+.brandlogo{height:48px;width:auto;display:block}
+header nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:15px}
+header nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 56px}
+.banner{width:100%;height:auto;border-radius:14px;display:block;border:1px solid var(--line)}
+h1{font-size:30px;line-height:1.2;margin:22px 0 8px;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h1{color:var(--gold)}}
+.sub{font-size:17px;line-height:1.55;color:var(--ink);margin:0 0 6px}
+.meta{font-size:15px;color:var(--mute);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:10px}
+.bigbtn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:17px;border:none;border-radius:10px;padding:14px 26px;cursor:pointer}
+.bigbtn:hover{background:#16266b}
+form{margin-top:6px}
+label.flabel{display:block;font-weight:600;font-size:14.5px;margin:16px 0 6px}
+input[type=text],input[type=email],input[type=tel]{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:16px;background:var(--card);color:var(--ink)}
+h2{font-size:19px;margin:24px 0 4px}
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.check:last-of-type{border-bottom:none}
+.check input{width:20px;height:20px;margin-top:2px;flex:none}
+.check b{display:block;font-size:15.5px}
+.check span{display:block;font-size:14px;color:var(--mute);line-height:1.5;margin-top:2px}
+.tcpa{font-size:12.5px;color:var(--mute);line-height:1.5;margin:8px 0 0}
+.submitbtn{margin-top:22px;width:100%;background:var(--gold);color:#111827;font-weight:800;font-size:17px;border:none;border-radius:10px;padding:15px 26px;cursor:pointer}
+#confirm{display:none}
+#confirm h2{margin-top:0}
+#confirm ul{margin:10px 0 0;padding-left:20px;line-height:1.6;font-size:15.5px}
+footer{border-top:1px solid var(--line);padding:20px 24px;text-align:center;color:var(--mute);font-size:14px}
+footer a{color:var(--mute)}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <a href="index.html" style="text-decoration:none"><img class="brandlogo" src="ctk-media-logo.png" alt="CTK Media"></a>
+  <nav><a href="index.html">Home</a><a href="our-events.html">Our Events</a><a href="calendar.html">Houston Comedy Calendar</a></nav>
+</header>
+
+<div class="wrap">
+  <img class="banner" src="candles-banner-v2.jpg" alt="Comedy &amp; Candles — February 5 at Zoomies">
+  <h1>Get dibs on $5 comedy tickets</h1>
+  <p class="sub">20 early bird tickets at $5 for Comedy &amp; Candles — before they go on sale to everyone else. Sign up, and the drop emails go only to this list.</p>
+  <p class="meta">Comedy &amp; Candles · Friday, February 5, 2027 · 7–9 PM · Zoomies, Houston · Hosted by James Harris, Jr.</p>
+
+  <div class="card" id="signupcard">
+    <button class="bigbtn" id="reveal" type="button">Sign up ---&gt;</button>
+
+    <form id="signupform" class="hidden" method="post" action="">
+      <label class="flabel" for="fname">First name</label>
+      <input type="text" id="fname" name="name" autocomplete="given-name" required>
+      <label class="flabel" for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+
+      <h2>What emails would you want?</h2>
+
+      <label class="check"><input type="checkbox" name="seg_ticket_drops" value="1">
+        <span><b>$5 ticket drops</b><span>You will get only 3 emails per drop: 1 week before, 24 hours before, and 1 day of.</span></span></label>
+
+      <label class="check"><input type="checkbox" name="seg_comedy_news" value="1">
+        <span><b>Comedy news</b><span>A newsletter twice per month summarizing the most important comedy news.</span></span></label>
+
+      <label class="check"><input type="checkbox" name="seg_learn_comedy" value="1">
+        <span><b>Learn comedy</b><span>An email once a week on how to write and perform comedy.</span></span></label>
+
+      <label class="check"><input type="checkbox" name="seg_houston_happenings" value="1">
+        <span><b>Comedy happenings Houston</b><span>A weekly email on comedy shows and who to watch in Houston.</span></span></label>
+
+      <label class="check"><input type="checkbox" id="smsbox" name="seg_sms" value="1">
+        <span><b>Text me too</b><span>Get the same drops by text.</span></span></label>
+      <div id="phonewrap" class="hidden">
+        <label class="flabel" for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel">
+        <p class="tcpa">By checking the box and giving your number, you agree to get marketing texts from Comics That Kill. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to end, HELP for help. Consent is not a condition of purchase.</p>
+      </div>
+
+      <input type="hidden" id="source" name="source" value="">
+      <input type="hidden" id="campaign" name="campaign" value="">
+      <button class="submitbtn" type="submit">Sign up</button>
+    </form>
+
+    <div id="confirm">
+      <h2>You're in.</h2>
+      <p class="sub">Here's exactly what you'll get — nothing else:</p>
+      <ul id="confirmlist"></ul>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 CTK Media · <a href="index.html">Home</a> · <a href="calendar.html">Houston Comedy Calendar</a> · <a href="our-events.html">Our Events</a></p>
+</footer>
+
+<script>
+// Sendy subscribe endpoint — set at Sendy install; empty = page live, capture not yet armed.
+var SENDY_SUBSCRIBE_URL = "";
+var PROMISES = {
+  seg_ticket_drops: "$5 ticket drops — only 3 emails per drop: 1 week before, 24 hours before, and 1 day of.",
+  seg_comedy_news: "Comedy news — twice per month.",
+  seg_learn_comedy: "Learn comedy — once a week.",
+  seg_houston_happenings: "Comedy happenings Houston — weekly.",
+  seg_sms: "Texts — the same drops by text."
+};
+var params = new URLSearchParams(location.search);
+document.getElementById('source').value = params.get('source') || '';
+document.getElementById('campaign').value = params.get('campaign') || '';
+document.getElementById('reveal').addEventListener('click', function(){
+  document.getElementById('signupform').classList.remove('hidden');
+  this.classList.add('hidden');
+  if (window.gtag) gtag('event','signup_open',{event_category:'newsletter',event_label:(params.get('source')||'')+'/'+(params.get('campaign')||'')});
+});
+document.getElementById('smsbox').addEventListener('change', function(){
+  document.getElementById('phonewrap').classList.toggle('hidden', !this.checked);
+  document.getElementById('phone').required = this.checked;
+});
+document.getElementById('signupform').addEventListener('submit', function(e){
+  e.preventDefault();
+  var form = this;
+  var picked = [];
+  Object.keys(PROMISES).forEach(function(k){
+    var box = form.querySelector('input[name="'+k+'"]');
+    if (box && box.checked) picked.push(PROMISES[k]);
+  });
+  if (!picked.length) { alert('Check at least one box so we know what to send you.'); return; }
+  function showConfirm(){
+    var ul = document.getElementById('confirmlist');
+    ul.innerHTML = '';
+    picked.forEach(function(p){ var li = document.createElement('li'); li.textContent = p; ul.appendChild(li); });
+    form.classList.add('hidden');
+    document.getElementById('confirm').style.display = 'block';
+    if (window.gtag) gtag('event','signup_submit',{event_category:'newsletter',event_label:(params.get('source')||'')+'/'+(params.get('campaign')||'')});
+  }
+  if (SENDY_SUBSCRIBE_URL) {
+    var fd = new FormData(form);
+    fetch(SENDY_SUBSCRIBE_URL, {method:'POST', body:fd, mode:'no-cors'}).then(showConfirm).catch(showConfirm);
+  } else {
+    showConfirm();
+  }
+});
+</script>
+</body>
+</html>
