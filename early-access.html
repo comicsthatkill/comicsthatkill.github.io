@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
 <title>$5 Early Bird Tickets — Comedy &amp; Candles · CTK Media</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <script src="tracking.js"></script>
@@ -107,8 +106,9 @@ footer a{color:var(--mute)}
 </footer>
 
 <script>
-// Sendy subscribe endpoint — set at Sendy install; empty = page live, capture not yet armed.
-var SENDY_SUBSCRIBE_URL = "";
+// Sendy subscribe endpoint — armed Dec 27, 2026 (list: CTK Newsletter).
+var SENDY_SUBSCRIBE_URL = "https://sendy.ctkmedia.lol/subscribe";
+var SENDY_LIST_ID = "vXovzAv40LzwXsDPNiuOww";
 var PROMISES = {
   seg_ticket_drops: "$5 ticket drops — only 3 emails per drop: 1 week before, 24 hours before, and 1 day of.",
   seg_comedy_news: "Comedy news — twice per month.",
@@ -146,7 +146,20 @@ document.getElementById('signupform').addEventListener('submit', function(e){
     if (window.gtag) gtag('event','signup_submit',{event_category:'newsletter',event_label:(params.get('source')||'')+'/'+(params.get('campaign')||'')});
   }
   if (SENDY_SUBSCRIBE_URL) {
-    var fd = new FormData(form);
+    var fd = new FormData();
+    fd.append('name', form.querySelector('input[name="name"]').value);
+    fd.append('email', form.querySelector('input[name="email"]').value);
+    if (form.querySelector('input[name="seg_ticket_drops"]').checked) fd.append('Door1Tickets', 'yes');
+    if (form.querySelector('input[name="seg_comedy_news"]').checked) fd.append('Door2News', 'yes');
+    if (form.querySelector('input[name="seg_learn_comedy"]').checked) fd.append('Door3Learn', 'yes');
+    if (form.querySelector('input[name="seg_houston_happenings"]').checked) fd.append('Door4Houston', 'yes');
+    var ph = form.querySelector('input[name="phone"]').value;
+    if (ph) fd.append('Phone', ph);
+    fd.append('Source', document.getElementById('source').value);
+    fd.append('Campaign', document.getElementById('campaign').value);
+    fd.append('hp', '');
+    fd.append('list', SENDY_LIST_ID);
+    fd.append('subform', 'yes');
     fetch(SENDY_SUBSCRIBE_URL, {method:'POST', body:fd, mode:'no-cors'}).then(showConfirm).catch(showConfirm);
   } else {
     showConfirm();
