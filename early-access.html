@@ -117,12 +117,12 @@ var PROMISES = {
   seg_sms: "Texts — the same drops by text."
 };
 var params = new URLSearchParams(location.search);
-document.getElementById('source').value = params.get('source') || '';
-document.getElementById('campaign').value = params.get('campaign') || '';
+document.getElementById('source').value = params.get('utm_source') || params.get('source') || '';
+document.getElementById('campaign').value = params.get('utm_campaign') || params.get('campaign') || '';
 document.getElementById('reveal').addEventListener('click', function(){
   document.getElementById('signupform').classList.remove('hidden');
   this.classList.add('hidden');
-  if (window.gtag) gtag('event','signup_open',{event_category:'newsletter',event_label:(params.get('source')||'')+'/'+(params.get('campaign')||'')});
+  if (window.gtag) gtag('event','signup_open',{event_category:'newsletter',event_label:(params.get('utm_source')||params.get('source')||'')+'/'+(params.get('utm_campaign')||params.get('campaign')||'')});
 });
 document.getElementById('smsbox').addEventListener('change', function(){
   document.getElementById('phonewrap').classList.toggle('hidden', !this.checked);
@@ -143,7 +143,7 @@ document.getElementById('signupform').addEventListener('submit', function(e){
     picked.forEach(function(p){ var li = document.createElement('li'); li.textContent = p; ul.appendChild(li); });
     form.classList.add('hidden');
     document.getElementById('confirm').style.display = 'block';
-    if (window.gtag) gtag('event','signup_submit',{event_category:'newsletter',event_label:(params.get('source')||'')+'/'+(params.get('campaign')||'')});
+    if (window.gtag) gtag('event','signup_submit',{event_category:'newsletter',event_label:(params.get('utm_source')||params.get('source')||'')+'/'+(params.get('utm_campaign')||params.get('campaign')||'')});
   }
   if (SENDY_SUBSCRIBE_URL) {
     var fd = new FormData();
