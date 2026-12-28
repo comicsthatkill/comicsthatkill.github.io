@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CTK Media//Ticket Release//EN
+BEGIN:VEVENT
+UID:feb5-2027-release@ctkmedia.lol
+DTSTAMP:20261228T004000Z
+DTSTART;TZID=America/Chicago:20270205T090000
+DTEND;TZID=America/Chicago:20270205T093000
+SUMMARY:$5 Ticket Release — Comics That Kill
+DESCRIPTION:First 20 to book get $5 tickets. When they sell out, $10 tickets open, then General Admission $25.
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:$5 tickets drop in 15 minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
