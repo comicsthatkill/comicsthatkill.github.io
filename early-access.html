@@ -35,6 +35,8 @@ h2{font-size:19px;margin:24px 0 4px}
 .check input{width:20px;height:20px;margin-top:2px;flex:none}
 .check b{display:block;font-size:15.5px}
 .check span{display:block;font-size:14px;color:var(--mute);line-height:1.5;margin-top:2px}
+.subcheck{margin-left:34px}
+#phonewrap{margin-left:34px}
 .tcpa{font-size:12.5px;color:var(--mute);line-height:1.5;margin:8px 0 0}
 .submitbtn{margin-top:22px;width:100%;background:var(--gold);color:#111827;font-weight:800;font-size:17px;border:none;border-radius:10px;padding:15px 26px;cursor:pointer}
 #confirm{display:none}
@@ -66,13 +68,19 @@ footer a{color:var(--mute)}
       <input type="text" id="lname" name="lname" autocomplete="family-name" required>
       <label class="flabel" for="email">Email</label>
       <input type="email" id="email" name="email" autocomplete="email" required>
-      <label class="flabel" for="phone">Phone number</label>
-      <input type="tel" id="phone" name="phone" autocomplete="tel" required>
 
       <h2>What emails would you want?</h2>
 
       <label class="check"><input type="checkbox" name="seg_ticket_drops" value="1">
         <span><b>$5 ticket drops</b><span>You will get only 3 emails per drop: 1 week before, 24 hours before, and 1 day of.</span></span></label>
+
+      <label class="check subcheck"><input type="checkbox" id="smsbox" name="seg_sms" value="1">
+        <span><b>Text me too</b><span>Get the same drops by text.</span></span></label>
+      <div id="phonewrap" class="hidden">
+        <label class="flabel" for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel">
+        <p class="tcpa">By checking the box and giving your number, you agree to get marketing texts from Comics That Kill. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to end, HELP for help. Consent is not a condition of purchase.</p>
+      </div>
 
       <label class="check"><input type="checkbox" name="seg_comedy_news" value="1">
         <span><b>Comedy news</b><span>A newsletter twice per month summarizing the most important comedy news.</span></span></label>
@@ -82,10 +90,6 @@ footer a{color:var(--mute)}
 
       <label class="check"><input type="checkbox" name="seg_houston_happenings" value="1">
         <span><b>Comedy happenings Houston</b><span>A weekly email on comedy shows and who to watch in Houston.</span></span></label>
-
-      <label class="check"><input type="checkbox" id="smsbox" name="seg_sms" value="1">
-        <span><b>Text me too</b><span>Get the same drops by text.</span></span></label>
-      <p class="tcpa">By checking the box and giving your number, you agree to get marketing texts from Comics That Kill. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to end, HELP for help. Consent is not a condition of purchase.</p>
 
       <input type="hidden" id="source" name="source" value="">
       <input type="hidden" id="campaign" name="campaign" value="">
@@ -122,6 +126,10 @@ document.getElementById('reveal').addEventListener('click', function(){
   document.getElementById('signupform').classList.remove('hidden');
   this.classList.add('hidden');
   if (window.gtag) gtag('event','signup_open',{event_category:'newsletter',event_label:(params.get('utm_source')||params.get('source')||'')+'/'+(params.get('utm_campaign')||params.get('campaign')||'')});
+});
+document.getElementById('smsbox').addEventListener('change', function(){
+  document.getElementById('phonewrap').classList.toggle('hidden', !this.checked);
+  document.getElementById('phone').required = this.checked;
 });
 document.getElementById('signupform').addEventListener('submit', function(e){
   e.preventDefault();
