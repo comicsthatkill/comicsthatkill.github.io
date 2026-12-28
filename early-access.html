@@ -62,8 +62,12 @@ footer a{color:var(--mute)}
     <form id="signupform" class="hidden" method="post" action="">
       <label class="flabel" for="fname">First name</label>
       <input type="text" id="fname" name="name" autocomplete="given-name" required>
+      <label class="flabel" for="lname">Last name</label>
+      <input type="text" id="lname" name="lname" autocomplete="family-name" required>
       <label class="flabel" for="email">Email</label>
       <input type="email" id="email" name="email" autocomplete="email" required>
+      <label class="flabel" for="phone">Phone number</label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel" required>
 
       <h2>What emails would you want?</h2>
 
@@ -81,11 +85,7 @@ footer a{color:var(--mute)}
 
       <label class="check"><input type="checkbox" id="smsbox" name="seg_sms" value="1">
         <span><b>Text me too</b><span>Get the same drops by text.</span></span></label>
-      <div id="phonewrap" class="hidden">
-        <label class="flabel" for="phone">Phone</label>
-        <input type="tel" id="phone" name="phone" autocomplete="tel">
-        <p class="tcpa">By checking the box and giving your number, you agree to get marketing texts from Comics That Kill. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to end, HELP for help. Consent is not a condition of purchase.</p>
-      </div>
+      <p class="tcpa">By checking the box and giving your number, you agree to get marketing texts from Comics That Kill. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to end, HELP for help. Consent is not a condition of purchase.</p>
 
       <input type="hidden" id="source" name="source" value="">
       <input type="hidden" id="campaign" name="campaign" value="">
@@ -123,10 +123,6 @@ document.getElementById('reveal').addEventListener('click', function(){
   this.classList.add('hidden');
   if (window.gtag) gtag('event','signup_open',{event_category:'newsletter',event_label:(params.get('utm_source')||params.get('source')||'')+'/'+(params.get('utm_campaign')||params.get('campaign')||'')});
 });
-document.getElementById('smsbox').addEventListener('change', function(){
-  document.getElementById('phonewrap').classList.toggle('hidden', !this.checked);
-  document.getElementById('phone').required = this.checked;
-});
 document.getElementById('signupform').addEventListener('submit', function(e){
   e.preventDefault();
   var form = this;
@@ -146,7 +142,7 @@ document.getElementById('signupform').addEventListener('submit', function(e){
   }
   if (SENDY_SUBSCRIBE_URL) {
     var fd = new FormData();
-    fd.append('name', form.querySelector('input[name="name"]').value);
+    fd.append('name', (form.querySelector('input[name="name"]').value + ' ' + form.querySelector('input[name="lname"]').value).trim());
     fd.append('email', form.querySelector('input[name="email"]').value);
     if (form.querySelector('input[name="seg_ticket_drops"]').checked) fd.append('Door1Tickets', 'yes');
     if (form.querySelector('input[name="seg_comedy_news"]').checked) fd.append('Door2News', 'yes');
