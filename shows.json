@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:16:55Z",
+ "updated": "2026-12-29T04:34:28Z",
  "shows": [
   {
    "title": "MONDAY NIGHT COMEDY!",
@@ -1507,6 +1507,15 @@
    "price": null,
    "url": "https://www.ticketmaster.com/graeson-mcgaha-houston-texas-01-28-2027/event/3A006581C62369F3",
    "img": "https://s1.ticketm.net/dam/a/b72/fd1a09fd-39d6-4fdc-84aa-da58b5f50b72_TABLET_LANDSCAPE_16_9.jpg"
+  },
+  {
+   "title": "Jeff Klein / Wigs and Wit",
+   "venue": "The Secret Group",
+   "start": "2027-01-28T20:00:00",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/jeff-klein-wigs-and-wit-tickets-2008101540765",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200500562%2F3558237521%2F1%2Foriginal.20261228-233606?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=9058985f5fda8ad8ebcc907dcc16b8f4",
+   "extra": true
   },
   {
    "title": "Karaoke every THURSDAY!",
