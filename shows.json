@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-29T04:34:28Z",
+ "updated": "2026-12-29T18:26:38Z",
  "shows": [
-  {
-   "title": "MONDAY NIGHT COMEDY!",
-   "venue": "The Secret Group",
-   "start": "2026-12-28T20:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/monday-night-comedy-tickets-2005622658361",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1084977123%2F3558237521%2F1%2Foriginal.20250730-234417?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.005&fp-y=0.005&s=78dcb3dc8d37991932ef9b60f388ad4e",
-   "extra": true
-  },
-  {
-   "title": "The Passing Lane with Andrew Youngblood, Will Loden & Blake Jones",
-   "venue": "The Secret Group",
-   "start": "2026-12-28T22:00:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/the-passing-lane-with-andrew-youngblood-will-loden-blake-jones-tickets-2005622668391",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175278655%2F3558237521%2F1%2Foriginal.20260119-212007?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.72&s=023d5bb3c7d562512814fde470c962ca",
-   "extra": true
-  },
-  {
-   "title": "NIGHT COURT: Monday Open Mic Comedy",
-   "venue": "The Secret Group",
-   "start": "2026-12-28T23:30:00",
-   "price": null,
-   "url": "https://www.eventbrite.com/e/night-court-monday-open-mic-comedy-tickets-2005622682433",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176335183%2F3558237521%2F1%2Foriginal.20260131-175517?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=1b25cb5025ea96f52a36bfb08f6a3ba4",
-   "extra": true
-  },
   {
    "title": "Michelle Collins",
    "venue": "Punch Line Houston",
@@ -1509,12 +1482,12 @@
    "img": "https://s1.ticketm.net/dam/a/b72/fd1a09fd-39d6-4fdc-84aa-da58b5f50b72_TABLET_LANDSCAPE_16_9.jpg"
   },
   {
-   "title": "Jeff Klein / Wigs and Wit",
+   "title": "Jeff Klein",
    "venue": "The Secret Group",
    "start": "2027-01-28T20:00:00",
    "price": null,
-   "url": "https://www.eventbrite.com/e/jeff-klein-wigs-and-wit-tickets-2008101540765",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200500562%2F3558237521%2F1%2Foriginal.20261228-233606?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=9058985f5fda8ad8ebcc907dcc16b8f4",
+   "url": "https://www.eventbrite.com/e/jeff-klein-tickets-2008101540765",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200529989%2F3558237521%2F1%2Foriginal.20261229-154837?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=a769fb2ca9966216c9ce12584647a6e6",
    "extra": true
   },
   {
