@@ -107,7 +107,7 @@ img{max-width:100%}
   <p class="kicker">Best of Houston</p>
   <h1>Top 40 Best Coffee Shops <span class="accent">in Houston's Inner Loop</span></h1>
   <p>I did some deep research on social — digging through Reddit's r/houston, Threads, and the local guides — and found the 50 most mentioned coffee shops in Houston. These are them, ranked by mentions — every one inside Loop 610. Outside the Loop? There's a list for that too. Do you agree? Vote now — and as the votes come in, the ranks will change.</p>
-  <p class="byline">By Mit Gandhi · CTK Media · December 6, 2026 · Updated December 22, 2026</p>
+  <p class="byline">By Mit Gandhi · CTK Media · December 6, 2026 · Updated December 30, 2026</p>
 </section>
 
 <main>
@@ -217,7 +217,7 @@ function render(movedSlug){
   listEl.innerHTML = "";
   sorted.forEach(function(s, i){
     if (q && s[1].toLowerCase().indexOf(q) === -1) return;
-    if (activeArea && AREAS[s[0]] !== activeArea) return;
+    if (activeArea && AREAS[s[0]] !== activeArea && EXTRA_AREAS[s[0]] !== activeArea) return;
     var row = document.createElement("div");
     row.className = "shop" + (s[0] === movedSlug ? " moved" : "");
     var voted = !!myVotes[s[0]];
@@ -287,7 +287,10 @@ var AREAS = {
   "la-tazza": "South & Medical Center",
   "coffee-fellows": "South & Medical Center"
 };
-var AREA_LIST = ["The Heights", "Montrose", "Downtown & Midtown", "EaDo & East End", "Washington Ave & Garden Oaks", "Rice Village & West U", "Third & Fifth Ward", "South & Medical Center"];
+var EXTRA_AREAS = {
+  "luce": "Upper Kirby & Greenway"
+};
+var AREA_LIST = ["The Heights", "Montrose", "Downtown & Midtown", "EaDo & East End", "Washington Ave & Garden Oaks", "Rice Village & West U", "Third & Fifth Ward", "South & Medical Center", "Upper Kirby & Greenway"];
 var activeArea = "";
 var afEl = document.getElementById("areafilters");
 [""].concat(AREA_LIST).forEach(function(a){
