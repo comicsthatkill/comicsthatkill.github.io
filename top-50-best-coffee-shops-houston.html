@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Top 40 Best Coffee Shops in Houston's Inner Loop — Best of Houston | CTK Media</title>
+<title>Top 43 Best Coffee Shops in Houston's Inner Loop — Best of Houston | CTK Media</title>
 <meta name="description" content="We dug through Reddit, Threads and the local guides to find the most mentioned coffee shops inside Loop 610 — the Heights, Montrose, EaDo, Midtown. Ranked by mentions — vote for your favorites and the ranks change.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <script src="tracking.js"></script>
@@ -105,7 +105,7 @@ img{max-width:100%}
 
 <section class="hero">
   <p class="kicker">Best of Houston</p>
-  <h1>Top 40 Best Coffee Shops <span class="accent">in Houston's Inner Loop</span></h1>
+  <h1>Top 43 Best Coffee Shops <span class="accent">in Houston's Inner Loop</span></h1>
   <p>I did some deep research on social — digging through Reddit's r/houston, Threads, and the local guides — and found the 50 most mentioned coffee shops in Houston. These are them, ranked by mentions — every one inside Loop 610. Outside the Loop? There's a list for that too. Do you agree? Vote now — and as the votes come in, the ranks will change.</p>
   <p class="byline">By Mit Gandhi · CTK Media · December 6, 2026 · Updated December 30, 2026</p>
 </section>
@@ -130,7 +130,7 @@ img{max-width:100%}
   <div id="list" aria-live="polite"></div>
 
   <div class="dmband" style="background:var(--gold)">
-    <h2 style="color:var(--navy)">Want a map of all 40 coffee shops?</h2>
+    <h2 style="color:var(--navy)">Want a map of all 43 coffee shops?</h2>
     <p style="color:#4a3a00">Sign up for our newsletter and we'll send you the map — you'll also get weekly and monthly emails of cool stuff to do, curated by Mit, founder of CTK Media.</p>
     <form action="https://formsubmit.co/mitulm.gandhi@gmail.com" method="POST" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:560px;margin:0 auto">
       <input type="hidden" name="_subject" value="New newsletter signup — Houston coffee map">
@@ -150,7 +150,7 @@ img{max-width:100%}
     <button class="btn btn-ghost" id="copypicks" data-track="coffee_copy_picks">Copy My Votes</button>
   </div>
 
-  <p class="method"><strong>How we built this list:</strong> we read the biggest coffee threads on r/houston (2023–2025, up to 327 comments each), counted how often each shop was named, then cross-checked Threads, where Houstonians were naming the same core shops — plus a few Reddit missed. Starting ranks are mention counts; from here, your votes take over. On December 22, 2026 we split the list by the Loop: nine shops that sit outside Loop 610 — Cambrian, Bean &amp; Bottle, Verbena, Fioza, Le'DRIP, Giant Leap, Java Pura, Haraz and District Roasters — moved to the companion list, <a href="top-30-outer-loop-coffee-shops-houston.html">Top 40 Best Coffee Shops in Houston's Outer Loop</a>. Qurbah Coffee, the lowest-ranked shop at 3 mentions, came off the same day to make it a clean Top 40.</p>
+  <p class="method"><strong>How we built this list:</strong> we read the biggest coffee threads on r/houston (2023–2025, up to 327 comments each), counted how often each shop was named, then cross-checked Threads, where Houstonians were naming the same core shops — plus a few Reddit missed. Starting ranks are mention counts; from here, your votes take over. On December 22, 2026 we split the list by the Loop: nine shops that sit outside Loop 610 — Cambrian, Bean &amp; Bottle, Verbena, Fioza, Le'DRIP, Giant Leap, Java Pura, Haraz and District Roasters — moved to the companion list, <a href="top-30-outer-loop-coffee-shops-houston.html">Top 40 Best Coffee Shops in Houston's Outer Loop</a>. Qurbah Coffee, the lowest-ranked shop at 3 mentions, came off the same day to make it a clean Top 40. On December 30, 2026 a reader asked for her neighborhood — Upper Kirby &amp; Greenway — so we added its local shops: Common Grounds Sit and Chill, Kona Reserve Coffee and Anonymous Cafe. They start at the bottom and climb on votes, which is why the list now runs to 43.</p>
 </main>
 
 <footer>
@@ -203,6 +203,9 @@ var SHOPS = [
 ["double-trouble","Double Trouble Caffeine & Cocktails",4,"Coffee by day, cocktails by night — from the Threads list."],
 ["bitty-and-beaus","Bitty & Beau's Coffee",4,"The café chain famous for its people-first hiring."],
 ["lazy-daze","Lazy Daze",4,"A Threads pick for a coffee shop to work from."],
+["common-grounds","Common Grounds Sit and Chill",3,"Upper Kirby · A sit-and-chill neighborhood spot on Virginia St."],
+["kona-reserve","Kona Reserve Coffee",3,"Greenway · Kona beans at West Ave, on Richmond Ave."],
+["anonymous-cafe","Anonymous Cafe",3,"Upper Kirby · Right on Kirby Dr."],
 ];
 var votes = {}; SHOPS.forEach(function(s){ votes[s[0]] = 0; });
 var myVotes = {};
@@ -285,10 +288,14 @@ var AREAS = {
   "house-of-coffee-beans": "Rice Village & West U",
   "bitty-and-beaus": "Rice Village & West U",
   "la-tazza": "South & Medical Center",
-  "coffee-fellows": "South & Medical Center"
+  "coffee-fellows": "South & Medical Center",
+  "common-grounds": "Upper Kirby & Greenway",
+  "kona-reserve": "Upper Kirby & Greenway",
+  "anonymous-cafe": "Upper Kirby & Greenway"
 };
 var EXTRA_AREAS = {
-  "luce": "Upper Kirby & Greenway"
+  "luce": "Upper Kirby & Greenway",
+  "slowpokes": "Upper Kirby & Greenway"
 };
 var AREA_LIST = ["The Heights", "Montrose", "Downtown & Midtown", "EaDo & East End", "Washington Ave & Garden Oaks", "Rice Village & West U", "Third & Fifth Ward", "South & Medical Center", "Upper Kirby & Greenway"];
 var activeArea = "";
