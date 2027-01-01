@@ -117,11 +117,10 @@ footer a{color:var(--mute)}
 var SENDY_SUBSCRIBE_URL = "https://sendy.ctkmedia.lol/subscribe";
 var SENDY_LIST_ID = "vXovzAv40LzwXsDPNiuOww";
 var PROMISES = {
-  seg_ticket_drops: "$5 ticket drops — Get alerts on discounts first.",
-  seg_comedy_news: "Comedy news — twice per month.",
-  seg_learn_comedy: "Learn comedy — once a week.",
-  seg_houston_happenings: "Comedy happenings Houston — a weekly email on who to watch where in Houston before they're famous!",
-  seg_sms: "Texts — the same drops by text."
+  seg_ticket_drops: "$5 ticket drops — Get alerts on discounts first via email and texts",
+  seg_comedy_news: "Comedy news — twice per month (coming soon)",
+  seg_learn_comedy: "Learn comedy — once a week (coming soon)",
+  seg_houston_happenings: "Comedy happenings Houston — a weekly email on who to watch where in Houston before they're famous (coming soon)"
 };
 var params = new URLSearchParams(location.search);
 document.getElementById('source').value = params.get('utm_source') || params.get('source') || '';
@@ -151,6 +150,8 @@ document.getElementById('signupform').addEventListener('submit', function(e){
     var box = form.querySelector('input[name="'+k+'"]');
     if (box && box.checked) picked.push(PROMISES[k]);
   });
+  var smsBox = form.querySelector('input[name="seg_sms"]');
+  if (smsBox && smsBox.checked && picked.indexOf(PROMISES.seg_ticket_drops) === -1) picked.unshift(PROMISES.seg_ticket_drops);
   if (!picked.length) { alert('Check at least one box so we know what to send you.'); return; }
   function showConfirm(){
     var ul = document.getElementById('confirmlist');
